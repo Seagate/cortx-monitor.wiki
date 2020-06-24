@@ -13,10 +13,10 @@
 	  ii. https://github.com/settings/keys
 	  iii. Enable SSO
 
-3. Create a personal cortx-sspl repo
-- Use GitHub UI to fork cortx-sspl repo
+3. Create a personal repo from cortx-sspl repo
+- Use GitHub UI to fork repo from cortx-sspl repo
 
-4. Clone GitHub Repo
+4. Clone GitHub forked Repo
 - git clone git@github.com:VijayThakkar132/cortx-sspl.git
 
 5. Create a feature branch in the local repo
