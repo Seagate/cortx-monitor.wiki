@@ -37,7 +37,7 @@ Setup upstream repo (one-time activity)
 * origin  git@github.com:VijayThakkar132/cortx-sspl.git (fetch)
 * origin  git@github.com:VijayThakkar132/cortx-sspl.git (push)
 
-- git add upstream git@github.com:Seagate/cortx-sspl.git
+- git remote add upstream git@github.com:Seagate/cortx-sspl.git
 	
 - git remote -v 
 * origin  git@github.com:VijayThakkar132/cortx-sspl.git (fetch)
