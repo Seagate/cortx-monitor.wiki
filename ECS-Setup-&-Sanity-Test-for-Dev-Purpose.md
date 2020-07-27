@@ -32,7 +32,9 @@ ssc-vm-0205, ssc-vm-0632 are my node 1 & 2 names respectively.<br>
 # SSPL Sanity Test
 
 Run sanity on a node where RMQ is required,
+> ./run_tests.sh                     # or<br>
 > /opt/seagate/cortx/sspl/bin/sspl_test sanity<br>
 
 Run sanity on a node where RMQ is **not** required,
+> ./run_tests.sh test avoid_rmq      # or<br>
 > /opt/seagate/cortx/sspl/bin/sspl_test sanity avoid_rmq
