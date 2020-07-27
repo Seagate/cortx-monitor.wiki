@@ -30,8 +30,8 @@ n - nodes added in RMQ cluster<br>
 
 # SSPL Sanity Test
 
-Run sanity on a node where RMQ required,
+Run sanity on a node where RMQ is required,
 > /opt/seagate/cortx/sspl/bin/sspl_test sanity<br>
 
-Run sanity on a node where RMQ **not** required,
+Run sanity on a node where RMQ is **not** required,
 > /opt/seagate/cortx/sspl/bin/sspl_test sanity avoid_rmq
