@@ -26,6 +26,7 @@ With three nodes,<br>
 p - product<br>
 c - create/use cluster with RMQ nodes<br>
 n - nodes added in RMQ cluster<br>
+ssc-vm-0205, ssc-vm-0632 are my node 1 & 2 names respectively.<br>
 <br>
 
 # SSPL Sanity Test
