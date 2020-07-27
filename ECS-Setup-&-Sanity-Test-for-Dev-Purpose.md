@@ -7,8 +7,8 @@ Install RPMS<br>
 ## Single Node Environment
 > ECS --> sudo /opt/seagate/cortx/sspl/sspl_init<br>
 
-Note: 
-Default, it will initialize SSPL for ECS.<br>
+Note: <br>
+By default, it will initialize SSPL for ECS.<br>
 For EES, we must specify the product name. sudo /opt/seagate/cortx/sspl/sspl_init -p EES
 
 ## Scale Out Environment - ECS only
