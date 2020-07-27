@@ -14,11 +14,11 @@ For EES, we must specify the product name. sudo /opt/seagate/cortx/sspl/sspl_ini
 ## Scale Out Environment - ECS only
 Requirement: Minimum 2 nodes<br>
 <br>
-With two nodes,<br>
+With two nodes, (Making node-2 to use existing RMQ cluster of node-1)<br>
 > On node-1 --> sudo /opt/seagate/cortx/sspl/sspl_init<br>
 > On node-2 --> sudo /opt/seagate/cortx/sspl/sspl_init -p ECS -c **false** -n ssc-vm-0205<br>
 
-With three nodes,<br>
+With three nodes, (Making node-3 to use existing RMQ cluster of node- 1&2)<br>
 > On node-1 --> sudo /opt/seagate/cortx/sspl/sspl_init -p ECS -c **true** -n ssc-vm-0205,ssc-vm-0632<br>
 > On node-2 --> sudo /opt/seagate/cortx/sspl/sspl_init -p ECS -c **true** -n ssc-vm-0205,ssc-vm-0632<br>
 > On node-3 --> sudo /opt/seagate/cortx/sspl/sspl_init -p ECS -c **false** -n ssc-vm-0205,ssc-vm-0632<br>
