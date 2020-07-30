@@ -1,6 +1,6 @@
 # ECS Setup Guide:<br>
 
-- Basically its form one node connected to one enclosure type. So its supports only Single node setup. (Dual node deployment can not be possible)<br>
+- Basically it forms one node connected to one enclosure type. So its supports only Single node setup. (Dual node deployment can not be possible)<br>
 - We can join/scale-out RMQ cluster setup upto two nodes.<br> 
 
 Clone SSPL repo on local<br>
