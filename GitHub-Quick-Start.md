@@ -21,6 +21,7 @@
 git config --global user.name "FIRST_NAME LAST_NAME"
 git config --global user.email "MY_NAME@example.com"
 ```
+If you are using different repositories with different email ids, then --global is not a good idea. Go to SSPL directory and then run the above commands in that directory without --global option.
 
 5. Create a feature branch in the local repo from the master. Make sure your master branch is up to date with the upstream master. Follow the sync up steps to update local master when your local master is behind with upstream master 
    > git checkout -b "feature branch"
