@@ -16,6 +16,11 @@
 
 4. Clone forked Repo in the local machine
    > git clone git@github.com:"GitHub UserId"/cortx-sspl.git
+   > Remember to update your username and email in git config.
+```bash
+git config --global user.name "FIRST_NAME LAST_NAME"
+git config --global user.email "MY_NAME@example.com"
+```
 
 5. Create a feature branch in the local repo from the master. Make sure your master branch is up to date with the upstream master. Follow the sync up steps to update local master when your local master is behind with upstream master 
    > git checkout -b "feature branch"
