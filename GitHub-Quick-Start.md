@@ -1,4 +1,4 @@
-1. GitHub sspl's repo [link](https://github.com/Seagate/cortx-sspl)
+1. GitHub sspl's repo [link](https://github.com/Seagate/cortx-monitor)
 
 2. GitHub authentication method (Use anyone for the authentication)
    1. Using HTTPS connection
@@ -46,16 +46,16 @@ If you are using different repositories with different email ids, then --global 
 
 **Setup upstream repo in the remote list ( It's one-time activity )**
    * git remote -v (See the current configured remote repository for your fork.)
-      * origin  git@github.com:VijayThakkar132/cortx-sspl.git (fetch) 
-      * origin  git@github.com:VijayThakkar132/cortx-sspl.git (push) 
+      * origin  git@github.com:VijayThakkar132/cortx-monitor.git (fetch) 
+      * origin  git@github.com:VijayThakkar132/cortx-monitor.git (push) 
 
-   * git remote add upstream git@github.com:Seagate/cortx-sspl.git
+   * git remote add upstream git@github.com:Seagate/cortx-monitor.git
 
    * git remote -v (Upstream repo should be visible)
-      * origin  git@github.com:VijayThakkar132/cortx-sspl.git (fetch)
-      * origin  git@github.com:VijayThakkar132/cortx-sspl.git (push)
-      * upstream        git@github.com:Seagate/cortx-sspl.git (fetch)
-      * upstream        git@github.com:Seagate/cortx-sspl.git (push)
+      * origin  git@github.com:VijayThakkar132/cortx-monitor.git (fetch)
+      * origin  git@github.com:VijayThakkar132/cortx-monitor.git (push)
+      * upstream        git@github.com:Seagate/cortx-monitor.git (fetch)
+      * upstream        git@github.com:Seagate/cortx-monitor.git (push)
 
 **Sync origin master with upstream master**
    * git fetch upstream (Fetch the branches and their respective commits from the upstream repository)
