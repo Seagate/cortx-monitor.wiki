@@ -13,6 +13,7 @@ System Supported: LDR_R2
 
 TODO: Need to update CORTX_MONITOR_BASE_URL with main branch
 > CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/mariyappanp/cortx-monitor/EOS-15396_self_prv"
+
 > curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/prerequisites/sspl-prereqs.sh -o sspl-prereqs.sh; chmod a+x sspl-prereqs.sh; 
 
 Refer argument usage for better understanding
