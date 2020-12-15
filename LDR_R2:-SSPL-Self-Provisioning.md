@@ -3,8 +3,10 @@ This sspl-prereqs.sh script is taking care of initializing consul and rabbitmq.
 
 Features:
 1. Installs consul and rabbitmq
-1. Feeds sspl.conf into consul
-1. Maintains cluster_id, node_id static until consul agent alive
+2. Feeds sspl.conf into consul
+3. Maintains cluster_id, node_id static until consul agent alive
+4. Starts  rabbitmq-server
+5. Creates user and queues on rabbitmq
 
 Component: SSPL
 System Supported: LDR_R2
