@@ -8,7 +8,7 @@ Features:
 4. Starts  rabbitmq-server
 5. Creates user and queues on rabbitmq
 
-Component: SSPL
+Component: SSPL<br>
 System Supported: LDR_R2
 
 TODO: Need to update CORTX_MONITOR_BASE_URL with main branch
