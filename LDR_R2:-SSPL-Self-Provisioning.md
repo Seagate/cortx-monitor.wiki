@@ -17,7 +17,7 @@ TODO: Need to update CORTX_MONITOR_BASE_URL with main branch
 > curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/prerequisites/sspl-prereqs.sh -o sspl-prereqs.sh; chmod a+x sspl-prereqs.sh; 
 
 Refer argument usage for better understanding
-> ./sspl-prereqs.sh -h<br>
+> ./sspl-prereqs.sh -h<br><br>
 >             [-V|--sspl_version  <LDR_R1, LDR_R2>]<br>
 >             [-E|--env   <environment>]<br>
 >             [-N|--node  <Node name/id>]<br>
@@ -26,7 +26,7 @@ Refer argument usage for better understanding
 >             [--Ap|--cntrlr_a_port  <controller A Port>]<br>
 >             [--Bp|--cntrlr_b_port  <controller B Port>]<br>
 >             [-U|--cntrlr_user   <username>]<br>
->             [-P|--cntrlr_pass   <password>]<br><br>
+>             [-P|--cntrlr_pass   <password>]<br>
 >             [-R|--rpmq_pass    <rabbitmq password>]<br>
 >             [-T|--taregt_build  <target build url>]<br>
 >             [--i|--bmc_ip   <bmc ip>]<br>
