@@ -21,13 +21,13 @@ Refer argument usage for better understanding
 >             [-V|--sspl_version  <LDR_R1, LDR_R2>]<br>
 >             [-E|--env   <environment>]<br>
 >             [-N|--node  <Node name/id>]<br>
+>             [-R|--rpmq_pass    <rabbitmq password>]<br>
 >             [-A|--cntrlr_a  <controller A IP>]<br>
 >             [-B|--cntrlr_b  <controller B IP>]<br>
 >             [--Ap|--cntrlr_a_port  <controller A Port>]<br>
 >             [--Bp|--cntrlr_b_port  <controller B Port>]<br>
 >             [-U|--cntrlr_user   <username>]<br>
 >             [-P|--cntrlr_pass   <password>]<br>
->             [-R|--rpmq_pass    <rabbitmq password>]<br>
 >             [-T|--taregt_build  <target build url>]<br>
 >             [--i|--bmc_ip   <bmc ip>]<br>
 >             [--u|--bmc_user   <bmc user>]<br>
