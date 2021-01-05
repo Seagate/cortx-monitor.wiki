@@ -1,42 +1,47 @@
-All prerequisites files are placed under `low-level/files/opt/seagate/sspl/prerequisites` directory.
-This sspl-prereqs.sh script is taking care of initializing consul and rabbitmq.
-
-Features:
-1. Installs consul and rabbitmq
-2. Feeds sspl.conf into consul
-3. Maintains cluster_id, node_id static until consul agent alive
-4. Starts  rabbitmq-server
-5. Creates user and queues on rabbitmq
+#SSPL Self Provisioning:
 
 Component: SSPL<br>
 System Supported: LDR_R2
 
+Onward LDR_R2, SSPL can be deployed and initialized without provisioner and HA.
+SSPL has dependency on 3rd party packages like consul and rabbitmq.
+
+1. sspl_dev_deploy.sh (Dev Purpose Only)
+`sspl_dev_deploy.sh` takes care of consul, rabbitmq and SSPL RPMS installation and initialization. (Dev Purpose Only)
+
+2. sspl_setup.sh
+/opt/seagate/cortx/sspl/bin/sspl_setup setup -p LDR_R2
+/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3
+
+
 TODO: Need to update CORTX_MONITOR_BASE_URL with main branch
 > CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/mariyappanp/cortx-monitor/EOS-15396_self_prv"
-
-> curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/prerequisites/sspl-prereqs.sh -o sspl-prereqs.sh; chmod a+x sspl-prereqs.sh; 
+> curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/prerequisites/sspl_dev_deploy.sh -o sspl_dev_deploy.sh; chmod a+x sspl_dev_deploy.sh; 
 
 Refer argument usage for better understanding
-> ./sspl-prereqs.sh -h<br><br>
+> ./sspl_dev_deploy.sh -h<br><br>
 >             [-V|--sspl_version  <LDR_R1, LDR_R2>]<br>
->             [-E|--env   <environment>]<br>
 >             [-N|--node  <Node name/id>]<br>
->             [-R|--rpmq_pass    <rabbitmq password>]<br>
 >             [-A|--cntrlr_a  <controller A IP>]<br>
 >             [-B|--cntrlr_b  <controller B IP>]<br>
 >             [--Ap|--cntrlr_a_port  <controller A Port>]<br>
 >             [--Bp|--cntrlr_b_port  <controller B Port>]<br>
 >             [-U|--cntrlr_user   <username>]<br>
 >             [-P|--cntrlr_pass   <password>]<br>
->             [-T|--taregt_build  <target build url>]<br>
+>             [--Ru|--rmq_user    <rabbitmq user>]<br>
+>             [--Rp|--rmq_passwd  <rabbitmq password>]<br>
 >             [--i|--bmc_ip   <bmc ip>]<br>
 >             [--u|--bmc_user   <bmc user>]<br>
 >             [--p|--bmc_pass   <bmc password>]<br>
+>             [-L|--local_rpms_path  <local rpms location>]<br>
+>             [-T|--taregt_build  <target build url>]<br>
+>             [--St|--storage_type   <storage type>]<br>
+>             [--Sr|--server_type    <server type>]<br>
 >             [--disable-sub-mgr]<br>
 >             [--standalone-installation]<br>
 >             [--cleanup]<br>
 >             [-h|--help]<br>
 
--R, -p, --p must be encrypted.
+-P, --Rp, --p must be passed as encrypted text.
 
-> ./sspl-prereqs.sh **-V** LDR_R2 **-N** srvnode-1 **-E** DEV **-R** 'gAAAAABf15O1SA3wTcbmoU01MAZA0B1dizWk_qnN0K_N8_4P-Gr_UGflQ1Qmz3Xf4VPHHM3416bj72m2FM2f-MU9EWgxGKvQTA==' **-A** 10.0.0.2 **-B** 10.0.0.3 **--Ap** 80 **--Bp** 80 **-U** manage **-P** 'gAAAAAB925O1SA3wTcAmoU01MkiA0B1dixY_snP0u_N2_3P-iR_SGflQ1Qmz3Xf4VPGGM3u16bj52s4FM3e-YU2EWgxGrvGUP==' **--i** 12.1.1.1 **--u** ADMIN **--p** ADMIN123 **--disable-sub-mgr** **--standalone-installation**
+> ./sspl_dev_deploy.sh -L /opt/seagate/MYRPMS --Ru sspluser -U manage -P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' --disable-sub-mgr --standalone-installation -T http://cortx-storage.colo.seagate.com/releases/cortx_builds/centos-7.8.2003/542/ --St virtual --Sr virtual --Rp  'gAAAAABf9Lpu_GED1rL7u8l87wgPF8XiLiNZtjQvjroah2JBLVdT2pYLNPvEqNXkmoQBc3MgC3He0sdQIgheZTkvcGqdZuQZww=='
