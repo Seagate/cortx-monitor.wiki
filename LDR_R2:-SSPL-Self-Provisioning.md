@@ -8,15 +8,9 @@ Onward LDR_R2, SSPL can be deployed and initialized without hard dependencies li
 
 Two steps to deploy and get SSPL in active state.
 
-1. sspl_dev_deploy.sh (Dev Purpose Only)
+**STEP 1: Deploy SSPL (Dev Purpose Only)**
 
 `sspl_dev_deploy.sh` takes care of consul, rabbitmq and SSPL RPMS installation and initialization. (Dev Purpose Only)
-
-2. sspl_setup.sh
-
-/opt/seagate/cortx/sspl/bin/sspl_setup setup -p LDR_R2
-/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3
-
 
 TODO: Need to update CORTX_MONITOR_BASE_URL with main branch
 > CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/mariyappanp/cortx-monitor/EOS-15396_self_prv"
@@ -64,3 +58,15 @@ scp /root/rpmbuild/RPMS/x86_64/* /root/MYRPMS
 scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 
 ./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 --Ru sspluser -A 10.0.0.2 -B 10.0.0.3 --Ap 80 --Bp 80 -U manage -P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' --Ru sspluser --Rp 'gAAAAABf9YcL7mFQT6ugQW7iSnmbmfQHTS8fqI3cyFPwI0TRRrYDvFhnK2vx6j-bH5CRcWo2EDER2XVqfbFbFWOIwoVqBhCLww==' -L /root/MYRPMS --standalone-installation --St 5u84 --Sr physical
+
+
+
+
+STEP 2: Setup SSPL
+
+/opt/seagate/cortx/sspl/bin/sspl_setup setup -p LDR_R2
+
+
+STEP 3: Join cluster on node1
+
+/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3
