@@ -59,14 +59,16 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 
 ./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 --Ru sspluser -A 10.0.0.2 -B 10.0.0.3 --Ap 80 --Bp 80 -U manage -P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' --Ru sspluser --Rp 'gAAAAABf9YcL7mFQT6ugQW7iSnmbmfQHTS8fqI3cyFPwI0TRRrYDvFhnK2vx6j-bH5CRcWo2EDER2XVqfbFbFWOIwoVqBhCLww==' -L /root/MYRPMS --standalone-installation --St 5u84 --Sr physical
 
+<br><br>
 
 
 
-STEP 2: Setup SSPL
+**STEP 2: Setup SSPL**
 
 /opt/seagate/cortx/sspl/bin/sspl_setup setup -p LDR_R2
+<br><br>
 
-
-STEP 3: Join cluster on node1
+**STEP 3: Join cluster on node1**
 
 /opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3
+<br><br>
