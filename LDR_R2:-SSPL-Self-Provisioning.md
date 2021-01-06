@@ -61,7 +61,22 @@ Refer argument usage for better understanding
 --standalone-installation --St 5u84 --Sr physical
 ```
 
-Building SSPL RPMS on Dev Machine
+<br>
+
+**STEP 2: Setup SSPL**
+
+```/opt/seagate/cortx/sspl/bin/sspl_setup setup -p LDR_R2```
+
+<br>
+
+**STEP 3: Join cluster on node1**
+
+```/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3```
+
+## Steps to deploy SSPL RPMS on Dev Machine
+
+**Generate SSPL RPMS**
+
 ```
 yum install -y git rpm-build autoconf automake libtool check-devel doxygen gcc openssl-devel graphviz python-pep8
 mkdir SSPL
@@ -74,7 +89,8 @@ mkdir -p /root/MYRPMS
 scp /root/rpmbuild/RPMS/x86_64/* /root/MYRPMS
 scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 ```
-Deploy SSPL using local RPMS
+
+**Deploy local SSPL RPMS**
 
 ```
 ./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 --Ru sspluser -A 10.0.0.2 -B 10.0.0.3 \
@@ -85,17 +101,5 @@ Deploy SSPL using local RPMS
 -L /root/MYRPMS \
 --standalone-installation --St 5u84 --Sr physical
 ```
-
-<br>
-
-**STEP 2: Setup SSPL**
-
-```/opt/seagate/cortx/sspl/bin/sspl_setup setup -p LDR_R2```
-
-<br>
-
-**STEP 3: Join cluster on node1**
-
-```/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3```
 
 <br><br><br><br>
