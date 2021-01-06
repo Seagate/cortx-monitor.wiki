@@ -1,4 +1,4 @@
-#SSPL Self Provisioning:
+SSPL Self Provisioning:
 
 Component: SSPL<br>
 System Supported: LDR_R2
