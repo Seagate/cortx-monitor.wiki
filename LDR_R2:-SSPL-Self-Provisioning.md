@@ -1,6 +1,7 @@
 **SSPL Self Provisioning:**
 
-Component: SSPL<br>
+Component: SSPL
+
 System Supported: LDR_R2
 
 Onward LDR_R2, SSPL can be deployed and initialized without provisioner and HA.
