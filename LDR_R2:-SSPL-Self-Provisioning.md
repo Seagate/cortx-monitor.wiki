@@ -7,6 +7,7 @@ System Supported: LDR_R2
 Onward LDR_R2, SSPL can be deployed and initialized without hard dependencies like provisioner and HA.
 
 Two steps to deploy and get SSPL in active state.
+<br><br>
 
 **STEP 1: Deploy SSPL (Dev Purpose Only)**
 
@@ -17,28 +18,29 @@ TODO: Need to update CORTX_MONITOR_BASE_URL with main branch
 > curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/prerequisites/sspl_dev_deploy.sh -o sspl_dev_deploy.sh; chmod a+x sspl_dev_deploy.sh; 
 
 Refer argument usage for better understanding
-> ./sspl_dev_deploy.sh -h<br><br>
-> >             [-V|--sspl_version  <LDR_R1, LDR_R2>]<br>
-> >             [-N|--node  <Node name/id>]<br>
-> >             [-A|--cntrlr_a  <controller A IP>]<br>
-> >             [-B|--cntrlr_b  <controller B IP>]<br>
-> >             [--Ap|--cntrlr_a_port  <controller A Port>]<br>
-> >             [--Bp|--cntrlr_b_port  <controller B Port>]<br>
-> >             [-U|--cntrlr_user   <username>]<br>
-> >             [-P|--cntrlr_pass   <password>]<br>
-> >             [--Ru|--rmq_user    <rabbitmq user>]<br>
-> >             [--Rp|--rmq_passwd  <rabbitmq password>]<br>
-> >             [--i|--bmc_ip   <bmc ip>]<br>
-> >             [--u|--bmc_user   <bmc user>]<br>
-> >             [--p|--bmc_pass   <bmc password>]<br>
-> >             [-L|--local_rpms_path  <local rpms location>]<br>
-> >             [-T|--taregt_build  <target build url>]<br>
-> >             [--St|--storage_type   <storage type>]<br>
-> >             [--Sr|--server_type    <server type>]<br>
-> >             [--disable-sub-mgr]<br>
-> >             [--standalone-installation]<br>
-> >             [--cleanup]<br>
-> >             [-h|--help]<br>
+<br>
+> ./sspl_dev_deploy.sh -h<br>
+>              [-V|--sspl_version  <LDR_R1, LDR_R2>]<br>
+>              [-N|--node  <Node name/id>]<br>
+>              [-A|--cntrlr_a  <controller A IP>]<br>
+>              [-B|--cntrlr_b  <controller B IP>]<br>
+>              [--Ap|--cntrlr_a_port  <controller A Port>]<br>
+>              [--Bp|--cntrlr_b_port  <controller B Port>]<br>
+>              [-U|--cntrlr_user   <username>]<br>
+>              [-P|--cntrlr_pass   <password>]<br>
+>              [--Ru|--rmq_user    <rabbitmq user>]<br>
+>              [--Rp|--rmq_passwd  <rabbitmq password>]<br>
+>              [--i|--bmc_ip   <bmc ip>]<br>
+>              [--u|--bmc_user   <bmc user>]<br>
+>              [--p|--bmc_pass   <bmc password>]<br>
+>              [-L|--local_rpms_path  <local rpms location>]<br>
+>              [-T|--taregt_build  <target build url>]<br>
+>              [--St|--storage_type   <storage type>]<br>
+>              [--Sr|--server_type    <server type>]<br>
+>              [--disable-sub-mgr]<br>
+>              [--standalone-installation]<br>
+>              [--cleanup]<br>
+>              [-h|--help]<br>
 
 -P, --Rp, --p must be passed as encrypted text.
 
