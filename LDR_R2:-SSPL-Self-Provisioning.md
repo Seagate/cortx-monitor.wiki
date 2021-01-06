@@ -61,7 +61,7 @@ Refer argument usage for better understanding
 --Ru sspluser \
 --Rp 'gAAAAABf9YcL7mFQT6ugQW7iSbmfQHTS8fqI3cyFPwI0TRRrYDvFhnK2vx6j-bH5CRcWo2EDER2XVqfbFbFWOIwoVqBhCLww==' \
 -T http://cortx-storage.colo.seagate.com/releases/cortx_builds/centos-7.8.2003/542/ \
---standalone-installation --St 5u84 --Sr physical
+--standalone_installation --St 5u84 --Sr physical
 ```
 
 `-T` --> Target build URL
@@ -106,7 +106,7 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 --Ru sspluser \
 --Rp 'gAAAAABf9YcL7mFQT6ugQW7iSbmfQHTS8fqI3cyFPwI0TRRrYDvFhnK2vx6j-bH5CRcWo2EDER2XVqfbFbFWOIwoVqBhCLww==' \
 -L /root/MYRPMS \
---standalone-installation --St 5u84 --Sr physical
+--standalone_installation --St 5u84 --Sr physical
 ```
 
 **STEP 3: Setup SSPL**
