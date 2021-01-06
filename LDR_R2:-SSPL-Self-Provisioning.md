@@ -26,30 +26,30 @@ chmod a+x sspl_dev_deploy.sh
 Refer argument usage for better understanding
 
 ```./sspl_dev_deploy.sh -h
-    [-V|--sspl_version  <LDR_R1, LDR_R2>]<br>
-    [-N|--node  <Node name/id>]<br>
-    [-A|--cntrlr_a  <controller A IP>]<br>
-    [-B|--cntrlr_b  <controller B IP>]<br>
-    [--Ap|--cntrlr_a_port  <controller A Port>]<br>
-    [--Bp|--cntrlr_b_port  <controller B Port>]<br>
-    [-U|--cntrlr_user   <username>]<br>
-    [-P|--cntrlr_pass   <password>]<br>
-    [--Ru|--rmq_user    <rabbitmq user>]<br>
-    [--Rp|--rmq_passwd  <rabbitmq password>]<br>
-    [--i|--bmc_ip   <bmc ip>]<br>
-    [--u|--bmc_user   <bmc user>]<br>
-    [--p|--bmc_pass   <bmc password>]<br>
-    [-L|--local_rpms_path  <local rpms location>]<br>
-    [-T|--taregt_build  <target build url>]<br>
-    [--St|--storage_type   <storage type>]<br>
-    [--Sr|--server_type    <server type>]<br>
-    [--disable-sub-mgr]<br>
-    [--standalone-installation]<br>
-    [--cleanup]<br>
-    [-h|--help]<br>
+    [-V|--sspl_version   <LDR_R2>]
+    [-N|--node           <Node name/id>]
+    [-A|--cntrlr_a       <controller A IP>]
+    [-B|--cntrlr_b       <controller B IP>]
+    [--Ap|--cntrlr_a_port     <controller A Port>]
+    [--Bp|--cntrlr_b_port     <controller B Port>]
+    [-U|--cntrlr_user    <username>]
+    [-P|--cntrlr_pass    <password>]
+    [--Ru|--rmq_user     <rabbitmq user>]
+    [--Rp|--rmq_passwd   <rabbitmq password>]
+    [--i|--bmc_ip        <bmc ip>]
+    [--u|--bmc_user      <bmc user>]
+    [--p|--bmc_pass      <bmc password>]
+    [-L|--local_rpms_path     <local rpms location>]
+    [-T|--taregt_build        <target build url>]
+    [--St|--storage_type      <storage type>]
+    [--Sr|--server_type       <server type>]
+    [--disable-sub-mgr]
+    [--standalone_installation]
+    [--cleanup]
+    [-h|--help]
 ```
 
--P, --Rp, --p must be passed as encrypted text.
+`-P`, `--Rp`, `--p` must be passed as encrypted text.
 
 > ./sspl_dev_deploy.sh -L /opt/seagate/MYRPMS --Ru sspluser -U manage -P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' --disable-sub-mgr --standalone-installation -T http://cortx-storage.colo.seagate.com/releases/cortx_builds/centos-7.8.2003/542/ --St virtual --Sr virtual --Rp  'gAAAAABf9Lpu_GED1rL7u8l87wgPF8XiLiNZtjQvjroah2JBLVdT2pYLNPvEqNXkmoQBc3MgC3He0sdQIgheZTkvcGqdZuQZww=='
 
