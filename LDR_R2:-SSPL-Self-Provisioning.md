@@ -1,12 +1,13 @@
-**SSPL Self Provisioning:**
 
 Component: SSPL
 
 System Supported: LDR_R2
 
+Dependency: cortx-utils
+
 Onward LDR_R2, SSPL can be deployed and initialized without hard dependencies like provisioner and HA.
 
-Two steps to deploy and get SSPL in active state.
+**Steps to deploy and get SSPL in active state**
 <br><br>
 
 **STEP 1: Deploy SSPL (Dev Purpose Only)**
@@ -21,7 +22,7 @@ curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/prerequisites/sspl
 
 chmod a+x sspl_dev_deploy.sh
 ```
-
+<br>
 
 Refer argument usage for better understanding
 
@@ -70,7 +71,12 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 Deploy SSPL using local RPMS
 
 ```
-./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 --Ru sspluser -A 10.0.0.2 -B 10.0.0.3 --Ap 80 --Bp 80 -U manage -P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' --Ru sspluser --Rp 'gAAAAABf9YcL7mFQT6ugQW7iSnmbmfQHTS8fqI3cyFPwI0TRRrYDvFhnK2vx6j-bH5CRcWo2EDER2XVqfbFbFWOIwoVqBhCLww==' **-L** /root/MYRPMS --standalone-installation --St 5u84 --Sr physical
+./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 --Ru sspluser -A 10.0.0.2 -B 10.0.0.3 \
+--Ap 80 --Bp 80 -U manage \
+-P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' \
+--Ru sspluser \
+--Rp 'gAAAAABf9YcL7mFQT6ugQW7iSbmfQHTS8fqI3cyFPwI0TRRrYDvFhnK2vx6j-bH5CRcWo2EDER2XVqfbFbFWOIwoVqBhCLww==' \
+-L /root/MYRPMS --standalone-installation --St 5u84 --Sr physical
 ```
 
 <br><br>
