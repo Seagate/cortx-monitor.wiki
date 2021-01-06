@@ -14,9 +14,11 @@ Two steps to deploy and get SSPL in active state.
 `sspl_dev_deploy.sh` takes care of consul, rabbitmq and SSPL RPMS installation and initialization. (Dev Purpose Only)
 
 TODO: Need to update CORTX_MONITOR_BASE_URL with main branch
-> CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/mariyappanp/cortx-monitor/EOS-15396_self_prv"
-> curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/prerequisites/sspl_dev_deploy.sh -o sspl_dev_deploy.sh; chmod a+x sspl_dev_deploy.sh; 
-
+```
+CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/mariyappanp/cortx-monitor/EOS-15396_self_prv"
+curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/prerequisites/sspl_dev_deploy.sh -o sspl_dev_deploy.sh; chmod a+x sspl_dev_deploy.sh; 
+```
+<br>
 Refer argument usage for better understanding
 <br>
 ```
