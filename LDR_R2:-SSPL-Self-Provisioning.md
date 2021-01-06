@@ -19,13 +19,11 @@ CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/mariyappanp/cortx-moni
 
 curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/prerequisites/sspl_dev_deploy.sh -o sspl_dev_deploy.sh
 
-chmod a+x sspl_dev_deploy.sh
-```
+chmod a+x sspl_dev_deploy.sh```
 <br>
 Refer argument usage for better understanding
 <br>
-```
-./sspl_dev_deploy.sh -h
+```./sspl_dev_deploy.sh -h
     [-V|--sspl_version  <LDR_R1, LDR_R2>]<br>
     [-N|--node  <Node name/id>]<br>
     [-A|--cntrlr_a  <controller A IP>]<br>
@@ -46,8 +44,7 @@ Refer argument usage for better understanding
     [--disable-sub-mgr]<br>
     [--standalone-installation]<br>
     [--cleanup]<br>
-    [-h|--help]<br>
-```
+    [-h|--help]<br>```
 
 -P, --Rp, --p must be passed as encrypted text.
 
