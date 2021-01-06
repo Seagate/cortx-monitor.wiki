@@ -77,7 +77,7 @@ Refer argument usage for better understanding
 
 <br>
 
-## Steps to deploy SSPL RPMS on Dev Machine
+## Steps to Deploy SSPL RPMS on Dev Machine
 
 **STEP 1: Generate SSPL RPMS**
 
