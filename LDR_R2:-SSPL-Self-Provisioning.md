@@ -19,7 +19,7 @@ TODO: Need to update CORTX_MONITOR_BASE_URL with main branch
 
 Refer argument usage for better understanding
 <br>
-`
+```
 > ./sspl_dev_deploy.sh -h
     [-V|--sspl_version  <LDR_R1, LDR_R2>]<br>
     [-N|--node  <Node name/id>]<br>
@@ -42,7 +42,7 @@ Refer argument usage for better understanding
     [--standalone-installation]<br>
     [--cleanup]<br>
     [-h|--help]<br>
-`
+```
 
 -P, --Rp, --p must be passed as encrypted text.
 
