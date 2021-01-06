@@ -78,14 +78,13 @@ Deploy SSPL using local RPMS
 -L /root/MYRPMS --standalone-installation --St 5u84 --Sr physical
 ```
 
-<br><br>
-
-
+<br>
 
 **STEP 2: Setup SSPL**
 
 ```/opt/seagate/cortx/sspl/bin/sspl_setup setup -p LDR_R2```
-<br><br>
+
+<br>
 
 **STEP 3: Join cluster on node1**
 
