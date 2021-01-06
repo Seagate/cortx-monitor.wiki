@@ -9,9 +9,11 @@ Onward LDR_R2, SSPL can be deployed and initialized without hard dependencies li
 Two steps to deploy and get SSPL in active state.
 
 1. sspl_dev_deploy.sh (Dev Purpose Only)
+
 `sspl_dev_deploy.sh` takes care of consul, rabbitmq and SSPL RPMS installation and initialization. (Dev Purpose Only)
 
 2. sspl_setup.sh
+
 /opt/seagate/cortx/sspl/bin/sspl_setup setup -p LDR_R2
 /opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3
 
