@@ -83,5 +83,6 @@ Building SSPL RPMS on Dev Machine
 **STEP 3: Join cluster on node1**
 
 /opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3
-<br><br>
+
+<br><br><br><br><br><br><br><br>
 ***
