@@ -25,7 +25,8 @@ TODO: Need to update CORTX_MONITOR_BASE_URL with main branch
 
 Refer argument usage for better understanding
 
-```./sspl_dev_deploy.sh -h
+```
+./sspl_dev_deploy.sh -h
     [-V|--sspl_version   <LDR_R2>]
     [-N|--node           <Node name/id>]
     [-A|--cntrlr_a       <controller A IP>]
