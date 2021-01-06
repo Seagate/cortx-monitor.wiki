@@ -51,22 +51,25 @@ Refer argument usage for better understanding
 
 `-P`, `--Rp`, `--p` must be passed as encrypted text.
 
-> ./sspl_dev_deploy.sh -L /opt/seagate/MYRPMS --Ru sspluser -U manage -P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' --disable-sub-mgr --standalone-installation -T http://cortx-storage.colo.seagate.com/releases/cortx_builds/centos-7.8.2003/542/ --St virtual --Sr virtual --Rp  'gAAAAABf9Lpu_GED1rL7u8l87wgPF8XiLiNZtjQvjroah2JBLVdT2pYLNPvEqNXkmoQBc3MgC3He0sdQIgheZTkvcGqdZuQZww=='
+```./sspl_dev_deploy.sh --Ru sspluser -U manage -P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' --disable-sub-mgr --standalone-installation -T http://cortx-storage.colo.seagate.com/releases/cortx_builds/centos-7.8.2003/542/ --St virtual --Sr virtual --Rp 'gAAAAABf9Lpu_GED1rL7u8l87wgPF8XiLiNZtjQvjroah2JBLVdT2pYLNPvEqNXkmoQBc3MgC3He0sdQIgheZTkvcGqdZuQZww=='
+```
 
+Building SSPL RPMS on Dev Machine
+> yum install -y git rpm-build autoconf automake libtool check-devel doxygen gcc openssl-devel graphviz python-pep8
+> mkdir SSPL
+> cd SSPL
+> git clone git@github.com:mariyappanp/cortx-monitor.git
+> cd cortx-monitor
+> cat VERSION    --> This should be 2.0.0 if not, checkout to correct repo
+> ./jenkins/build.sh
+> mkdir -p /root/MYRPMS
+> scp /root/rpmbuild/RPMS/x86_64/* /root/MYRPMS
+> scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
+<br>
 
-Building SSPL RPMS:
-yum install -y git rpm-build autoconf automake libtool check-devel doxygen gcc openssl-devel graphviz python-pep8
-mkdir SSPL
-cd SSPL
-git clone git@github.com:mariyappanp/cortx-monitor.git
-cd cortx-monitor
-cat VERSION    --> This should be 2.0.0 if not, checkout to correct repo
-./jenkins/build.sh
-mkdir /root/MYRPMS
-scp /root/rpmbuild/RPMS/x86_64/* /root/MYRPMS
-scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
-
+```
 ./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 --Ru sspluser -A 10.0.0.2 -B 10.0.0.3 --Ap 80 --Bp 80 -U manage -P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' --Ru sspluser --Rp 'gAAAAABf9YcL7mFQT6ugQW7iSnmbmfQHTS8fqI3cyFPwI0TRRrYDvFhnK2vx6j-bH5CRcWo2EDER2XVqfbFbFWOIwoVqBhCLww==' -L /root/MYRPMS --standalone-installation --St 5u84 --Sr physical
+```
 
 <br><br>
 
@@ -81,3 +84,4 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 
 /opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3
 <br><br>
+***
