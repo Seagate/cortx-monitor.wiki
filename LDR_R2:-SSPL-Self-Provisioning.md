@@ -4,8 +4,9 @@ Component: SSPL
 
 System Supported: LDR_R2
 
-Onward LDR_R2, SSPL can be deployed and initialized without provisioner and HA.
-SSPL has dependency on 3rd party packages like consul and rabbitmq.
+Onward LDR_R2, SSPL can be deployed and initialized without hard dependencies like provisioner and HA.
+
+Two steps to deploy and get SSPL in active state.
 
 1. sspl_dev_deploy.sh (Dev Purpose Only)
 `sspl_dev_deploy.sh` takes care of consul, rabbitmq and SSPL RPMS installation and initialization. (Dev Purpose Only)
