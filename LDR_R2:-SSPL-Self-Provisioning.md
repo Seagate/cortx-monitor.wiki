@@ -6,14 +6,11 @@ System Supported: LDR_R2
 Dependency: cortx-utils
 
 Onward LDR_R2, SSPL can be deployed and initialized without hard dependencies like provisioner and HA.
-
+<br>
 ## Steps to deploy and get SSPL in active state
 
 **STEP 1: Deploy SSPL (Dev Purpose Only)**
 
-`sspl_dev_deploy.sh` takes care of consul, rabbitmq and SSPL RPMS installation and initialization. (Dev Purpose Only)
-
-TODO: Need to update CORTX_MONITOR_BASE_URL with main branch
 ```
 CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/mariyappanp/cortx-monitor/EOS-15396_self_prv"
 
@@ -21,6 +18,8 @@ curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/prerequisites/sspl
 
 chmod a+x sspl_dev_deploy.sh
 ```
+`sspl_dev_deploy.sh` takes care of consul, rabbitmq and SSPL RPMS installation and initialization. (Dev Purpose Only)
+TODO: Need to update CORTX_MONITOR_BASE_URL with main branch
 <br>
 
 Refer argument usage for better understanding
