@@ -56,21 +56,21 @@ Refer argument usage for better understanding
 
 Building SSPL RPMS on Dev Machine
 ```
-   yum install -y git rpm-build autoconf automake libtool check-devel doxygen gcc openssl-devel graphviz python-pep8
-   mkdir SSPL
-   cd SSPL
-   git clone git@github.com:mariyappanp/cortx-monitor.git
-   cd cortx-monitor
-   cat VERSION    --> This should be 2.0.0 if not, checkout to correct repo
-   ./jenkins/build.sh
-   mkdir -p /root/MYRPMS
-   scp /root/rpmbuild/RPMS/x86_64/* /root/MYRPMS
-   scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
+yum install -y git rpm-build autoconf automake libtool check-devel doxygen gcc openssl-devel graphviz python-pep8
+mkdir SSPL
+cd SSPL
+git clone git@github.com:mariyappanp/cortx-monitor.git
+cd cortx-monitor
+cat VERSION    --> This should be 2.0.0 if not, checkout to correct repo
+./jenkins/build.sh
+mkdir -p /root/MYRPMS
+scp /root/rpmbuild/RPMS/x86_64/* /root/MYRPMS
+scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 ```
-<br>
+Deploy SSPL using local RPMS
 
 ```
-./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 --Ru sspluser -A 10.0.0.2 -B 10.0.0.3 --Ap 80 --Bp 80 -U manage -P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' --Ru sspluser --Rp 'gAAAAABf9YcL7mFQT6ugQW7iSnmbmfQHTS8fqI3cyFPwI0TRRrYDvFhnK2vx6j-bH5CRcWo2EDER2XVqfbFbFWOIwoVqBhCLww==' -L /root/MYRPMS --standalone-installation --St 5u84 --Sr physical
+./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 --Ru sspluser -A 10.0.0.2 -B 10.0.0.3 --Ap 80 --Bp 80 -U manage -P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' --Ru sspluser --Rp 'gAAAAABf9YcL7mFQT6ugQW7iSnmbmfQHTS8fqI3cyFPwI0TRRrYDvFhnK2vx6j-bH5CRcWo2EDER2XVqfbFbFWOIwoVqBhCLww==' **-L** /root/MYRPMS --standalone-installation --St 5u84 --Sr physical
 ```
 
 <br><br>
