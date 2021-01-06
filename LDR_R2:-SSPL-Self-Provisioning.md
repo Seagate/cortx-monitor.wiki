@@ -19,28 +19,30 @@ TODO: Need to update CORTX_MONITOR_BASE_URL with main branch
 
 Refer argument usage for better understanding
 <br>
-> ./sspl_dev_deploy.sh -h<br>
->              [-V|--sspl_version  <LDR_R1, LDR_R2>]<br>
->              [-N|--node  <Node name/id>]<br>
->              [-A|--cntrlr_a  <controller A IP>]<br>
->              [-B|--cntrlr_b  <controller B IP>]<br>
->              [--Ap|--cntrlr_a_port  <controller A Port>]<br>
->              [--Bp|--cntrlr_b_port  <controller B Port>]<br>
->              [-U|--cntrlr_user   <username>]<br>
->              [-P|--cntrlr_pass   <password>]<br>
->              [--Ru|--rmq_user    <rabbitmq user>]<br>
->              [--Rp|--rmq_passwd  <rabbitmq password>]<br>
->              [--i|--bmc_ip   <bmc ip>]<br>
->              [--u|--bmc_user   <bmc user>]<br>
->              [--p|--bmc_pass   <bmc password>]<br>
->              [-L|--local_rpms_path  <local rpms location>]<br>
->              [-T|--taregt_build  <target build url>]<br>
->              [--St|--storage_type   <storage type>]<br>
->              [--Sr|--server_type    <server type>]<br>
->              [--disable-sub-mgr]<br>
->              [--standalone-installation]<br>
->              [--cleanup]<br>
->              [-h|--help]<br>
+`
+> ./sspl_dev_deploy.sh -h
+    [-V|--sspl_version  <LDR_R1, LDR_R2>]<br>
+    [-N|--node  <Node name/id>]<br>
+    [-A|--cntrlr_a  <controller A IP>]<br>
+    [-B|--cntrlr_b  <controller B IP>]<br>
+    [--Ap|--cntrlr_a_port  <controller A Port>]<br>
+    [--Bp|--cntrlr_b_port  <controller B Port>]<br>
+    [-U|--cntrlr_user   <username>]<br>
+    [-P|--cntrlr_pass   <password>]<br>
+    [--Ru|--rmq_user    <rabbitmq user>]<br>
+    [--Rp|--rmq_passwd  <rabbitmq password>]<br>
+    [--i|--bmc_ip   <bmc ip>]<br>
+    [--u|--bmc_user   <bmc user>]<br>
+    [--p|--bmc_pass   <bmc password>]<br>
+    [-L|--local_rpms_path  <local rpms location>]<br>
+    [-T|--taregt_build  <target build url>]<br>
+    [--St|--storage_type   <storage type>]<br>
+    [--Sr|--server_type    <server type>]<br>
+    [--disable-sub-mgr]<br>
+    [--standalone-installation]<br>
+    [--cleanup]<br>
+    [-h|--help]<br>
+`
 
 -P, --Rp, --p must be passed as encrypted text.
 
