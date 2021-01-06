@@ -7,7 +7,7 @@ Dependency: cortx-utils
 
 Onward LDR_R2, SSPL can be deployed and initialized without hard dependencies like provisioner and HA.
 <br>
-## Steps to deploy and get SSPL in active state
+## Steps to Deploy and Get SSPL in Active State
 
 **STEP 1: Deploy SSPL (Dev Purpose Only)**
 
