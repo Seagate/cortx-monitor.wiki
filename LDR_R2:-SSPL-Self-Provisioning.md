@@ -73,6 +73,8 @@ Refer argument usage for better understanding
 
 ```/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3```
 
+<br>
+
 ## Steps to deploy SSPL RPMS on Dev Machine
 
 **Generate SSPL RPMS**
