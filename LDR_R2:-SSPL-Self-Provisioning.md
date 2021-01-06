@@ -3,10 +3,10 @@ Component: SSPL
 
 System Supported: LDR_R2
 
-Dependency: cortx-utils
-
 Onward LDR_R2, SSPL can be deployed and initialized without hard dependencies like provisioner and HA.
+
 <br>
+
 ## Steps to Deploy and Get SSPL in Active State
 
 **STEP 1: Deploy SSPL (Dev Purpose Only)**
@@ -18,9 +18,11 @@ curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/prerequisites/sspl
 
 chmod a+x sspl_dev_deploy.sh
 ```
+
 `sspl_dev_deploy.sh` takes care of consul, rabbitmq and SSPL RPMS installation and initialization. (Dev Purpose Only)
 
 TODO: Need to update CORTX_MONITOR_BASE_URL with main branch
+
 <br>
 
 Refer argument usage for better understanding
@@ -61,6 +63,7 @@ Refer argument usage for better understanding
 -T http://cortx-storage.colo.seagate.com/releases/cortx_builds/centos-7.8.2003/542/ \
 --standalone-installation --St 5u84 --Sr physical
 ```
+
 `-T` --> Target build URL
 
 <br>
