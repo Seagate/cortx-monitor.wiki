@@ -53,7 +53,7 @@ Refer argument usage for better understanding
 `-P`, `--Rp`, `--p` must be passed as encrypted text.
 
 ```
-./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 --Ru sspluser -A 10.0.0.2 -B 10.0.0.3 \
+./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 -A 10.0.0.2 -B 10.0.0.3 \
 --Ap 80 --Bp 80 -U manage \
 -P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' \
 --Ru sspluser \
@@ -96,7 +96,7 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 **STEP 2: Deploy local SSPL RPMS**
 
 ```
-./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 --Ru sspluser -A 10.0.0.2 -B 10.0.0.3 \
+./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 -A 10.0.0.2 -B 10.0.0.3 \
 --Ap 80 --Bp 80 -U manage \
 -P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' \
 --Ru sspluser \
