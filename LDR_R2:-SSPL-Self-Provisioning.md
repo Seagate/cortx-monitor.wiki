@@ -25,7 +25,7 @@ chmod a+x sspl_dev_deploy.sh
 Refer argument usage for better understanding
 <br>
 ```
-> ./sspl_dev_deploy.sh -h
+./sspl_dev_deploy.sh -h
     [-V|--sspl_version  <LDR_R1, LDR_R2>]<br>
     [-N|--node  <Node name/id>]<br>
     [-A|--cntrlr_a  <controller A IP>]<br>
