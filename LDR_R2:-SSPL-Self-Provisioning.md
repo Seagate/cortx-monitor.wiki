@@ -126,7 +126,7 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 
 <br>
 
-To install SSPL RPMS from specific build
+In case the deployment is build specific, then build url must be passed.
 
 ```
 ./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 -A 10.0.0.2 -B 10.0.0.3 \
