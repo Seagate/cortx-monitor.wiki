@@ -79,7 +79,7 @@ Refer argument usage for better understanding
 
 **STEP 1: Setup yum repos**
 
-Setup yum repo for non-build type of SSPL deployment
+Setup yum repo for local SSPL RPMS deployment
 
 ```
 ./sspl_dev_deploy.sh --setup_repo
