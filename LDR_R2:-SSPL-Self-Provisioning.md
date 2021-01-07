@@ -16,7 +16,7 @@ System Supported: LDR_R2
 
 <br>
 
-## Steps to Deploy and Get SSPL in Active State
+## Steps to initialize SSPL
 
 **STEP 1: Setup SSPL**
 
@@ -30,7 +30,9 @@ System Supported: LDR_R2
 
 <br>
 
-**STEP 1: Deploy SSPL (Dev Purpose Only)**
+## Steps to deploy SSPL (Dev Purpose Only)
+
+**STEP 1: Deploy SSPL**
 
 ```
 CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/mariyappanp/cortx-monitor/EOS-15396_self_prv"
