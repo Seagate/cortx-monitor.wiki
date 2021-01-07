@@ -104,6 +104,7 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 -L /root/MYRPMS \
 --St virtual --Sr virtual --standalone_installation ;
 ```
+`-L` --> Local RPMS path
 
 **STEP 3: Setup SSPL**
 
