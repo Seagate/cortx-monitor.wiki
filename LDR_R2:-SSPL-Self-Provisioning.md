@@ -26,7 +26,7 @@ System Supported: LDR_R2
 
 <br>
 
-## Steps to deploy SSPL (**Dev Purpose Only)
+## Steps to deploy SSPL on Dev Machine (**Dev Purpose Only)
 
 **Pre-requisites:**
 
@@ -72,8 +72,6 @@ Refer argument usage for better understanding
 ```
 
 <br>
-
-## Steps to Deploy SSPL RPMS on Dev Machine
 
 **STEP 1: Generate SSPL RPMS**
 
