@@ -38,6 +38,7 @@ curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/prerequisites/sspl
 chmod a+x sspl_dev_deploy.sh
 
 ./sspl_dev_deploy.sh --cleanup
+./sspl_dev_deploy.sh --setup_repo
 ```
 
 `sspl_dev_deploy.sh` takes care of consul, rabbitmq and SSPL RPMS installation and initialization. (Dev Purpose Only)
