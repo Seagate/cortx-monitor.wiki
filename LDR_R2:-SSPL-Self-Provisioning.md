@@ -20,8 +20,6 @@ System Supported: LDR_R2
 
 ```/opt/seagate/cortx/sspl/bin/sspl_setup setup -p LDR_R2```
 
-<br>
-
 **STEP 2: Join cluster on node1**
 
 ```/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3```
@@ -30,7 +28,7 @@ System Supported: LDR_R2
 
 ## Steps to deploy SSPL (**Dev Purpose Only)
 
-**STEP 1: Deploy SSPL**
+**Pre-requisites:**
 
 ```
 CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/mariyappanp/cortx-monitor/EOS-15396_self_prv"
