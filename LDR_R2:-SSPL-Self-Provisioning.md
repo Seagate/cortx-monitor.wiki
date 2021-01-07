@@ -28,7 +28,7 @@ System Supported: LDR_R2
 
 <br>
 
-## Steps to deploy SSPL (Dev Purpose Only)
+## Steps to deploy SSPL (**Dev Purpose Only)
 
 **STEP 1: Deploy SSPL**
 
