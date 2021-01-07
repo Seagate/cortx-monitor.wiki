@@ -16,7 +16,7 @@ System Supported: LDR_R2
 
 <br>
 
-## Steps to initialize SSPL
+### Steps to initialize SSPL
 
 **STEP 1: Setup SSPL**
 
