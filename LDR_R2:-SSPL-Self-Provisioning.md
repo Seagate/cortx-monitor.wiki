@@ -71,6 +71,8 @@ Refer argument usage for better understanding
     [--Sr|--server_type       <server type>]
     [--disable-sub-mgr]
     [--standalone_installation]
+    [--initialize_sspl]
+    [--setup_repo]
     [--cleanup]
     [-h|--help]
 ```
@@ -87,7 +89,7 @@ Setup yum repo for local SSPL RPMS deployment
 
 <br>
 
-Setup yum repo for build specific deployment
+In case if the deployment is build specific, the setup yum repo using the build url.
 
 ```
 ./sspl_dev_deploy.sh --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx_builds/centos-7.8.2003/542/
