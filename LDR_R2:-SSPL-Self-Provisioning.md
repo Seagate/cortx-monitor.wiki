@@ -14,8 +14,6 @@ System Supported: LDR_R2
 * Ensure consul & rabbitmq-server RPMs installed
 * Ensure SSPL RPMs are installed
 
-<br>
-
 ### Steps to initialize SSPL
 
 **STEP 1: Setup SSPL**
