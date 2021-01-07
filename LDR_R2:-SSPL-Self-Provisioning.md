@@ -73,21 +73,6 @@ Refer argument usage for better understanding
     [-h|--help]
 ```
 
-To install SSPL RPMS from specific build
-
-```
-./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 -A 10.0.0.2 -B 10.0.0.3 \
---Ap 80 --Bp 80 -U manage -P '!manage' \
---Ru sspluser --Rp 'sspl4ever' \
--T http://cortx-storage.colo.seagate.com/releases/cortx_builds/centos-7.8.2003/542/ \
---St 5u84 --Sr physical --standalone_installation ;
-```
-
-`-T` --> Target build URL
-
-<br>
-
-
 <br>
 
 ## Steps to Deploy SSPL RPMS on Dev Machine
@@ -118,6 +103,20 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 ```
 
 `-L` --> Local RPMS path
+
+<br>
+
+To install SSPL RPMS from specific build
+
+```
+./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 -A 10.0.0.2 -B 10.0.0.3 \
+--Ap 80 --Bp 80 -U manage -P '!manage' \
+--Ru sspluser --Rp 'sspl4ever' \
+-T http://cortx-storage.colo.seagate.com/releases/cortx_builds/centos-7.8.2003/542/ \
+--St 5u84 --Sr physical --standalone_installation ;
+```
+
+`-T` --> Target build URL
 
 <br>
 
