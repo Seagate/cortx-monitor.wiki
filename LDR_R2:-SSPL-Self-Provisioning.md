@@ -36,6 +36,8 @@ CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/mariyappanp/cortx-moni
 curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/prerequisites/sspl_dev_deploy.sh -o sspl_dev_deploy.sh
 
 chmod a+x sspl_dev_deploy.sh
+
+./sspl_dev_deploy.sh --cleanup
 ```
 
 `sspl_dev_deploy.sh` takes care of consul, rabbitmq and SSPL RPMS installation and initialization. (Dev Purpose Only)
