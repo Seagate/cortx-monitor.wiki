@@ -75,8 +75,6 @@ Refer argument usage for better understanding
 
 **STEP 1: Setup yum repos**
 
-<br>
-
 Setup yum repo for non-build type of SSPL deployment
 
 ```
