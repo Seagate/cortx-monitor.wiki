@@ -73,7 +73,27 @@ Refer argument usage for better understanding
 
 <br>
 
-**STEP 1: Generate SSPL RPMS**
+**STEP 1: Setup yum repos**
+
+<br>
+
+Setup yum repo for non-build type of SSPL deployment
+
+```
+./sspl_dev_deploy.sh --setup_repo
+```
+
+<br>
+
+Setup yum repo for build specific deployment
+
+```
+./sspl_dev_deploy.sh --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx_builds/centos-7.8.2003/542/
+```
+
+<br>
+
+**STEP 2: Generate SSPL RPMS**
 
 ```
 yum install -y git rpm-build autoconf automake libtool check-devel doxygen gcc openssl-devel graphviz python-pep8
@@ -88,7 +108,7 @@ scp /root/rpmbuild/RPMS/x86_64/* /root/MYRPMS
 scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 ```
 
-**STEP 2: Deploy local SSPL RPMS**
+**STEP 3: Deploy local SSPL RPMS**
 
 ```
 ./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 -A 10.0.0.2 -B 10.0.0.3 \
@@ -116,13 +136,13 @@ To install SSPL RPMS from specific build
 
 <br>
 
-**STEP 3: Setup SSPL**
+**STEP 4: Setup SSPL**
 
 ```/opt/seagate/cortx/sspl/bin/sspl_setup setup -p LDR_R2```
 
 <br>
 
-**STEP 4: Join cluster on node1**
+**STEP 5: Join cluster on node1**
 
 ```/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3```
 
