@@ -106,7 +106,7 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 --Ru sspluser \
 --Rp 'gAAAAABf9YcL7mFQT6ugQW7iSbmfQHTS8fqI3cyFPwI0TRRrYDvFhnK2vx6j-bH5CRcWo2EDER2XVqfbFbFWOIwoVqBhCLww==' \
 -L /root/MYRPMS \
---standalone_installation --St virtual --Sr virtual
+--standalone_installation --St virtual --Sr virtual;
 ```
 
 **STEP 3: Setup SSPL**
