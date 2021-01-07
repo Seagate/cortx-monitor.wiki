@@ -11,7 +11,7 @@ System Supported: LDR_R2
 
 **Pre-requisites:**
 * Ensure yum repos are set
-* Ensure consul & rabbitmq-server RPMs installed
+* Ensure consul & rabbitmq-server, cortx-py-utils RPMs installed
 * Ensure SSPL RPMs are installed
 
 ### Steps to initialize SSPL
