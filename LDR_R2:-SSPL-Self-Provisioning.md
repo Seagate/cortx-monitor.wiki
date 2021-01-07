@@ -106,6 +106,7 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 ```
 `-L` --> Local RPMS path
 
+
 **STEP 3: Setup SSPL**
 
 ```/opt/seagate/cortx/sspl/bin/sspl_setup setup -p LDR_R2```
