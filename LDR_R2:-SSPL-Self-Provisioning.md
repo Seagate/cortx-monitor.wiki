@@ -56,12 +56,10 @@ Refer argument usage for better understanding
 
 ```
 ./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 -A 10.0.0.2 -B 10.0.0.3 \
---Ap 80 --Bp 80 -U manage \
--P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' \
---Ru sspluser \
---Rp 'gAAAAABf9YcL7mFQT6ugQW7iSbmfQHTS8fqI3cyFPwI0TRRrYDvFhnK2vx6j-bH5CRcWo2EDER2XVqfbFbFWOIwoVqBhCLww==' \
+--Ap 80 --Bp 80 -U manage -P '!manage' \
+--Ru sspluser --Rp 'sspl4ever' \
 -T http://cortx-storage.colo.seagate.com/releases/cortx_builds/centos-7.8.2003/542/ \
---standalone_installation --St 5u84 --Sr physical
+--St 5u84 --Sr physical --standalone_installation ;
 ```
 
 `-T` --> Target build URL
@@ -101,12 +99,10 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 
 ```
 ./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 -A 10.0.0.2 -B 10.0.0.3 \
---Ap 80 --Bp 80 -U manage \
--P 'gAAAAABf9D_3hXXdUlQGz7JqRneRoxFfsqwsCMzptquAYfxoDLkACcvXQtBOVwbrArx9ir6Pe76tYVWhDng9E5kvKoD6S1TZzQ==' \
---Ru sspluser \
---Rp 'gAAAAABf9YcL7mFQT6ugQW7iSbmfQHTS8fqI3cyFPwI0TRRrYDvFhnK2vx6j-bH5CRcWo2EDER2XVqfbFbFWOIwoVqBhCLww==' \
+--Ap 80 --Bp 80 -U manage -P '!manage' \
+--Ru sspluser --Rp 'sspl4ever' \
 -L /root/MYRPMS \
---standalone_installation --St virtual --Sr virtual;
+--St virtual --Sr virtual --standalone_installation ;
 ```
 
 **STEP 3: Setup SSPL**
