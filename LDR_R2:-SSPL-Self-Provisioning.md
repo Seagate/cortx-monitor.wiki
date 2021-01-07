@@ -1,13 +1,34 @@
 
+## Self Provisioning:
+
+<br>
+
+Onward LDR_R2, SSPL can be deployed and initialized without hard dependencies like provisioner and HA.
+
 Component: SSPL
 
 System Supported: LDR_R2
 
-Onward LDR_R2, SSPL can be deployed and initialized without hard dependencies like provisioner and HA.
+**Pre-requisites:**
+* Ensure yum repos are set
+* Ensure consul & rabbitmq-server RPMs installed
+* Ensure SSPL RPMs are installed
 
 <br>
 
 ## Steps to Deploy and Get SSPL in Active State
+
+**STEP 1: Setup SSPL**
+
+```/opt/seagate/cortx/sspl/bin/sspl_setup setup -p LDR_R2```
+
+<br>
+
+**STEP 2: Join cluster on node1**
+
+```/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3```
+
+<br>
 
 **STEP 1: Deploy SSPL (Dev Purpose Only)**
 
@@ -66,15 +87,6 @@ To install SSPL RPMS from specific build
 
 <br>
 
-**STEP 2: Setup SSPL**
-
-```/opt/seagate/cortx/sspl/bin/sspl_setup setup -p LDR_R2```
-
-<br>
-
-**STEP 3: Join cluster on node1**
-
-```/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3```
 
 <br>
 
