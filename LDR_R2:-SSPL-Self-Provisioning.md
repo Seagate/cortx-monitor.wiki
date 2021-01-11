@@ -121,6 +121,10 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 --St virtual --Sr virtual --standalone_installation ;
 ```
 
+or 
+
+```./sspl_dev_deploy.sh -P '!manage' --Rp 'sspl4ever' -L /root/MYRPMS --standalone_installation ;```
+
 `-L` --> Local RPMS path
 
 <br>
