@@ -52,28 +52,33 @@ Refer argument usage for better understanding
 
 ```
 ./sspl_dev_deploy.sh -h
-    [-V|--sspl_version   <LDR_R2>]
-    [-N|--node           <Node name/id>]
-    [-A|--cntrlr_a       <controller A IP>]
-    [-B|--cntrlr_b       <controller B IP>]
-    [--Ap|--cntrlr_a_port     <controller A Port>]
-    [--Bp|--cntrlr_b_port     <controller B Port>]
-    [-U|--cntrlr_user    <username>]
-    [-P|--cntrlr_pass    <password>]
-    [--Ru|--rmq_user     <rabbitmq user>]
-    [--Rp|--rmq_passwd   <rabbitmq password>]
-    [--i|--bmc_ip        <bmc ip>]
-    [--u|--bmc_user      <bmc user>]
-    [--p|--bmc_pass      <bmc password>]
-    [-L|--local_rpms_path     <local rpms location>]
-    [-T|--taregt_build        <target build url>]
-    [--St|--storage_type      <storage type>]
-    [--Sr|--server_type       <server type>]
-    [--standalone_installation]
-    [--initialize_sspl]
-    [--setup_repo]
-    [--cleanup]
-    [-h|--help]
+   OPTION:
+    -V      <PRODUCT VERSION>   Product version (Default 'LDR_R2')
+    -N      <NODE NAME>         Default 'srvnode-1'
+    -A      <IP ADDRESS>        IP address of controller A (default '10.0.0.2')
+    -B      <IP ADDRESS>        IP address of controller B (default '10.0.0.3')
+    --Ap    <CNTRLR A PORT>     Controller A port (default '80')
+    --Bp    <CNTRLR A PORT>     Controller B port (default '80')
+    -U      <USER NAME>         Username for controller (default 'manage')
+    -P      <PASSWORD>          Password for controller
+    --Ru    <RMQ USER>          Username for Rabbitmq (default 'sspluser')
+    --Rp    <RMQ PASSWORD>      Password for Rabbitmq
+    --i     <BMC IP>            BMC IPV4 for Node-1 (default '')
+    --u     <BMC USER>          BMC User for Node-1 (default '')
+    --p     <BMC PASSWORD>      BMC Password for node (default '')
+    -L      <LOCAL RPMS PATH>   Local RPMS location
+    -T      <TARGET BUILD>      Target build base url pointed to release bundle base directory,
+                if specified the following directory structure is assumed:
+                <base_url>/
+                    centos7.7   <- OS ISO is mounted here
+                    3rd_party   <- CORTX 3rd party ISO is mounted here
+                    cortx_iso   <- CORTX ISO (main) is mounted here
+    --standalone_installation   Configure SSPL 3rd party dependencies like consul, rabbitmq
+    --initialize_sspl           Initialize SSPL
+    --setup_repo                Setup yum repos
+    --St    <STORAGE TYPE>      Storage type  ie. jbod, rbod, 5u84, virtual
+    --Sr    <SERVER TYPE>       Server type   ie. physical, virtual
+    --cleanup                   Stop sspl-ll and remove installed SSPL RPMs
 ```
 
 <br>
