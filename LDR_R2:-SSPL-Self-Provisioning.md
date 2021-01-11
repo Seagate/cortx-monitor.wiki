@@ -3,7 +3,7 @@
 
 <br>
 
-Onward LDR_R2, SSPL can be deployed and initialized without hard dependencies like provisioner and HA.
+Onward LDR_R2, SSPL can be deployed and initialized without hard dependencies like provisioner, consul and HA.
 
 Component: SSPL
 
@@ -11,7 +11,7 @@ System Supported: LDR_R2
 
 **Pre-requisites:**
 * Ensure yum repos are set
-* Ensure consul & rabbitmq-server, cortx-py-utils RPMs installed
+* Ensure rabbitmq-server, cortx-py-utils RPMs are installed
 * Ensure SSPL RPMs are installed
 
 ### Steps to initialize SSPL
@@ -69,7 +69,6 @@ Refer argument usage for better understanding
     [-T|--taregt_build        <target build url>]
     [--St|--storage_type      <storage type>]
     [--Sr|--server_type       <server type>]
-    [--disable-sub-mgr]
     [--standalone_installation]
     [--initialize_sspl]
     [--setup_repo]
