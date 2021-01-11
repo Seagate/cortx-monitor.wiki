@@ -42,7 +42,7 @@ chmod a+x sspl_dev_deploy.sh
 ./sspl_dev_deploy.sh --setup_repo
 ```
 
-`sspl_dev_deploy.sh` takes care of consul, rabbitmq and SSPL RPMS installation and initialization. (Dev Purpose Only)
+`sspl_dev_deploy.sh` takes care of rabbitmq and SSPL RPMS installation and configuration. (Dev Purpose Only)
 
 TODO: Need to update CORTX_MONITOR_BASE_URL with main branch once [PR#258](https://github.com/Seagate/cortx-monitor/pull/258) is merged.
 
