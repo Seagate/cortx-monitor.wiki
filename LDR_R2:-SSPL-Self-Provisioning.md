@@ -81,6 +81,8 @@ Refer argument usage for better understanding
     --cleanup                   Stop sspl-ll and remove installed SSPL RPMs
 ```
 
+Must pass either `-L` or `-T`
+
 <br>
 
 **STEP 1: Setup yum repos**
