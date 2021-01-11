@@ -116,8 +116,8 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 
 ```
 ./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 -A 10.0.0.2 -B 10.0.0.3 \
---Ap 80 --Bp 80 -U manage -P '!manage' \
---Ru sspluser --Rp 'sspl4ever' \
+--Ap 80 --Bp 80 -U manage -P '****' \
+--Ru sspluser --Rp '****' \
 -L /root/MYRPMS \
 --St virtual --Sr virtual --standalone_installation ;
 ```
@@ -130,8 +130,8 @@ In case the deployment is build specific, then build url must be passed.
 
 ```
 ./sspl_dev_deploy.sh -V LDR_R2 -N srvnode-1 -A 10.0.0.2 -B 10.0.0.3 \
---Ap 80 --Bp 80 -U manage -P '!manage' \
---Ru sspluser --Rp 'sspl4ever' \
+--Ap 80 --Bp 80 -U manage -P '****' \
+--Ru sspluser --Rp '****' \
 -T http://cortx-storage.colo.seagate.com/releases/cortx_builds/centos-7.8.2003/542/ \
 --St 5u84 --Sr physical --standalone_installation ;
 ```
