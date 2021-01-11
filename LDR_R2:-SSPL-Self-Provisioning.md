@@ -33,7 +33,7 @@ System Supported: LDR_R2
 ```
 CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/mariyappanp/cortx-monitor/EOS-15396_self_prv"
 
-curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/prerequisites/sspl_dev_deploy.sh -o sspl_dev_deploy.sh
+curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/bin/sspl_dev_deploy.sh -o sspl_dev_deploy.sh
 
 chmod a+x sspl_dev_deploy.sh
 
