@@ -162,7 +162,7 @@ In case the deployment is build specific, then build url must be passed.
 
 Test cases will be executed successfully only for enabled sensors, it depends on the platform type. Otherwise skipped.
 
-Note: On VM, we can enable all tests by providing `-Sr rbod` and `-St physical` during sspl_dev_deploy.sh execution. Perhaps, /etc/sspl.conf can work.
+Note: On VM, we can enable all tests by providing `-Sr rbod` and `-St physical` during sspl_dev_deploy.sh execution. That will override config in /etc/sspl.conf.
 
 **How to enable DEBUG mode for SSPL**
 
