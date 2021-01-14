@@ -156,7 +156,7 @@ In case the deployment is build specific, then build url must be passed.
 
 <br>
 
-**Run sanity test for SSPL**
+**How to run sanity test for SSPL**
 
 ```/opt/seagate/cortx/sspl/bin/sspl_test sanity```
 
@@ -164,9 +164,7 @@ Test cases will be executed successfully only for enabled sensors, it depends on
 
 Note: On VM, we can enable all tests by providing `-Sr rbod` and `-St physical` during sspl_dev_deploy.sh execution. Perhaps, /etc/sspl.conf can work.
 
-<br>
-
-**Enabling DEBUG mode for SSPL**
+**How to enable DEBUG mode for SSPL**
 
 we can set SSPL log_level to DEBUG by changing that in /etc/sspl.conf. Once done, restart SSPL to see the impact on SSPL log.
 
