@@ -156,7 +156,7 @@ In case the deployment is build specific, then build url must be passed.
 
 <br>
 
-### Run sanity test for SSPL
+**Run sanity test for SSPL**
 
 ```/opt/seagate/cortx/sspl/bin/sspl_test sanity```
 
@@ -166,7 +166,7 @@ Note: On VM, we can enable all tests by providing `-Sr rbod` and `-St physical` 
 
 <br>
 
-### Enabling DEBUG mode for SSPL
+**Enabling DEBUG mode for SSPL**
 
 we can set SSPL log_level to DEBUG by changing that in /etc/sspl.conf. Once done, restart SSPL to see the impact on SSPL log.
 
