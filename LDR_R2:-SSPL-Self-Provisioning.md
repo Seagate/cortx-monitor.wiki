@@ -95,7 +95,9 @@ Setup yum repo for local SSPL RPMS deployment
 
 <br>
 
-In case the deployment is build specific, then setup the yum repo using the build url.
+**How to do build specific deployment?**
+
+setup the yum repo using the build url.
 
 ```
 ./sspl_dev_deploy.sh --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx_builds/centos-7.8.2003/542/
