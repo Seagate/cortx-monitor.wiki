@@ -111,7 +111,7 @@ setup the yum repo using the build url.
 yum install -y git rpm-build autoconf automake libtool check-devel doxygen gcc openssl-devel graphviz python-pep8
 mkdir SSPL
 cd SSPL
-git clone git@github.com:mariyappanp/cortx-monitor.git
+git clone git@github.com:Seagate/cortx-monitor.git
 cd cortx-monitor
 cat VERSION    --> This should be 2.0.0 if not, checkout to correct repo
 ./jenkins/build.sh
