@@ -103,6 +103,8 @@ setup the yum repo using the build url.
 ./sspl_dev_deploy.sh --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/sspl_17/prod/
 ```
 
+where `sspl_17` is the build number
+
 <br>
 
 **STEP 2: Generate SSPL RPMS**
