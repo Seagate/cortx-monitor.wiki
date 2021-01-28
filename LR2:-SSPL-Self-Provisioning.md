@@ -161,10 +161,10 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 
 ```
 ./sspl_dev_deploy  -V LR2  -A 10.0.0.2  -B 10.0.0.3 \
---Ap 80  --Bp 80  -U manage  -P '****' \
---Ru sspluser  --Rp '****' \
+-Ap 80  -Bp 80  -U manage  -P '****' \
+-Ru sspluser  -Rp '****' \
 -L /root/MYRPMS \
---St virtual  --Sr virtual  --standalone_installation ;
+-St virtual  -Sr virtual  --standalone_installation ;
 ```
 
 or 
@@ -181,10 +181,10 @@ In case the deployment is build specific, then build url must be passed.
 
 ```
 ./sspl_dev_deploy  -V LR2  -A 10.0.0.2  -B 10.0.0.3 \
---Ap 80  --Bp 80  -U manage  -P '****' \
---Ru sspluser  --Rp '****' \
+-Ap 80  -Bp 80  -U manage  -P '****' \
+-Ru sspluser  -Rp '****' \
 -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/sspl_17/prod/ \
---St 5u84  --Sr physical  --standalone_installation ;
+-St 5u84  -Sr physical  --standalone_installation ;
 ```
 
 `-T` --> Target build URL
