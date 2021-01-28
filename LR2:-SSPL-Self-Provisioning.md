@@ -20,8 +20,8 @@ System Supported: LR2
 
 ```
 /opt/seagate/cortx/sspl/bin/sspl_setup post_install --config [<global_config_url>]
-/opt/seagate/cortx/sspl/bin/sspl_setup config --config [<global_config_url>]
 /opt/seagate/cortx/sspl/bin/sspl_setup init --config [<global_config_url>]
+/opt/seagate/cortx/sspl/bin/sspl_setup config --config [<global_config_url>]
 /opt/seagate/cortx/sspl/bin/sspl_setup check
 ```
 
