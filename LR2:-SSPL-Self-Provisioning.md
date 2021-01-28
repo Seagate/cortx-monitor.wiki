@@ -155,11 +155,11 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 **STEP 3: Deploy local SSPL RPMS and Setup SSPL**
 
 ```
-./sspl_dev_deploy -V LR2 -N srvnode-1 -A 10.0.0.2 -B 10.0.0.3 \
---Ap 80 --Bp 80 -U manage -P '****' \
---Ru sspluser --Rp '****' \
+./sspl_dev_deploy  -V LR2  -A 10.0.0.2  -B 10.0.0.3 \
+--Ap 80  --Bp 80  -U manage  -P '****' \
+--Ru sspluser  --Rp '****' \
 -L /root/MYRPMS \
---St virtual --Sr virtual --standalone_installation ;
+--St virtual  --Sr virtual  --standalone_installation ;
 ```
 
 or 
@@ -175,11 +175,11 @@ or
 In case the deployment is build specific, then build url must be passed.
 
 ```
-./sspl_dev_deploy -V LR2 -N srvnode-1 -A 10.0.0.2 -B 10.0.0.3 \
---Ap 80 --Bp 80 -U manage -P '****' \
---Ru sspluser --Rp '****' \
+./sspl_dev_deploy  -V LR2  -A 10.0.0.2  -B 10.0.0.3 \
+--Ap 80  --Bp 80  -U manage  -P '****' \
+--Ru sspluser  --Rp '****' \
 -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/sspl_17/prod/ \
---St 5u84 --Sr physical --standalone_installation ;
+--St 5u84  --Sr physical  --standalone_installation ;
 ```
 
 `-T` --> Target build URL
@@ -206,6 +206,6 @@ we can set SSPL log_level to DEBUG by changing that in /etc/sspl.conf. Once done
 
 **STEP 4: Join cluster on node1**
 
-```/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3```
+```/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster --nodes node2,node3```
 
 <br><br><br><br>
