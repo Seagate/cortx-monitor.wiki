@@ -196,7 +196,9 @@ In case the deployment is build specific, then build url must be passed.
 
 **How to run sanity test for SSPL**
 
-```/opt/seagate/cortx/sspl/bin/sspl_setup --config [<global_config_url>] --plan [sanity|alerts|self_primary|self_secondary]```
+```
+/opt/seagate/cortx/sspl/bin/sspl_setup --config [<global_config_url>] --plan [sanity|alerts|self_primary|self_secondary]
+```
 
 Test cases will be executed successfully only for enabled sensors, it depends on the platform type. Otherwise skipped.
 
