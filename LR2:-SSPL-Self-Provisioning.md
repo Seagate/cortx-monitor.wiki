@@ -31,7 +31,7 @@ System Supported: LR2
 **Pre-requisites:**
 
 ```
-CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/Seagate/cortx-monitor/1cec21efc4f5776cabc6e749ed4a57fa90466972" 
+CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/satish-seagate/cortx-monitor/eos-16520-main-converting_sspl_dev_deploy_shell_to_python" 
 
 curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/setup/sspl_dev_deploy -o sspl_dev_deploy
 
