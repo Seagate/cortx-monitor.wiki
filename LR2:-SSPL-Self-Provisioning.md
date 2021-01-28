@@ -18,11 +18,15 @@ System Supported: LR2
 
 **STEP 1: Setup SSPL**
 
-```/opt/seagate/cortx/sspl/bin/sspl_setup setup -p LR2```
+```/opt/seagate/cortx/sspl/bin/sspl_setup post_install --config [<global_config_url>]
+/opt/seagate/cortx/sspl/bin/sspl_setup config --config [<global_config_url>]
+/opt/seagate/cortx/sspl/bin/sspl_setup init --config [<global_config_url>]
+/opt/seagate/cortx/sspl/bin/sspl_setup check
+```
 
 **STEP 2: Join cluster on node1**
 
-```/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster -n node2,node3```
+```/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster --nodes node2,node3```
 
 <br>
 
