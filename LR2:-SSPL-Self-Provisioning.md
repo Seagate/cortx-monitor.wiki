@@ -179,6 +179,8 @@ or
 
 <br>
 
+_**OR**_
+
 ***Deploy SSPL RPMS from build.***
 
 In case the deployment is build specific, then build url must be passed.
