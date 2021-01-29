@@ -242,7 +242,8 @@ We can set SSPL log_level to DEBUG using ConfStore CLI.
 ["DEBUG"]
 ```
 
-Alternatively, set log_level in /etc/sspl.conf. Once done, restart SSPL to see the impact on SSPL log.
+Alternatively, set log_level in /etc/sspl.conf. 
+Once done, restart SSPL to see the impact on SSPL log.
 
 <br>
 
