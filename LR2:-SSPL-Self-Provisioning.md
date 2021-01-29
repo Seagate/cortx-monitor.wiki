@@ -186,7 +186,7 @@ In case the deployment is build specific, then build url must be passed.
 -Ap 80  -Bp 80  -U manage  -P '****' \
 -Ru sspluser  -Rp '****' \
 -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/sspl_17/prod/ \
--St 5u84  -Sr physical  --standalone_installation ;
+-St virtual  -Sr virtual  --standalone_installation ;
 ```
 
 `-T` --> Target build URL
