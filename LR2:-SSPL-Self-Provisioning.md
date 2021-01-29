@@ -155,6 +155,8 @@ scp /root/rpmbuild/RPMS/x86_64/* /root/MYRPMS
 scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 ```
 
+<br>
+
 **STEP 3: Deploy local SSPL RPMS and Setup SSPL**
 
 Use encrypted text for -P and -Rp.
