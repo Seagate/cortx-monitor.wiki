@@ -194,9 +194,25 @@ In case the deployment is build specific, then build url must be passed.
 
 <br>
 
-**Start SSPL Service**
+**STEP 4: Start SSPL Service**
 
-```systemctl start sspl-ll```
+```
+[root@ssc-vm-1919.colo.seagate.com ~]# systemctl start sspl-ll
+
+[root@ssc-vm-1919.colo.seagate.com ~]# systemctl status sspl-ll
+● sspl-ll.service - SSPL Low Level Process
+   Loaded: loaded (/etc/systemd/system/sspl-ll.service; disabled; vendor preset: disabled)
+   Active: active (running) since Thu 2021-01-28 14:35:21 UTC; 14h ago
+ Main PID: 11361 (sspl_ll_d)
+   CGroup: /system.slice/sspl-ll.service
+           ├─11361 /usr/bin/sspl_ll_d
+           └─11364 /usr/bin/sspl_ll_d
+
+Jan 29 05:19:30 ssc-vm-1919.colo.seagate.com sudo[244801]:  sspl-ll : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/sbin/smartctl...v/sda
+Jan 29 05:19:30 ssc-vm-1919.colo.seagate.com sudo[244808]:  sspl-ll : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/sbin/smartctl...sdbn3
+Jan 29 05:19:31 ssc-vm-1919.colo.seagate.com sudo[244928]:  sspl-ll : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/sbin/smartctl...v/sda
+Jan 29 05:19:31 ssc-vm-1919.colo.seagate.com sudo[244971]:  sspl-ll : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/sbin/smartctl...sdbn3
+```
 
 <br>
 
