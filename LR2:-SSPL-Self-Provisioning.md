@@ -161,6 +161,8 @@ Use encrypted text for -P and -Rp.
 
 ***Deploy local SSPL RPMS***
 
+`-L` --> Local RPMS path
+
 ```
 ./sspl_dev_deploy  -V LR2  -A 10.0.0.2  -B 10.0.0.3 \
 -Ap 80  -Bp 80  -U manage  -P '****' \
@@ -173,13 +175,13 @@ or
 
 ```./sspl_dev_deploy -L /root/MYRPMS --standalone_installation ;```
 
-`-L` --> Local RPMS path
-
 `****` --> Encrypted password
 
 <br>
 
 ***Deploy SSPL RPMS from build.***
+
+`-T` --> Target build URL
 
 In case the deployment is build specific, then build url must be passed.
 
@@ -190,8 +192,6 @@ In case the deployment is build specific, then build url must be passed.
 -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/sspl_34/prod/ \
 -St virtual  -Sr virtual  --standalone_installation ;
 ```
-
-`-T` --> Target build URL
 
 `****` --> Encrypted password
 
