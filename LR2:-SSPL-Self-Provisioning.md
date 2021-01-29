@@ -35,8 +35,7 @@ System Supported: LR2
 
 **Pre-requisites:**
 
-Execute the following commands on your VM shell:
-
+**Execute the following commands on your VM shell:**
 ```
 yum install -y git rpm-build autoconf automake libtool check-devel doxygen gcc openssl-devel graphviz python-pep8 python36-devel libffi-devel
 
