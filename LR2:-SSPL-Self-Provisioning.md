@@ -36,6 +36,8 @@ System Supported: LR2
 **Pre-requisites:**
 
 ```
+yum install -y gcc rpm-build python36-devel openssl-devel libffi-devel
+
 CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/satish-seagate/cortx-monitor/eos-16520-main-converting_sspl_dev_deploy_shell_to_python" 
 
 curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/setup/sspl_dev_deploy -o sspl_dev_deploy
