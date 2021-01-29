@@ -224,7 +224,13 @@ systemctl start sspl-ll
 **How to run sanity test for SSPL**
 
 ```
-/opt/seagate/cortx/sspl/bin/sspl_setup test --plan [sanity|alerts|self_primary|self_secondary]
+/opt/seagate/cortx/sspl/bin/sspl_setup test --config [<global_config_url>] --plan [sanity|alerts|self_primary|self_secondary]
+```
+
+For Eg:
+
+```
+/opt/seagate/cortx/sspl/bin/sspl_setup test --config yaml:///etc/sample_global_cortx_config.yaml --plan sanity
 ```
 
 Test cases will be executed successfully only for enabled sensors, it depends on the platform type. Otherwise skipped.
