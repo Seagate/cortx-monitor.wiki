@@ -228,6 +228,8 @@ Test cases will be executed successfully only for enabled sensors, it depends on
 
 Note: On VM, we can enable all tests by providing `-Sr 5u84` and `-St physical` during sspl_dev_deploy execution. That will override config in /etc/sspl_sampl_global_conifg.yaml
 
+<br>
+
 **How to enable DEBUG mode for SSPL**
 
 We can set SSPL log_level to DEBUG using ConfStore CLI.
