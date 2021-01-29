@@ -212,7 +212,16 @@ Note: On VM, we can enable all tests by providing `-Sr 5u84` and `-St physical` 
 
 **How to enable DEBUG mode for SSPL**
 
-we can set SSPL log_level to DEBUG by changing that in /etc/sspl.conf. Once done, restart SSPL to see the impact on SSPL log.
+We can set SSPL log_level to DEBUG using ConfStore CLI.
+
+```
+# url=yaml:///etc/sspl.conf
+# conf $url set "SYSTEM_INFORMATION>log_level=DEBUG"
+# conf $url get "SYSTEM_INFORMATION>log_level"
+["DEBUG"]
+```
+
+Alternatively, set log_level in /etc/sspl.conf. Once done, restart SSPL to see the impact on SSPL log.
 
 <br>
 
