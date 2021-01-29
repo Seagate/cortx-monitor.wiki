@@ -194,7 +194,7 @@ In case the deployment is build specific, then build url must be passed.
 
 <br>
 
-** Start SSPL Service **
+**Start SSPL Service**
 
 ```systemctl start sspl-ll```
 
