@@ -163,7 +163,7 @@ cp -R /root/rpmbuild/RPMS/noarch/cortx-sspl-* /root/rpmbuild/RPMS/x86_64/cortx-l
 
 Use encrypted text for -P and -Rp.
 
-*** Deploy local SSPL RPMS***
+***Deploy local SSPL RPMS***
 
 ```
 ./sspl_dev_deploy  -V LR2  -A 10.0.0.2  -B 10.0.0.3 \
