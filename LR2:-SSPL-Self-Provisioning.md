@@ -227,7 +227,7 @@ systemctl start sspl-ll
 
 Test cases will be executed successfully only for enabled sensors, it depends on the platform type. Otherwise skipped.
 
-Note: On VM, we can enable all tests by providing `-St 5u84` and `-Sr physical` during sspl_dev_deploy execution. That will override config in /etc/sspl_sampl_global_conifg.yaml
+Note: On VM, we can enable all tests by providing `-St 5u84` and `-Sr physical` during sspl_dev_deploy execution. That will override config in /etc/sample_global_cortx_config
 
 For Eg: 
 
