@@ -51,8 +51,6 @@ chmod a+x sspl_dev_deploy
 
 `sspl_dev_deploy` takes care of rabbitmq and SSPL RPMS installation and configuration. (Dev Purpose Only)
 
-**TODO:** Need to update CORTX_MONITOR_BASE_URL with the main branch once [PR#284](https://github.com/Seagate/cortx-monitor/pull/284) is merged.
-
 <br>
 
 Refer argument usage for better understanding
