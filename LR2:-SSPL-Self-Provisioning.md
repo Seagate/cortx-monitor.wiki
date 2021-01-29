@@ -100,11 +100,11 @@ optional arguments:
   -u BMC_USER, --bmc_user BMC_USER
                         BMC User
   -p BMC_PASSWD, --bmc_passwd BMC_PASSWD
-                        BMC Password
+                        BMC Password (Encrypted)
   -Ru RMQ_USER, --rmq_user RMQ_USER
                         Rabbitmq username
   -Rp RMQ_PASSWD, --rmq_passwd RMQ_PASSWD
-                        Rabbitmq password
+                        Rabbitmq password (Encrypted)
   -St STORAGE_TYPE, --storage_type STORAGE_TYPE
                         Storage type ie. jbod, rbod, 5u84, virtual
   -Sr SERVER_TYPE, --server_type SERVER_TYPE
@@ -157,6 +157,8 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 ```
 
 **STEP 3: Deploy local SSPL RPMS and Setup SSPL**
+
+Use encrypted text for -P and -Rp.
 
 ```
 ./sspl_dev_deploy  -V LR2  -A 10.0.0.2  -B 10.0.0.3 \
