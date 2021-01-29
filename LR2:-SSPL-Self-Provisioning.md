@@ -226,8 +226,7 @@ systemctl start sspl-ll
 ```
 /opt/seagate/cortx/sspl/bin/sspl_setup test --config [<global_config_url>] --plan [sanity|alerts|self_primary|self_secondary]
 ```
-
-For Eg:
+For Example:
 
 ```
 /opt/seagate/cortx/sspl/bin/sspl_setup test --config yaml:///etc/sample_global_cortx_config.yaml --plan sanity
@@ -237,7 +236,7 @@ Test cases will be executed successfully only for enabled sensors, it depends on
 
 Note: On VM, we can enable all tests by providing `-St 5u84` and `-Sr physical` during sspl_dev_deploy execution. That will override config in /etc/sample_global_cortx_config.yaml
 
-For Eg: 
+For Example: 
 
 ```
 ./sspl_dev_deploy  -V LR2  -A 10.0.0.2  -B 10.0.0.3 \
