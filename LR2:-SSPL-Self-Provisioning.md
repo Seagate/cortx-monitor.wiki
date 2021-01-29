@@ -154,7 +154,7 @@ cp -R /root/rpmbuild/RPMS/noarch/cortx-sspl-* /root/rpmbuild/RPMS/x86_64/cortx-l
 
 <br>
 
-**STEP 3: Deploy local SSPL RPMS and Setup SSPL**
+**STEP 3: Deploy SSPL RPMS and Setup SSPL**
 
 Use encrypted text for -P and -Rp.
 
