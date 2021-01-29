@@ -94,17 +94,17 @@ optional arguments:
   -U CNTRLR_USER, --cntrlr_user CNTRLR_USER
                         Controller Username
   -P CNTRLR_PASS, --cntrlr_pass CNTRLR_PASS
-                        Controller Password
+                        Controller Password  (Encrypted)
   -i BMC_IP, --bmc_ip BMC_IP
                         BMC IP
   -u BMC_USER, --bmc_user BMC_USER
                         BMC User
   -p BMC_PASSWD, --bmc_passwd BMC_PASSWD
-                        BMC Password (Encrypted)
+                        BMC Password         (Encrypted)
   -Ru RMQ_USER, --rmq_user RMQ_USER
                         Rabbitmq username
   -Rp RMQ_PASSWD, --rmq_passwd RMQ_PASSWD
-                        Rabbitmq password (Encrypted)
+                        Rabbitmq password    (Encrypted)
   -St STORAGE_TYPE, --storage_type STORAGE_TYPE
                         Storage type ie. jbod, rbod, 5u84, virtual
   -Sr SERVER_TYPE, --server_type SERVER_TYPE
