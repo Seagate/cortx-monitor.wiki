@@ -36,7 +36,7 @@ System Supported: LR2
 **Pre-requisites:**
 
 ```
-yum install -y gcc rpm-build python36-devel openssl-devel libffi-devel
+yum install -y git rpm-build autoconf automake libtool check-devel doxygen gcc openssl-devel graphviz python-pep8 python36-devel libffi-devel
 
 CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/satish-seagate/cortx-monitor/eos-16520-main-converting_sspl_dev_deploy_shell_to_python" 
 
@@ -147,7 +147,6 @@ where `sspl_17` is the build number
 **STEP 2: Generate SSPL RPMS**
 
 ```
-yum install -y git rpm-build autoconf automake libtool check-devel doxygen gcc openssl-devel graphviz python-pep8
 mkdir SSPL
 cd SSPL
 git clone git@github.com:Seagate/cortx-monitor.git
