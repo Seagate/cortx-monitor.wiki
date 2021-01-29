@@ -7,7 +7,11 @@ Onward LR2, SSPL can be deployed and initialized without hard dependencies like 
 
 Component: SSPL
 
-System Supported: LR2
+Solution: LR2
+
+Cortx version: 2
+
+SSPL version: 2.0.0
 
 **Pre-requisites:**
 * Ensure yum repos are set
@@ -136,7 +140,7 @@ setup the yum repo using the build URL.
 ./sspl_dev_deploy --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/sspl_34/prod/
 ```
 
-where `sspl_17` is the build number
+where `sspl_34` is the build number
 
 <br>
 
@@ -150,8 +154,7 @@ cd cortx-monitor
 cat VERSION    --> This should be 2.0.0 if not, checkout to correct repo
 ./jenkins/build.sh
 mkdir -p /root/MYRPMS
-scp /root/rpmbuild/RPMS/x86_64/* /root/MYRPMS
-scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
+cp -R /root/rpmbuild/RPMS/noarch/cortx-sspl-* /root/rpmbuild/RPMS/x86_64/cortx-libsspl_sec-* /root/MYRPMS
 ```
 
 <br>
@@ -159,6 +162,8 @@ scp /root/rpmbuild/RPMS/noarch/* /root/MYRPMS
 **STEP 3: Deploy local SSPL RPMS and Setup SSPL**
 
 Use encrypted text for -P and -Rp.
+
+*** Deploy local SSPL RPMS***
 
 ```
 ./sspl_dev_deploy  -V LR2  -A 10.0.0.2  -B 10.0.0.3 \
@@ -177,6 +182,8 @@ or
 `****` --> Encrypted password
 
 <br>
+
+***Deploy SSPL RPMS from build.***
 
 In case the deployment is build specific, then build url must be passed.
 
@@ -225,6 +232,16 @@ systemctl start sspl-ll
 Test cases will be executed successfully only for enabled sensors, it depends on the platform type. Otherwise skipped.
 
 Note: On VM, we can enable all tests by providing `-Sr 5u84` and `-St physical` during sspl_dev_deploy execution. That will override config in /etc/sspl_sampl_global_conifg.yaml
+
+For Eg: 
+
+```
+./sspl_dev_deploy  -V LR2  -A 10.0.0.2  -B 10.0.0.3 \
+-Ap 80  -Bp 80  -U manage  -P '****' \
+-Ru sspluser  -Rp '****' \
+-L /root/MYRPMS \
+-St 5u84  -Sr physical  --standalone_installation ;
+```
 
 <br>
 
