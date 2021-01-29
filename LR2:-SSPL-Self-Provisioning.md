@@ -135,7 +135,7 @@ setup the yum repo using the build URL.
 ./sspl_dev_deploy --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/sspl_35/prod/
 ```
 
-where `sspl_34` is the build number
+where `sspl_35` is the build number
 
 <br>
 
