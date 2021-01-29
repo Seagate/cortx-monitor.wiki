@@ -201,19 +201,17 @@ systemctl start sspl-ll
 ```
 
 ```
-[root@ssc-vm-1919.colo.seagate.com ~]# systemctl status sspl-ll
+[root@ssc-vm-1919.colo.seagate.com ~]#  systemctl status sspl-ll
 ● sspl-ll.service - SSPL Low Level Process
-   Loaded: loaded (/etc/systemd/system/sspl-ll.service; disabled; vendor preset: disabled)
-   Active: active (running) since Thu 2021-01-28 14:35:21 UTC; 14h ago
- Main PID: 11361 (sspl_ll_d)
+   Loaded: loaded (/etc/systemd/system/sspl-ll.service; enabled; vendor preset: disabled)
+   Active: active (running) since Fri 2021-01-29 00:00:24 MST; 5s ago
+  Process: 28004 ExecStartPre=/usr/bin/chown sspl-ll:root /var/run/sspl_ll (code=exited, status=0/SUCCESS)
+  Process: 28000 ExecStartPre=/usr/bin/mkdir -p /var/run/sspl_ll (code=exited, status=0/SUCCESS)
+  Process: 27986 ExecStartPre=/opt/seagate/cortx/sspl/bin/sspl_setup check (code=exited, status=0/SUCCESS)
+ Main PID: 28006 (sspl_ll_d)
    CGroup: /system.slice/sspl-ll.service
-           ├─11361 /usr/bin/sspl_ll_d
-           └─11364 /usr/bin/sspl_ll_d
+           └─28006 /usr/bin/python3.6 /usr/bin/sspl_ll_d
 
-Jan 29 05:19:30 ssc-vm-1919.colo.seagate.com sudo[244801]:  sspl-ll : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/sbin/smartctl...v/sda
-Jan 29 05:19:30 ssc-vm-1919.colo.seagate.com sudo[244808]:  sspl-ll : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/sbin/smartctl...sdbn3
-Jan 29 05:19:31 ssc-vm-1919.colo.seagate.com sudo[244928]:  sspl-ll : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/sbin/smartctl...v/sda
-Jan 29 05:19:31 ssc-vm-1919.colo.seagate.com sudo[244971]:  sspl-ll : TTY=unknown ; PWD=/ ; USER=root ; COMMAND=/sbin/smartctl...sdbn3
 ```
 
 <br>
