@@ -197,8 +197,10 @@ In case the deployment is build specific, then build url must be passed.
 **STEP 4: Start SSPL Service**
 
 ```
-[root@ssc-vm-1919.colo.seagate.com ~]# systemctl start sspl-ll
+systemctl start sspl-ll
+```
 
+```
 [root@ssc-vm-1919.colo.seagate.com ~]# systemctl status sspl-ll
 ● sspl-ll.service - SSPL Low Level Process
    Loaded: loaded (/etc/systemd/system/sspl-ll.service; disabled; vendor preset: disabled)
