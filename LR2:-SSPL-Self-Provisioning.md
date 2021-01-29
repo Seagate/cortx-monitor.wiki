@@ -181,9 +181,9 @@ or
 
 ***Deploy SSPL RPMS from build.***
 
-`-T` --> Target build URL
-
 In case the deployment is build specific, then build url must be passed.
+
+`-T` --> Target build URL
 
 ```
 ./sspl_dev_deploy  -V LR2  -A 10.0.0.2  -B 10.0.0.3 \
