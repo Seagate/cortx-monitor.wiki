@@ -29,10 +29,6 @@ SSPL version: 2.0.0
 /opt/seagate/cortx/sspl/bin/sspl_setup check
 ```
 
-**STEP 2: Join cluster on node1**
-
-```/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster --nodes node2,node3```
-
 <br>
 
 ## Steps to deploy SSPL on Dev Machine (**Dev Purpose Only)
@@ -261,8 +257,5 @@ Once done, restart SSPL to see the impact on SSPL log.
 
 <br>
 
-**STEP 4: Join cluster on node1**
-
-```/opt/seagate/cortx/sspl/bin/sspl_setup join_cluster --nodes node2,node3```
 
 <br><br><br><br>
