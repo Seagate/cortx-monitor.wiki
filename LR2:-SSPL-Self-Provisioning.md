@@ -118,8 +118,6 @@ optional arguments:
   --cleanup             Stop sspl-ll and remove installed SSPL RPMs
 ```
 
-Must pass either `-L` or `-T`
-
 <br>
 
 **STEP 1: Setup yum repos**
@@ -193,6 +191,10 @@ In case the deployment is build specific, then build url must be passed.
 `****` --> Encrypted password
 
 <br>
+
+** Start SSPL Service
+
+```systemctl start sspl-ll```
 
 <br>
 
