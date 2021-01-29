@@ -127,8 +127,8 @@ Setup yum repo for local SSPL RPMS deployment
 ```
 ./sspl_dev_deploy --setup_repo
 ```
-
 <br>
+
 **How to setup yum repos for build specific deployment?**
 
 setup the yum repo using the build URL.
