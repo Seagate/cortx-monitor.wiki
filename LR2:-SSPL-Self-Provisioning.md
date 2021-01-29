@@ -47,7 +47,6 @@ chmod a+x sspl_dev_deploy
 
 ./sspl_dev_deploy --cleanup
 
-./sspl_dev_deploy --setup_repo
 ```
 
 `sspl_dev_deploy` takes care of rabbitmq and SSPL RPMS installation and configuration. (Dev Purpose Only)
