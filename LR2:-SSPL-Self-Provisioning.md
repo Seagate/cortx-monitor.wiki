@@ -40,7 +40,7 @@ SSPL version: 2.0.0
 
 **Execute the following commands on your VM shell:**
 ```
-yum install -y gcc openssl-devel graphviz python-pep8 python36-devel libffi-devel
+yum install -y rpm-build gcc openssl-devel graphviz python-pep8 python36-devel libffi-devel
 
 CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/Seagate/cortx-monitor/main" 
 
