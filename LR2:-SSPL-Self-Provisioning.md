@@ -158,7 +158,7 @@ cp -R /root/rpmbuild/RPMS/noarch/cortx-sspl-* /root/rpmbuild/RPMS/x86_64/cortx-l
 
 **STEP 3: Deploy SSPL RPMS and Setup SSPL**
 
-**NOTE: Like LDR_R1 encrypt password for controller and rabbitmq using cluster_id and pass that encrpyted password in below command (-P <encrypted controller pwd>  -Rp <encrypted RMQ pwd>).**
+**NOTE: Like LDR_R1, encrypt password for controller and rabbitmq using cluster_id and pass that encrpyted password in below command (-P <encrypted controller pwd>  -Rp <encrypted RMQ pwd>).**
 
 ***Deploy local SSPL RPMS***
 
