@@ -40,7 +40,7 @@ SSPL version: 2.0.0
 
 **Execute the following commands on your VM shell:**
 ```
-yum install -y git rpm-build autoconf automake libtool check-devel doxygen gcc openssl-devel graphviz python-pep8 python36-devel libffi-devel
+yum install -y gcc openssl-devel graphviz python-pep8 python36-devel libffi-devel
 
 CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/Seagate/cortx-monitor/main" 
 
@@ -142,9 +142,12 @@ where `sspl_37` is the build number
 
 <br>
 
-**STEP 2: Generate SSPL RPMS**
+**STEP 2: Generate SSPL RPMS (Optional)**
+
+Note: Follow these steps if you want to build and deploy local rpms.
 
 ```
+yum install -y git rpm-build autoconf automake libtool check-devel doxygen
 mkdir SSPL
 cd SSPL
 git clone git@github.com:Seagate/cortx-monitor.git
