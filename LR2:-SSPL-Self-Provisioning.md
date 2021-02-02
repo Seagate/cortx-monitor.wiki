@@ -13,6 +13,8 @@ Cortx version: 2
 
 SSPL version: 2.0.0
 
+Demo link : [Demo_link](https://seagatetechnology.sharepoint.com/:v:/s/gteamdrv1/tdrive1224/EZu1toxHEepPrVoGTkMKbx8BqhxW2OjjIsbpUDGyVmTiKA?e=HrR8dO)
+
 **Pre-requisites:**
 * Ensure yum repos are set
 * Ensure rabbitmq-server, cortx-py-utils RPMs are installed
@@ -156,7 +158,7 @@ cp -R /root/rpmbuild/RPMS/noarch/cortx-sspl-* /root/rpmbuild/RPMS/x86_64/cortx-l
 
 **STEP 3: Deploy SSPL RPMS and Setup SSPL**
 
-Use encrypted text for -P and -Rp.
+**NOTE: Like LDR_R1 encrypt password for controller and rabbitmq using cluster_id and pass that encrpyted password in below command (-P <encrypted controller pwd>  -Rp <encrypted RMQ pwd>).**
 
 ***Deploy local SSPL RPMS***
 
