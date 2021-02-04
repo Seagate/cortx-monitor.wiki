@@ -30,7 +30,7 @@ SSPL version: 2.0.0
 
 **Deploy and setup SSPL:**
 
-* Encrypt RabbitMQ password using cluster-id and update RABBITMQEGRESSPROCESSOR, RABBITMQINGRESSPROCESSOR and LOGGINGPROCESSOR password with encrypted pwd in /etc/sspl.conf.
+* Encrypt RabbitMQ password using cluster-id and update RABBITMQEGRESSPROCESSOR, RABBITMQINGRESSPROCESSOR and LOGGINGPROCESSOR password with encrypted pwd in /opt/seagate/cortx/sspl/conf/sspl.conf.LR2.yaml
 
 ```
 /opt/seagate/cortx/sspl/bin/sspl_setup post_install --config  [<global_config_url>]
