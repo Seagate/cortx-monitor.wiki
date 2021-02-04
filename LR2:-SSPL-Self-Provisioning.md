@@ -17,8 +17,6 @@ SSPL version: 2.0.0
 
 <br>
 
-<br>
-
 ## Steps to deploy SSPL in PROD.
 
 **Pre-requisites:**
@@ -27,7 +25,7 @@ SSPL version: 2.0.0
 
 * Ensure rabbitmq-server, cortx-py-utils RPMs are installed.
 
-* Ensure SSPL rpms are installed
+* Ensure SSPL rpms are installed.
 
 
 **Deploy and setup SSPL:**
