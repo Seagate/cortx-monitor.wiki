@@ -31,9 +31,13 @@ Ensure SSPL rpms are installed
 Encrypt RabbitMQ password using cluster-id and update RABBITMQEGRESSPROCESSOR, RABBITMQINGRESSPROCESSOR and LOGGINGPROCESSOR password with encrypted pwd in /etc/sspl.conf.
 
 /opt/seagate/cortx/sspl/bin/sspl_setup post_install --config  [<global_config_url>] 
+
 /opt/seagate/cortx/sspl/bin/sspl_setup config --config [<global_config_url>] 
+
 /opt/seagate/cortx/sspl/bin/sspl_setup init --config [<global_config_url>] 
+
 /opt/seagate/cortx/sspl/bin/sspl_setup check
+
 
 
 ## Steps to deploy SSPL on Dev Machine (**Dev Purpose Only)
