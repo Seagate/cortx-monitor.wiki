@@ -23,23 +23,24 @@ SSPL version: 2.0.0
 
 **Pre-requisites:**
 
-Ensure yum repos are set
+* Ensure yum repos are set
 
-Ensure rabbitmq-server, cortx-py-utils RPMs are installed.
+* Ensure rabbitmq-server, cortx-py-utils RPMs are installed.
 
-Ensure SSPL rpms are installed
+* Ensure SSPL rpms are installed
+
 
 **Deploy and setup SSPL:**
 
 * Encrypt RabbitMQ password using cluster-id and update RABBITMQEGRESSPROCESSOR, RABBITMQINGRESSPROCESSOR and LOGGINGPROCESSOR password with encrypted pwd in /etc/sspl.conf.
 
-* /opt/seagate/cortx/sspl/bin/sspl_setup post_install --config  [<global_config_url>] 
+* _/opt/seagate/cortx/sspl/bin/sspl_setup post_install --config  [<global_config_url>]_
 
-* /opt/seagate/cortx/sspl/bin/sspl_setup config --config [<global_config_url>] 
+*  _/opt/seagate/cortx/sspl/bin/sspl_setup config --config [<global_config_url>] _
 
-* /opt/seagate/cortx/sspl/bin/sspl_setup init --config [<global_config_url>] 
+*  _/opt/seagate/cortx/sspl/bin/sspl_setup init --config [<global_config_url>]_
 
-* /opt/seagate/cortx/sspl/bin/sspl_setup check
+*  _/opt/seagate/cortx/sspl/bin/sspl_setup check_
 
 <br>
 
