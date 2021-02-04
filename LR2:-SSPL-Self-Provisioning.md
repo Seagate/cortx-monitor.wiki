@@ -17,6 +17,25 @@ SSPL version: 2.0.0
 
 <br>
 
+
+## Steps to deploy SSPL in PROD.
+
+**Pre-requisites:**
+
+Ensure yum repos are set
+Ensure rabbitmq-server, cortx-py-utils RPMs are installed.
+Ensure SSPL rpms are installed
+
+**Deploy and setup SSPL:**
+
+Encrypt RabbitMQ password using cluster-id and update RABBITMQEGRESSPROCESSOR, RABBITMQINGRESSPROCESSOR and LOGGINGPROCESSOR password with encrypted pwd in /etc/sspl.conf.
+
+/opt/seagate/cortx/sspl/bin/sspl_setup post_install --config  [<global_config_url>] 
+/opt/seagate/cortx/sspl/bin/sspl_setup config --config [<global_config_url>] 
+/opt/seagate/cortx/sspl/bin/sspl_setup init --config [<global_config_url>] 
+/opt/seagate/cortx/sspl/bin/sspl_setup check
+
+
 ## Steps to deploy SSPL on Dev Machine (**Dev Purpose Only)
 
 **Pre-requisites:**
@@ -108,16 +127,15 @@ optional arguments:
 
 **STEP 1: Setup yum repos**
 
-Setup yum repo for local SSPL RPMS deployment
+**Setup yum repo for local SSPL RPMS deployment**
 
 ```
 ./sspl_dev_deploy --setup_repo
 ```
+
 <br>
 
-**How to setup yum repos for build specific deployment?**
-
-setup the yum repo using the build URL.
+**Setup yum repos for build specific deployment**
 
 ```
 ./sspl_dev_deploy --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/sspl_37/prod/
@@ -151,7 +169,7 @@ cp -R /root/rpmbuild/RPMS/noarch/cortx-sspl-* /root/rpmbuild/RPMS/x86_64/cortx-l
 
 ***Deploy local SSPL RPMS***
 
-`-L` --> Local RPMS path
+`-L` --> Local RPMS path, `****` --> Encrypted password
 
 ```
 ./sspl_dev_deploy  -V LR2  -A 10.0.0.2  -B 10.0.0.3 \
@@ -165,7 +183,6 @@ or
 
 ```./sspl_dev_deploy -L /root/MYRPMS --standalone_installation ;```
 
-`****` --> Encrypted password
 
 <br>
 
@@ -175,7 +192,7 @@ _**OR**_
 
 In case the deployment is build specific, then build url must be passed.
 
-`-T` --> Target build URL
+`-T` --> Target build URL, `****` --> Encrypted password
 
 ```
 ./sspl_dev_deploy  -V LR2  -A 10.0.0.2  -B 10.0.0.3 \
@@ -184,8 +201,6 @@ In case the deployment is build specific, then build url must be passed.
 -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/sspl_37/prod/ \
 -St virtual  -Sr virtual  --standalone_installation ;
 ```
-
-`****` --> Encrypted password
 
 <br>
 
