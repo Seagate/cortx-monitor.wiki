@@ -33,6 +33,8 @@ chmod a+x sspl_dev_deploy
 
 ./sspl_dev_deploy --cleanup
 
+**Caution: Do not run this cleanup command in PROD or on any provisioned setup**
+
 ```
 
 `sspl_dev_deploy` takes care of rabbitmq and SSPL RPMS installation and configuration. (Dev Purpose Only)
