@@ -147,10 +147,24 @@ optional arguments:
 **Setup yum repos for build specific deployment**
 
 ```
-./sspl_dev_deploy --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/sspl_37/prod/
+./sspl_dev_deploy --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/<build_number>/prod/
+
+Eg:  ./sspl_dev_deploy --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/830/prod/
 ```
 
-where `sspl_37` is the build number
+where `830` is the build number.
+
+<br>
+
+
+**STEP 2: Install cortx-prereq rpm.**
+```
+yum install -y <cortx-prereq rpm url>
+```
+
+You can find latest cortx_prereq rpm here: http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/last_successful/
+
+Eg: yum install -y http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/last_successful/cortx-prereq-2.0.0-12_git81f775d_el7.x86_64.rpm
 
 <br>
 
@@ -207,7 +221,7 @@ In case the deployment is build specific, then build url must be passed.
 ./sspl_dev_deploy  -V LR2  -A 10.0.0.2  -B 10.0.0.3 \
 -Ap 80  -Bp 80  -U manage  -P '****' \
 -Ru sspluser  -Rp '****' \
--T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/sspl_37/prod/ \
+-T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/<build_number>/prod/ \
 -St virtual  -Sr virtual  --standalone_installation ;
 ```
 
