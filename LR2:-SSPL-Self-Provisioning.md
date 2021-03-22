@@ -148,9 +148,8 @@ optional arguments:
 
 ```
 ./sspl_dev_deploy --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/<build_number>/prod/
-
-Eg:  ./sspl_dev_deploy --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/830/prod/
 ```
+Eg:  ./sspl_dev_deploy --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/830/prod/
 
 where `830` is the build number.
 
@@ -162,13 +161,13 @@ where `830` is the build number.
 yum install -y <cortx-prereq rpm url>
 ```
 
-You can find latest cortx_prereq rpm here: http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/last_successful/
+You can find latest cortx_prereq rpm here: [<cortx-prereq rpm url> ](http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/last_successful/)
 
 Eg: yum install -y http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/last_successful/cortx-prereq-2.0.0-12_git81f775d_el7.x86_64.rpm
 
 <br>
 
-**STEP 2: Generate SSPL RPMS (Optional)**
+**STEP 3: Generate SSPL RPMS (Optional)**
 
 Note: Follow these steps if you want to build and deploy local rpms.
 
@@ -186,7 +185,7 @@ cp -R /root/rpmbuild/RPMS/noarch/cortx-sspl-* /root/rpmbuild/RPMS/x86_64/cortx-l
 
 <br>
 
-**STEP 3: Deploy SSPL RPMS and Setup SSPL**
+**STEP 4: Deploy SSPL RPMS and Setup SSPL**
 
 **NOTE: Like LDR_R1, encrypt password for controller and rabbitmq using cluster_id and pass that encrpyted password in below command (-P <encrypted controller pwd>  -Rp <encrypted RMQ pwd>).**
 
@@ -227,7 +226,7 @@ In case the deployment is build specific, then build url must be passed.
 
 <br>
 
-**STEP 4: Start SSPL Service**
+**STEP 5: Start SSPL Service**
 
 ```
 systemctl start sspl-ll
