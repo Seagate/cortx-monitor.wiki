@@ -163,7 +163,7 @@ where `830` is the build number.
 yum install -y <cortx-prereq rpm url>
 ```
 
-You can find latest cortx_prereq rpm here: [<cortx-prereq rpm url> ](http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/last_successful/)
+You can find latest cortx_prereq rpm here: [cortx-prereq rpm url](http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/last_successful/)
 
 Eg: yum install -y http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/last_successful/cortx-prereq-2.0.0-12_git81f775d_el7.x86_64.rpm
 
