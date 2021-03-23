@@ -21,28 +21,49 @@ SSPL version: 2.0.0
 
 **Pre-requisites:**
 
-* Ensure prerequisite are installed using `curl -s http://cortx-storage.colo.seagate.com/releases/cortx/third-party-deps/rpm/install-cortx-prereq.sh | bash`
+* Ensure below RPM dependencies are installed 
 
-* Ensure yum repos are set
+   | Package  | Version |
+   |----------|---------|
+   | hdparm   | 9.43    |
+   | ipmitool | 1.8.18  |
+   | lshw     | B.02.18 |
+   | python3  | 3.6.8   |
+   | python36-dbus | 1.2.4 |
+   | python36-gobject | 3.22.0 |
+   | python36-paramiko | 2.1.1 |
+   | python36-psutil | 5.6.7 |
+   | shadow-utils | 4.6 |
+   | smartmontools | 7.0 |
+   | systemd-python36 | 1.0.0 |
+   | udisks2 | 2.8.4 |
+
+* Ensure below PIP dependencies are installed 
+
+   | Package  | Version |
+   |----------|---------|
+   | cryptography | 2.8 |
+   | jsonschema | 3.2.0  |
+   | pika | 1.1.0 |
+   | pyinotify | 0.9.6   |
+   | python-daemon | 2.2.4 |
+   | requests | 2.25.1 |
+   | zope.component | 4.6.2 |
+   | zope.event | 4.5.0 |
+   | zope.interface | 5.2.0 |
 
 * Ensure cortx-py-utils RPMs are installed.
 
 * Ensure SSPL rpms are installed.
 
-**Setup Utils:**
-
-```
-/opt/seagate/cortx/utils/bin/utils_setup post_install --config  [<global_config_url>]
-
-/opt/seagate/cortx/utils/bin/utils_setup config --config [<global_config_url>] 
-
-```
 
 **Deploy and setup SSPL:**
 
 ```
+/opt/seagate/cortx/utils/bin/utils_setup post_install --config  [<global_config_url>]
 /opt/seagate/cortx/sspl/bin/sspl_setup post_install --config  [<global_config_url>]
 
+/opt/seagate/cortx/utils/bin/utils_setup config --config [<global_config_url>] 
 /opt/seagate/cortx/sspl/bin/sspl_setup config --config [<global_config_url>] 
 
 /opt/seagate/cortx/sspl/bin/sspl_setup init --config [<global_config_url>]
@@ -58,7 +79,6 @@ SSPL version: 2.0.0
 
 **Execute the following commands on your VM shell:**
 ```
-curl -s http://cortx-storage.colo.seagate.com/releases/cortx/third-party-deps/rpm/install-cortx-prereq.sh | bash
 
 yum install -y rpm-build gcc openssl-devel graphviz python-pep8 python36-devel libffi-devel
 
