@@ -17,7 +17,7 @@ SSPL version: 2.0.0
 
 <br>
 
-## Steps to deploy SSPL per node in scale out Cortx Deployment (1 or 3 Nodes).
+## Steps to deploy SSPL per node (1 or 3 Node deployment).
 
 **Pre-requisites:**
 
