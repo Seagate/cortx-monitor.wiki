@@ -32,7 +32,7 @@ SSPL version: 2.0.0
 **Setup Utils:**
 
 ```
-/opt/seagate/cortx/utils/bin/utils_setup post_instal --config  [<global_config_url>]
+/opt/seagate/cortx/utils/bin/utils_setup post_install --config  [<global_config_url>]
 
 /opt/seagate/cortx/utils/bin/utils_setup config --config [<global_config_url>] 
 
