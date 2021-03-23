@@ -21,16 +21,24 @@ SSPL version: 2.0.0
 
 **Pre-requisites:**
 
+* Ensure prerequisite are installed using `curl -s http://cortx-storage.colo.seagate.com/releases/cortx/third-party-deps/rpm/install-cortx-prereq.sh | bash`
+
 * Ensure yum repos are set
 
-* Ensure rabbitmq-server, cortx-py-utils RPMs are installed.
+* Ensure cortx-py-utils RPMs are installed.
 
 * Ensure SSPL rpms are installed.
 
+**Setup Utils:**
+
+```
+/opt/seagate/cortx/utils/bin/utils_setup post_instal --config  [<global_config_url>]
+
+/opt/seagate/cortx/utils/bin/utils_setup config --config [<global_config_url>] 
+
+```
 
 **Deploy and setup SSPL:**
-
-* Encrypt RabbitMQ password using cluster-id and update RABBITMQEGRESSPROCESSOR, RABBITMQINGRESSPROCESSOR and LOGGINGPROCESSOR password with encrypted pwd in /opt/seagate/cortx/sspl/conf/sspl.conf.LR2.yaml
 
 ```
 /opt/seagate/cortx/sspl/bin/sspl_setup post_install --config  [<global_config_url>]
@@ -50,6 +58,8 @@ SSPL version: 2.0.0
 
 **Execute the following commands on your VM shell:**
 ```
+curl -s http://cortx-storage.colo.seagate.com/releases/cortx/third-party-deps/rpm/install-cortx-prereq.sh | bash
+
 yum install -y rpm-build gcc openssl-devel graphviz python-pep8 python36-devel libffi-devel
 
 CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/Seagate/cortx-monitor/main" 
