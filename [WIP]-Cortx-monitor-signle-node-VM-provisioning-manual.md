@@ -76,23 +76,32 @@
 ## Provisioning
 
 + Post Install
+
     - Run utils post_install
+
         `/opt/seagate/cortx/utils/bin/utils_setup post_install --config /tmp/cortx-config-new`
+
     - Run SSPL post_install
+
         `/opt/seagate/cortx/sspl/bin/sspl_setup post_install --config /opt/seagate/sspl/conf/sspl.post-install.tmpl.1-node`
 
 + Prepare
     - Run SSPL prepare
+
         `/opt/seagate/cortx/sspl/bin/sspl_setup prepare --config /opt/seagate/sspl/conf/sspl.prepare.tmpl.1-node`
 
 + Config
     - Run utils config
+
         `/opt/seagate/cortx/utils/bin/utils_setup config --config /tmp/cortx-config-new`
+
     - Run SSPL config
+
         `/opt/seagate/cortx/sspl/bin/sspl_setup config --config /opt/seagate/sspl/conf/sspl.config.tmpl.1-node`
 
 + Init
     - Run SSPL init
+
         `/opt/seagate/cortx/sspl/bin/sspl_setup init --config /opt/seagate/sspl/conf/sspl.init.tmpl.1-node`
 
 ## Start
@@ -101,10 +110,12 @@
     `systemctl start sspl-ll`
 
 ## Test
-+ Start SSPL tests with plan 
++ Start SSPL tests with plan
+
     `/opt/seagate/cortx/sspl/bin/sspl_setup test --config <config_url> --plan [sanity|alerts|self_primary|self_secondary]`
 
     Ex.
+
     `/opt/seagate/cortx/sspl/bin/sspl_setup test --config <config_url> --plan sanity`
 
 ## Reset and Cleanup
