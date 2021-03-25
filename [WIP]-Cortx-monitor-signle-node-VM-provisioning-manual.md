@@ -33,6 +33,8 @@
 
 + Run cortx-py-utils [pre-requisites](https://github.com/Seagate/cortx-utils/wiki/%22cortx-py-utils%22-single-node-manual-provisioning#pre-requisites)
 
++ Create [config file](https://github.com/Seagate/cortx-utils/wiki/%22cortx-py-utils%22-single-node-manual-provisioning#sample-json-file-representing-confstore-keys) for cortx-py-utils at /tmp/cortx-config-new
+
 + Install [cortx-py-utils](http://cortx-storage.colo.seagate.com/releases/cortx/components/github/main/centos-7.8.2003/dev/cortx-utils/last_successful/cortx-py-utils-2.0.0-195_417dc01.noarch.rpm)
 
 + Install [SSPL](http://cortx-storage.colo.seagate.com/releases/cortx/components/github/main/centos-7.8.2003/dev/sspl/last_successful/) RPMs
@@ -70,23 +72,23 @@
 
 + Post Install
     - Run utils post_install
-        `/opt/seagate/cortx/utils/bin/utils_setup post_install --config <config_url>`
+        `/opt/seagate/cortx/utils/bin/utils_setup post_install --config /tmp/cortx-config-new`
     - Run SSPL post_install
-        `/opt/seagate/cortx/sspl/bin/sspl_setup post_install --config <config_url>`
+        `/opt/seagate/cortx/sspl/bin/sspl_setup post_install --config /opt/seagate/sspl/conf/sspl.post-install.tmpl.1-node`
 
 + Prepare
     - Run SSPL prepare
-        `/opt/seagate/cortx/sspl/bin/sspl_setup prepare --config <config_url>`
+        `/opt/seagate/cortx/sspl/bin/sspl_setup prepare --config /opt/seagate/sspl/conf/sspl.prepare.tmpl.1-node`
 
 + Config
     - Run utils config
-        `/opt/seagate/cortx/utils/bin/utils_setup config --config <config_url>`
+        `/opt/seagate/cortx/utils/bin/utils_setup config --config /tmp/cortx-config-new`
     - Run SSPL config
-        `/opt/seagate/cortx/sspl/bin/sspl_setup config --config <config_url>`
+        `/opt/seagate/cortx/sspl/bin/sspl_setup config --config /opt/seagate/sspl/conf/sspl.config.tmpl.1-node`
 
 + Init
     - Run SSPL init
-        `/opt/seagate/cortx/sspl/bin/sspl_setup init --config <config_url>`
+        `/opt/seagate/cortx/sspl/bin/sspl_setup init --config /opt/seagate/sspl/conf/sspl.init.tmpl.1-node`
 
 ## Start
 + Start SSPL service
