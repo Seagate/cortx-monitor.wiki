@@ -49,7 +49,6 @@
 
         |Stage|Field|Example Value|Description
         |------|----------|---------|--------|
-        ||TMPL_CLUSTER_ID|bae4b468-565d-49df-9495-a43a5d89babc|UUID|
         |post_install|TMPL_NODE_NAME|srvnode-1|Server name of node|
         |post_install|TMPL_MACHINE_ID| bdf68ed0efc148ce8d580aef3cc6420c |cat /etc/machine-id|
         |post_install|TMPL_HOSTNAME| ssc-vm-2623.colo.seagate.com	|Hostname of node|
@@ -72,6 +71,7 @@
         |prepare|TMPL_NODE_ID|1|Identifies the node in the cluster|
         |prepare|TMPL_RACK_ID|1|Identifies the rack in the cluster|
         |prepare|TMPL_SITE_ID|1|Identifies the site in the cluster|
+        |config|TMPL_CLUSTER_ID|bae4b468-565d-49df-9495-a43a5d89babc|UUID|
         
 ## Provisioning
 
