@@ -1,0 +1,115 @@
+## Pre-Requisites:
+
++ Run below stpes in all 3 nodes
+    + Install 3rd party packages
+
+        - RPMs
+            | Package  | Version |
+            |----------|---------|
+            | hdparm   | 9.43    |
+            | ipmitool | 1.8.18  |
+            | lshw     | B.02.18 |
+            | python3  | 3.6.8   |
+            | python36-dbus | 1.2.4 |
+            | python36-gobject | 3.22.0 |
+            | python36-paramiko | 2.1.1 |
+            | python36-psutil | 5.6.7 |
+            | shadow-utils | 4.6 |
+            | smartmontools | 7.0 |
+            | systemd-python36 | 1.0.0 |
+            | udisks2 | 2.8.4 |
+
+        - Python
+            | Package  | Version |
+            |----------|---------|
+            | cryptography | 2.8 |
+            | jsonschema | 3.2.0  |
+            | pika | 1.1.0 |
+            | pyinotify | 0.9.6   |
+            | python-daemon | 2.2.4 |
+            | requests | 2.25.1 |
+            | zope.component | 4.6.2 |
+            | zope.event | 4.5.0 |
+            | zope.interface | 5.2.0 |
+
+    + Run cortx-py-utils [pre-requisites](https://github.com/Seagate/cortx-utils/wiki/%22cortx-py-utils%22-single-node-manual-provisioning#pre-requisites)
+
+    + Create [config file](https://github.com/Seagate/cortx-utils/wiki/%22cortx-py-utils%22-single-node-manual-provisioning#sample-json-file-representing-confstore-keys) for cortx-py-utils at /tmp/cortx-config-new
+
+    + Install [cortx-py-utils](http://cortx-storage.colo.seagate.com/releases/cortx/components/github/main/centos-7.8.2003/dev/cortx-utils/last_successful/cortx-py-utils-2.0.0-195_417dc01.noarch.rpm)
+
+    + Install [SSPL](http://cortx-storage.colo.seagate.com/releases/cortx/components/github/main/centos-7.8.2003/dev/sspl/last_successful/) RPMs
+
+## Template fields
++ Template fields used accross mini provisioner interfaces
+    - Note
+        - post_install needs fields from post_install
+        - prepare needs fields from post_install and prepare
+        - config needs fields from post_install, prepare and config
+        - init needs fields from post_install, prepare, config and init
+
+        |Stage|Field|Example Value|Description
+        |------|----------|---------|--------|
+        |post_install|TMPL_NODE_NAME|srvnode-1|Server name of node|
+        |post_install|TMPL_MACHINE_ID| bdf68ed0efc148ce8d580aef3cc6420c |cat /etc/machine-id|
+        |post_install|TMPL_HOSTNAME| ssc-vm-2623.colo.seagate.com	|Hostname of node|
+        |post_install|TMPL_ENCLOSURE_ID||Strorage Enclosure logical name|
+        |post_install|TMPL_SERVER_NODE_TYPE|||
+        |post_install|TMPL_CONTROLLER_PASSWORD||Controller access - plaintext password|
+        |post_install|TMPL_PRIMARY_CONTROLLER_IP||Controller A IP Address|
+        |post_install|TMPL_PRIMARY_CONTROLLER_PORT||Controller A Port|
+        |post_install|TMPL_SECONDARY_CONTROLLER_IP||Controller B IP Address|
+        |post_install|TMPL_SECONDARY_CONTROLLER_PORT||Controller B Port|
+        |post_install|TMPL_CONTROLLER_TYPE||Type of controller|
+        |post_install|TMPL_CONTROLLER_USER||Controller access - username|
+        |post_install|TMPL_ENCLOSURE_TYPE||Type of enclosure|
+        |prepare|TMPL_DATA_PRIVATE_FQDN||FQDN of Private Data Network|
+        |prepare|TMPL_DATA_PRIVATE_INTERFACE||Data network private interfaces|
+        |prepare|TMPL_DATA_PUBLIC_FQDN||FQDN of Public Data Network|
+        |prepare|TMPL_DATA_PUBLIC_INTERFACE||Data network public interfaces|
+        |prepare|TMPL_MGMT_INTERFACE||Management network interfaces|
+        |prepare|TMPL_MGMT_PUBLIC_FQDN||FQDN of Management Network|
+        |prepare|TMPL_NODE_ID|1|Identifies the node in the cluster|
+        |prepare|TMPL_RACK_ID|1|Identifies the rack in the cluster|
+        |prepare|TMPL_SITE_ID|1|Identifies the site in the cluster|
+        |config|TMPL_CLUSTER_ID|bae4b468-565d-49df-9495-a43a5d89babc|UUID|
+        
+## Provisioning
+
++ Run below steps in all 3 nodes
+
+    + Post Install
+
+        - Run utils post_install
+
+            `/opt/seagate/cortx/utils/bin/utils_setup post_install --config /tmp/cortx-config-new`
+
+        - Run SSPL post_install
+
+            `/opt/seagate/cortx/sspl/bin/sspl_setup post_install --config /opt/seagate/sspl/conf/sspl.post-install.tmpl.1-node`
+
+    + Prepare
+
+        - Run SSPL prepare
+
+            `/opt/seagate/cortx/sspl/bin/sspl_setup prepare --config /opt/seagate/sspl/conf/sspl.prepare.tmpl.1-node`
+
+    + Config
+
+        - Run utils config
+
+            `/opt/seagate/cortx/utils/bin/utils_setup config --config /tmp/cortx-config-new`
+
+        - Run SSPL config
+
+            `/opt/seagate/cortx/sspl/bin/sspl_setup config --config /opt/seagate/sspl/conf/sspl.config.tmpl.1-node`
+
+    + Init
+        - Run SSPL init
+
+            `/opt/seagate/cortx/sspl/bin/sspl_setup init --config /opt/seagate/sspl/conf/sspl.init.tmpl.1-node`
+
+## Start
++ Start SSPL service on all 3 nodes
+
+    `systemctl start sspl-ll`
