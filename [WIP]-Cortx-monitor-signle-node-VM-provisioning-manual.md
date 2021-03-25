@@ -41,33 +41,38 @@
 
 ## Template fields
 + Template fields used accross mini provisioner interfaces
+    - Note
+        - post_install needs fields from post_install
+        - prepare needs fields from post_install and prepare
+        - config needs fields from post_install, prepare and config
+        - init needs fields from post_install, prepare, config and init
 
-    |Field|Example Value|Description
-    |----------|---------|--------|
-    |TMPL_CLUSTER_ID|bae4b468-565d-49df-9495-a43a5d89babc|UUID|
-    |TMPL_NODE_NAME|srvnode-1|Server name of node|
-    |TMPL_MACHINE_ID| bdf68ed0efc148ce8d580aef3cc6420c |cat /etc/machine-id|
-    |TMPL_HOSTNAME| ssc-vm-2623.colo.seagate.com	|Hostname of node|
-    |TMPL_DATA_PRIVATE_FQDN||FQDN of Private Data Network|
-    |TMPL_DATA_PRIVATE_INTERFACE||Data network private interfaces|
-    |TMPL_DATA_PUBLIC_FQDN||FQDN of Public Data Network|
-    |TMPL_DATA_PUBLIC_INTERFACE||Data network public interfaces|
-    |TMPL_MGMT_INTERFACE||Management network interfaces|
-    |TMPL_MGMT_PUBLIC_FQDN||FQDN of Management Network|
-    |TMPL_NODE_ID|1|Identifies the node in the cluster|
-    |TMPL_RACK_ID|1|Identifies the rack in the cluster|
-    |TMPL_SITE_ID|1|Identifies the site in the cluster|
-    |TMPL_ENCLOSURE_ID||Strorage Enclosure logical name|
-    |TMPL_SERVER_NODE_TYPE||
-    |TMPL_CONTROLLER_PASSWORD||Controller access - plaintext password|
-    |TMPL_PRIMARY_CONTROLLER_IP||Controller A IP Address|
-    |TMPL_PRIMARY_CONTROLLER_PORT||Controller A Port|
-    |TMPL_SECONDARY_CONTROLLER_IP||Controller B IP Address|
-    |TMPL_SECONDARY_CONTROLLER_PORT||Controller B Port|
-    |TMPL_CONTROLLER_TYPE||Type of controller|
-    |TMPL_CONTROLLER_USER||Controller access - username|
-    |TMPL_ENCLOSURE_TYPE||Type of enclosure|
-
+        |Stage|Field|Example Value|Description
+        |------|----------|---------|--------|
+        ||TMPL_CLUSTER_ID|bae4b468-565d-49df-9495-a43a5d89babc|UUID|
+        |post_install|TMPL_NODE_NAME|srvnode-1|Server name of node|
+        |post_install|TMPL_MACHINE_ID| bdf68ed0efc148ce8d580aef3cc6420c |cat /etc/machine-id|
+        |post_install|TMPL_HOSTNAME| ssc-vm-2623.colo.seagate.com	|Hostname of node|
+        |post_install|TMPL_ENCLOSURE_ID||Strorage Enclosure logical name|
+        |post_install|TMPL_SERVER_NODE_TYPE|||
+        |post_install|TMPL_CONTROLLER_PASSWORD||Controller access - plaintext password|
+        |post_install|TMPL_PRIMARY_CONTROLLER_IP||Controller A IP Address|
+        |post_install|TMPL_PRIMARY_CONTROLLER_PORT||Controller A Port|
+        |post_install|TMPL_SECONDARY_CONTROLLER_IP||Controller B IP Address|
+        |post_install|TMPL_SECONDARY_CONTROLLER_PORT||Controller B Port|
+        |post_install|TMPL_CONTROLLER_TYPE||Type of controller|
+        |post_install|TMPL_CONTROLLER_USER||Controller access - username|
+        |post_install|TMPL_ENCLOSURE_TYPE||Type of enclosure|
+        |prepare|TMPL_DATA_PRIVATE_FQDN||FQDN of Private Data Network|
+        |prepare|TMPL_DATA_PRIVATE_INTERFACE||Data network private interfaces|
+        |prepare|TMPL_DATA_PUBLIC_FQDN||FQDN of Public Data Network|
+        |prepare|TMPL_DATA_PUBLIC_INTERFACE||Data network public interfaces|
+        |prepare|TMPL_MGMT_INTERFACE||Management network interfaces|
+        |prepare|TMPL_MGMT_PUBLIC_FQDN||FQDN of Management Network|
+        |prepare|TMPL_NODE_ID|1|Identifies the node in the cluster|
+        |prepare|TMPL_RACK_ID|1|Identifies the rack in the cluster|
+        |prepare|TMPL_SITE_ID|1|Identifies the site in the cluster|
+        
 ## Provisioning
 
 + Post Install
