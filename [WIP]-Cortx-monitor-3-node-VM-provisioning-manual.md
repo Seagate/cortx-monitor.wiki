@@ -46,31 +46,33 @@
 
     Template fields used accross mini provisioner interfaces
 
+    n will be 1,2 and 3 for first, second and 3rd node
+
     |Stage|Field|Example Value|Description
     |------|----------|---------|--------|
-    |post_install|TMPL_NODE_NAME|srvnode-1|Server name of node|
-    |post_install|TMPL_MACHINE_ID| bdf68ed0efc148ce8d580aef3cc6420c |cat /etc/machine-id|
-    |post_install|TMPL_HOSTNAME| ssc-vm-2623.colo.seagate.com	|Hostname of node|
-    |post_install|TMPL_ENCLOSURE_ID||Strorage Enclosure logical name|
-    |post_install|TMPL_SERVER_NODE_TYPE|||
-    |post_install|TMPL_CONTROLLER_PASSWORD||Controller access - plaintext password|
-    |post_install|TMPL_PRIMARY_CONTROLLER_IP||Controller A IP Address|
-    |post_install|TMPL_PRIMARY_CONTROLLER_PORT||Controller A Port|
-    |post_install|TMPL_SECONDARY_CONTROLLER_IP||Controller B IP Address|
-    |post_install|TMPL_SECONDARY_CONTROLLER_PORT||Controller B Port|
-    |post_install|TMPL_CONTROLLER_TYPE||Type of controller|
-    |post_install|TMPL_CONTROLLER_USER||Controller access - username|
-    |post_install|TMPL_ENCLOSURE_TYPE||Type of enclosure|
-    |prepare|TMPL_DATA_PRIVATE_FQDN||FQDN of Private Data Network|
-    |prepare|TMPL_DATA_PRIVATE_INTERFACE||Data network private interfaces|
-    |prepare|TMPL_DATA_PUBLIC_FQDN||FQDN of Public Data Network|
-    |prepare|TMPL_DATA_PUBLIC_INTERFACE||Data network public interfaces|
-    |prepare|TMPL_MGMT_INTERFACE||Management network interfaces|
-    |prepare|TMPL_MGMT_PUBLIC_FQDN||FQDN of Management Network|
-    |prepare|TMPL_NODE_ID|1|Identifies the node in the cluster|
-    |prepare|TMPL_RACK_ID|1|Identifies the rack in the cluster|
-    |prepare|TMPL_SITE_ID|1|Identifies the site in the cluster|
-    |config|TMPL_CLUSTER_ID|bae4b468-565d-49df-9495-a43a5d89babc|UUID|
+    |post_install|TMPL_NODE_NAME_{n}|srvnode-1|Server name of node|
+    |post_install|TMPL_MACHINE_ID_{n}| bdf68ed0efc148ce8d580aef3cc6420c |cat /etc/machine-id|
+    |post_install|TMPL_HOSTNAME_{n}| ssc-vm-2623.colo.seagate.com	|Hostname of node|
+    |post_install|TMPL_ENCLOSURE_ID_{n}||Strorage Enclosure logical name|
+    |post_install|TMPL_SERVER_NODE_TYPE_{n}|||
+    |post_install|TMPL_CONTROLLER_PASSWORD_{n}||Controller access - plaintext password|
+    |post_install|TMPL_PRIMARY_CONTROLLER_IP_{n}||Controller A IP Address|
+    |post_install|TMPL_PRIMARY_CONTROLLER_PORT_{n}||Controller A Port|
+    |post_install|TMPL_SECONDARY_CONTROLLER_IP_{n}||Controller B IP Address|
+    |post_install|TMPL_SECONDARY_CONTROLLER_PORT_{n}||Controller B Port|
+    |post_install|TMPL_CONTROLLER_TYPE_{n}||Type of controller|
+    |post_install|TMPL_CONTROLLER_USER_{n}||Controller access - username|
+    |post_install|TMPL_ENCLOSURE_TYPE_{n}||Type of enclosure|
+    |prepare|TMPL_DATA_PRIVATE_FQDN_{n}||FQDN of Private Data Network|
+    |prepare|TMPL_DATA_PRIVATE_INTERFACE_{n}||Data network private interfaces|
+    |prepare|TMPL_DATA_PUBLIC_FQDN_{n}||FQDN of Public Data Network|
+    |prepare|TMPL_DATA_PUBLIC_INTERFACE_{n}||Data network public interfaces|
+    |prepare|TMPL_MGMT_INTERFACE_{n}||Management network interfaces|
+    |prepare|TMPL_MGMT_PUBLIC_FQDN_{n}||FQDN of Management Network|
+    |prepare|TMPL_NODE_ID_{n}|1|Identifies the node in the cluster|
+    |prepare|TMPL_RACK_ID_{n}|1|Identifies the rack in the cluster|
+    |prepare|TMPL_SITE_ID_{n}|1|Identifies the site in the cluster|
+    |config|TMPL_CLUSTER_ID_{n}|bae4b468-565d-49df-9495-a43a5d89babc|UUID|
         
 2. Note
     1. Mini provisioner interfaces are supposed to be executed in following order 		
