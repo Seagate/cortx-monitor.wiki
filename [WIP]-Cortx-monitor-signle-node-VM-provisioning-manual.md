@@ -43,7 +43,7 @@
 ## SSPL mini-provisioner configs
 At each mini-provisioner stage, --config <template_file> will be passed with limited inputs depends on the stage. The input config from post-install stage will be available to prepare stage. post-install and prapare stage input config will be available to config stage. Likely, post-install, prepare and config stage input configs to init stage. Init stage is expected to have all configs required for sspl-ll service to start and run smoothly.
 
-The template file is a key-value mapped yaml file. All the string starts with TMPL_ should be replaced with valid values. If no values identified, then it can be left blank.
+The template file is a key-value mapped yaml type file. All the strings start with TMPL_ should be replaced with valid values. If no values identified, then it can be left blank.
 
 ### Template fields
 1. TMPL_{field} is a identifier for consumer to update variable keys & values(ex. CI CD pipeline)
