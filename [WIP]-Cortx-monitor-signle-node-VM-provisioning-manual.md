@@ -41,7 +41,7 @@
 5. Install [SSPL](http://cortx-storage.colo.seagate.com/releases/cortx/components/github/main/centos-7.8.2003/dev/sspl/last_successful/) RPMs
 
 ## SSPL mini-provisioner configs
-At each mini-provisioner stage, --config <template_file> will be passed with limited inputs depends on the stage. The input config from post-install stage will be available to prepare stage as well and prapare stage input config will be available to config stage. Likely, config stage to init stage.
+At each mini-provisioner stage, --config <template_file> will be passed with limited inputs depends on the stage. The input config from post-install stage will be available to prepare stage. post-install and prapare stage input config will be available to config stage. Likely, post-install, prepare and config stage input configs to init stage. Init stage is expected to have all configs required for sspl-ll service to start and run smoothly.
 
 The template file is a key-value mapped yaml file. All the string starts with TMPL_ should be replaced with valid values. If no values identified, then it can be left blank.
 
