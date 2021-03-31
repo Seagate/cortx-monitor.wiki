@@ -6,7 +6,7 @@
 
 url=yaml:///etc/sspl.conf
 
-global_config_url=`conf $url get "SYSTEM_INFORMATION>global_config_copy_url"`
+global_config_url=$(conf $url get "SYSTEM_INFORMATION>global_config_copy_url")
 
 global_config_url=$(echo $global_config_url | tr -d "["\" | tr -d "\"]")
 
