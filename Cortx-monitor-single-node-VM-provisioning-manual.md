@@ -12,7 +12,8 @@ chmod a+x sspl_dev_deploy
 
    Specify <build_number> in the build URL.
 
-   Example: 
+   Example:
+
    ./sspl_dev_deploy --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/830/prod/
 
 2. Install 3rd party packages
