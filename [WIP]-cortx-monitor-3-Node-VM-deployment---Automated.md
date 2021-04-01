@@ -1,16 +1,78 @@
-## Prereq
-1. Create `sspl_constants.3-node.txt` file for mapping values to template variables
-2. Enable passwordless ssh on the 3 nodes
-3. Download sspl_dev_deploy script on all the three nodes
-4. Execute the script on any one of the node
+## 3 Node VM Provisioning
 
-> ./sspl_dev_deploy --cleanup
+Component: SSPL
 
-> ./sspl_dev_deploy --setup_repo
+Solution: LR2
 
-> ./sspl_dev_deploy -L /root/MYRPMS --variable_file /root/sspl_constants.3-node.txt -N ssc-vm-2215,ssc-vm-2217
+Cortx version: 2
 
-sspl_dev_deploy script will copy the sspl_constants.3-node.txt file to all other nodes.
+SSPL version: 2.0.0
 
+## Steps to deploy SSPL on VM
 
+Prepare `template_values.3-node.txt`
 
+```
+[root@ssc-vm-2518 ~]# cat template_values.3-node.txt
+# 1-node config
+TMPL_CLUSTER_ID=CC01
+TMPL_NODE_ID=SN01
+TMPL_RACK_ID=RC01
+TMPL_SITE_ID=DC01
+TMPL_MACHINE_ID=30512e5ae6df9f1ea02327bab45e499d
+TMPL_HOSTNAME=ssc-vm-2217.colo.seagate.com
+TMPL_NODE_NAME=srvnode-1
+TMPL_SERVER_NODE_TYPE=virtual
+TMPL_MGMT_INTERFACE=eth0
+TMPL_MGMT_PUBLIC_FQDN=srvnode-1.public.fqdn
+TMPL_DATA_PRIVATE_FQDN=srvnode-1.data.private.fqdn
+TMPL_DATA_PRIVATE_INTERFACE=
+TMPL_DATA_PUBLIC_FQDN=srvnode-1.data.public.fqdn
+TMPL_DATA_PUBLIC_INTERFACE=
+TMPL_BMC_IP=
+TMPL_BMC_USER=
+TMPL_BMC_SECRET=
+TMPL_ENCLOSURE_ID=enc30512e5ae6df9f1ea02327bab45e499d
+TMPL_ENCLOSURE_NAME=enclosure-1
+TMPL_ENCLOSURE_TYPE=virtual
+TMPL_PRIMARY_CONTROLLER_IP=10.0.0.2
+TMPL_PRIMARY_CONTROLLER_PORT=22
+TMPL_SECONDARY_CONTROLLER_IP=10.0.0.3
+TMPL_SECONDARY_CONTROLLER_PORT=22
+TMPL_CONTROLLER_USER=manage
+TMPL_CONTROLLER_PASSWORD='!manage'
+TMPL_CONTROLLER_TYPE=Gallium
+```
+Note: Use `localhost` in case management/data FQDN is not available and wish to skip nw validation on it.
+
+Execute the following commands on your VM shell
+
+```
+
+CORTX_MONITOR_BASE_URL="https://raw.githubusercontent.com/Seagate/cortx-monitor/main" 
+
+curl $CORTX_MONITOR_BASE_URL/low-level/files/opt/seagate/sspl/setup/sspl_dev_deploy -o sspl_dev_deploy
+
+chmod a+x sspl_dev_deploy
+
+./sspl_dev_deploy --cleanup
+
+./sspl_dev_deploy --setup -L /root/MYRPMS -N ssc-vm-2769.colo.seagate.com,ssc-vm-2524.colo.seagate.com
+
+./sspl_dev_deploy --deploy -L /root/MYRPMS -N ssc-vm-2769.colo.seagate.com,ssc-vm-2524.colo.seagate.com --variable_file /root/template_values.1-node.txt --storage_type 5u84 --server_type physical
+
+```
+
+## Steps to run sanity test
+
+```
+
+url=yaml:///etc/sspl.conf
+
+global_config_url=$(conf $url get "SYSTEM_INFORMATION>global_config_copy_url")
+
+global_config_url=$(echo $global_config_url | tr -d "["\" | tr -d "\"]")
+
+/opt/seagate/cortx/sspl/bin/sspl_setup test --config $global_config_url --plan alerts
+
+```
