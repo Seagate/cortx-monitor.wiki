@@ -52,31 +52,35 @@ The template file is a key-value mapped yaml type file. All the strings start wi
 
     n will be 1,2 and 3 for first, second and 3rd node
 
-    |Stage|Field|Example Value|Description
-    |------|----------|---------|--------|
-    |post_install|TMPL_NODE_NAME_{n}|srvnode-1|Server name of node|
-    |post_install|TMPL_MACHINE_ID_{n}| bdf68ed0efc148ce8d580aef3cc6420c |cat /etc/machine-id|
-    |post_install|TMPL_HOSTNAME_{n}| ssc-vm-2623.colo.seagate.com	|Hostname of node|
-    |post_install|TMPL_ENCLOSURE_ID_{n}||Strorage Enclosure logical name|
-    |post_install|TMPL_SERVER_NODE_TYPE_{n}|||
-    |post_install|TMPL_CONTROLLER_PASSWORD_{n}||Controller access - plaintext password|
-    |post_install|TMPL_PRIMARY_CONTROLLER_IP_{n}||Controller A IP Address|
-    |post_install|TMPL_PRIMARY_CONTROLLER_PORT_{n}||Controller A Port|
-    |post_install|TMPL_SECONDARY_CONTROLLER_IP_{n}||Controller B IP Address|
-    |post_install|TMPL_SECONDARY_CONTROLLER_PORT_{n}||Controller B Port|
-    |post_install|TMPL_CONTROLLER_TYPE_{n}||Type of controller|
-    |post_install|TMPL_CONTROLLER_USER_{n}||Controller access - username|
-    |post_install|TMPL_ENCLOSURE_TYPE_{n}||Type of enclosure|
-    |prepare|TMPL_DATA_PRIVATE_FQDN_{n}||FQDN of Private Data Network|
-    |prepare|TMPL_DATA_PRIVATE_INTERFACE_{n}||Data network private interfaces|
-    |prepare|TMPL_DATA_PUBLIC_FQDN_{n}||FQDN of Public Data Network|
-    |prepare|TMPL_DATA_PUBLIC_INTERFACE_{n}||Data network public interfaces|
-    |prepare|TMPL_MGMT_INTERFACE_{n}||Management network interfaces|
-    |prepare|TMPL_MGMT_PUBLIC_FQDN_{n}||FQDN of Management Network|
-    |prepare|TMPL_NODE_ID_{n}|1|Identifies the node in the cluster|
-    |prepare|TMPL_RACK_ID_{n}|1|Identifies the rack in the cluster|
-    |prepare|TMPL_SITE_ID_{n}|1|Identifies the site in the cluster|
-    |config|TMPL_CLUSTER_ID_{n}|bae4b468-565d-49df-9495-a43a5d89babc|UUID|
+    |Stage|Field|Example Value|Description|Required|
+    |------|----------|---------|--------|-----|
+    |post_install|TMPL_NODE_NAME_{n}|srvnode-1|Server name of node|Yes|
+    |post_install|TMPL_MACHINE_ID_{n}| 30512e5ae6df9f1ea02327bab45e499d |cat /etc/machine-id|Yes|
+    |post_install|TMPL_HOSTNAME_{n}| ssc-vm-2217.colo.seagate.com	|Hostname of node|Yes|
+    |post_install|TMPL_BMC_IP_{n}||BMC IP Address|No|
+    |post_install|TMPL_BMC_SECRET_{n}||BMC encrypted password|No|
+    |post_install|TMPL_BMC_USER_{n}|BMC encrypted password|BMC username|No|
+    |post_install|TMPL_ENCLOSURE_ID_{n}|enc30512e5ae6df9f1ea02327bab45e499d|Strorage Enclosure logical name|Yes|
+    |post_install|TMPL_ENCLOSURE_NAME_{n}|enclosure-1|Strorage Enclosure name|Yes|
+    |post_install|TMPL_SERVER_NODE_TYPE_{n}|virtual||Yes|
+    |post_install|TMPL_CONTROLLER_PASSWORD_{n}|'!manage'|Controller access - plaintext password|Yes|
+    |post_install|TMPL_PRIMARY_CONTROLLER_IP_{n}|10.0.0.2|Controller A IP Address|Yes|
+    |post_install|TMPL_PRIMARY_CONTROLLER_PORT_{n}|22|Controller A Port|Yes|
+    |post_install|TMPL_SECONDARY_CONTROLLER_IP_{n}|10.0.0.3|Controller B IP Address|Yes|
+    |post_install|TMPL_SECONDARY_CONTROLLER_PORT_{n}|22|Controller B Port|
+    |post_install|TMPL_CONTROLLER_TYPE_{n}|Gallium|Type of controller|Yes|
+    |post_install|TMPL_CONTROLLER_USER_{n}|manage|Controller access - username|Yes|
+    |post_install|TMPL_ENCLOSURE_TYPE_{n}|virtual|Type of enclosure|Yes|
+    |prepare|TMPL_DATA_PRIVATE_FQDN_{n}|srvnode-1.data.private.fqdn|FQDN of Private Data Network|Yes|
+    |prepare|TMPL_DATA_PRIVATE_INTERFACE_{n}||Data network private interfaces|No|
+    |prepare|TMPL_DATA_PUBLIC_FQDN_{n}|srvnode-1.data.public.fqdn|FQDN of Public Data Network|Yes|
+    |prepare|TMPL_DATA_PUBLIC_INTERFACE_{n}||Data network public interfaces|No|
+    |prepare|TMPL_MGMT_INTERFACE_{n}|eth0|Management network interfaces|Yes|
+    |prepare|TMPL_MGMT_PUBLIC_FQDN_{n}|srvnode-1.public.fqdn|FQDN of Management Network|Yes|
+    |prepare|TMPL_NODE_ID_{n}|SN01|Identifies the node in the cluster|Yes|
+    |prepare|TMPL_RACK_ID_{n}|RC01|Identifies the rack in the cluster|Yes|
+    |prepare|TMPL_SITE_ID_{n}|DC01|Identifies the site in the cluster|Yes|
+    |config|TMPL_CLUSTER_ID|CC01|UUID|Yes|
         
 2. Note
     1. Mini provisioner interfaces are supposed to be executed in following order 		
