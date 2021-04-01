@@ -1,5 +1,5 @@
 ## Pre-Requisites:
-+ Run below steps in all 3 nodes
+Run below steps in all 3 nodes
 1. Install 3rd party packages
     1. RPMs
         | Package  | Version |
@@ -91,7 +91,7 @@ The template file is a key-value mapped yaml type file. All the strings start wi
 
 ## Provisioning
 
-+ Run below steps in all 3 nodes
+Run below steps in all 3 nodes
 
 1. Post Install
 
@@ -124,7 +124,7 @@ The template file is a key-value mapped yaml type file. All the strings start wi
 
 ## Start
 
-+ Run below stpes in all 3 nodes
+Run below stpes in all 3 nodes
 
 1. Start SSPL service
 
@@ -134,15 +134,13 @@ The template file is a key-value mapped yaml type file. All the strings start wi
 
     `systemctl status sspl-ll`
 
-Note
-+   Starting service using systemctl is recommended only when HA framework is not in place, otherwise service is supposed to be started in Cortx cluster automatically by HA
+Note: Starting service using systemctl is recommended only when HA framework is not in place, otherwise service is supposed to be started in Cortx cluster automatically by HA
 
 ## Test
 
-+ Run below step in all 3 node to execute tests
+Run below step in all 3 node to execute tests
 
-+ Note:
-    - Test check  features on single node alone(on one which its executed)
+Note: Test check  features on single node alone(on one which its executed)
 
 1. Start SSPL tests with plan
 
