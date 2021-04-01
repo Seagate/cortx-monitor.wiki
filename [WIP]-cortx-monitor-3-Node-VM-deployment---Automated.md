@@ -146,7 +146,7 @@ global_config_url=$(echo $global_config_url | tr -d "["\" | tr -d "\"]")
 
 ## Steps to verify alert propagate through all servers in the cluster
 
-Execute below command from kafka installation bath. Ex. /opt/kafka/kafka_2.13-2.7.0/
+On each node, execute below command from kafka installation path. Ex. /opt/kafka/kafka_2.13-2.7.0/
 
 ```
 
