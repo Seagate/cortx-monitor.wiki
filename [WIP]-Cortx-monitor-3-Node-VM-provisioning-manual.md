@@ -41,7 +41,7 @@ Run below steps in all 3 nodes
 5. Install [SSPL](http://cortx-storage.colo.seagate.com/releases/cortx/components/github/main/centos-7.8.2003/dev/sspl/last_successful/) RPMs
 
 ## SSPL mini-provisioner configs
-SSPL mini-provisioner interfaces are supposed to be executed in order i.e post-install, prepare, config, init. And rest of interfaces can be executed in any order i.e for test, reset, cleanup.
+SSPL mini-provisioner interfaces are supposed to be executed in order i.e post-install, prepare, config, init. And each stage must be executed on each node before proceeding to next stage. And rest of interfaces can be executed in any order i.e for test, reset, cleanup.
 
 Input config required at each mini provisioner stage is a cumulative i.e. super set of current plus previous stage config. The input config from post-install stage will be available to prepare stage, post-install and prepare stage input config will be available to config stage. Same way, post-install, prepare and config stage input configs to init stage. Init stage is expected to have all configs required for sspl-ll service to start and run smoothly.
 
