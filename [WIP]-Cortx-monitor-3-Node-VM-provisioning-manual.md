@@ -41,9 +41,13 @@ Run below steps in all 3 nodes
 5. Install [SSPL](http://cortx-storage.colo.seagate.com/releases/cortx/components/github/main/centos-7.8.2003/dev/sspl/last_successful/) RPMs
 
 ## SSPL mini-provisioner configs
-At each mini-provisioner stage, --config <template_file> will be passed with limited inputs depends on the stage. The input config from post-install stage will be available to prepare stage. post-install and prapare stage input config will be available to config stage. Likely, post-install, prepare and config stage input configs to init stage. Init stage is expected to have all configs required for sspl-ll service to start and run smoothly.
+SSPL mini-provisioner interfaces are supposed to be executed in order i.e post-install, prepare, config, init. And rest of interfaces can be executed in any order i.e for test, reset, cleanup.
 
-The template file is a key-value mapped yaml type file. All the strings start with TMPL_ should be replaced with valid values. If no values identified, then it can be left blank.
+Input config required at each mini provisioner stage is a cumulative i.e. super set of current plus previous stage config. The input config from post-install stage will be available to prepare stage, post-install and prepare stage input config will be available to config stage. Same way, post-install, prepare and config stage input configs to init stage. Init stage is expected to have all configs required for sspl-ll service to start and run smoothly.
+
+At each mini-provisioner stage, argument "--config <template_file>" needs to be passed , which is a reference to required configs backend, depending on the stage.
+
+The template file is a key-value mapped yaml file, maintaining the config requirement template for each stage. All the strings start with TMPL_ should be replaced with valid values. If no values identified, then it can be left blank.
 
 ### Template fields
 1. TMPL_{field} is a identifier for consumer to update variable keys & values(ex. CI CD pipeline)
