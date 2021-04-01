@@ -73,6 +73,8 @@ The template file is a key-value mapped yaml file, maintaining the config requir
     |post_install|[TMPL_SECONDARY_CONTROLLER_PORT_{n}](https://github.com/Seagate/cortx-monitor/blob/main/low-level/files/opt/seagate/sspl/conf/sspl.post-install.tmpl.3-node#L45)|22|Controller B Port|Yes|
     |post_install|[TMPL_CONTROLLER_TYPE_{n}](https://github.com/Seagate/cortx-monitor/blob/main/low-level/files/opt/seagate/sspl/conf/sspl.post-install.tmpl.3-node#L46)|Gallium|Type of controller|Yes|
     |post_install|[TMPL_CONTROLLER_USER_{n}](https://github.com/Seagate/cortx-monitor/blob/main/low-level/files/opt/seagate/sspl/conf/sspl.post-install.tmpl.3-node#L47)|manage|Controller access - username|Yes|
+    |prepare|[TMPL_ENCLOSURE_NAME_{n}](https://github.com/Seagate/cortx-monitor/blob/main/low-level/files/opt/seagate/sspl/conf/sspl.prepare.tmpl.3-node#L96)|enclosure-1|Strorage Enclosure logical name|Yes|
+    |prepare|[TMPL_ENCLOSURE_TYPE_{n}](https://github.com/Seagate/cortx-monitor/blob/main/low-level/files/opt/seagate/sspl/conf/sspl.prepare.tmpl.3-node#L97)|RBOD|Type of enclosure|Yes|
     |prepare|[TMPL_DATA_PRIVATE_FQDN_{n}](https://github.com/Seagate/cortx-monitor/blob/main/low-level/files/opt/seagate/sspl/conf/sspl.prepare.tmpl.3-node#L16)|srvnode-1.data.private.fqdn|FQDN of Private Data Network|Yes|
     |prepare|[TMPL_DATA_PRIVATE_INTERFACE_{n}](https://github.com/Seagate/cortx-monitor/blob/main/low-level/files/opt/seagate/sspl/conf/sspl.prepare.tmpl.3-node#L18)||Data network private interfaces|No|
     |prepare|[TMPL_DATA_PUBLIC_FQDN_{n}](https://github.com/Seagate/cortx-monitor/blob/main/low-level/files/opt/seagate/sspl/conf/sspl.prepare.tmpl.3-node#L19)|srvnode-1.data.public.fqdn|FQDN of Public Data Network|Yes|
