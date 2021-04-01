@@ -8,7 +8,9 @@ Cortx version: 2
 
 SSPL version: 2.0.0
 
-## Steps to deploy SSPL per node
+## Steps to deploy SSPL on VM
+
+Prepare `constants.1-node.txt`
 
 Execute the following commands on your VM shell
 
