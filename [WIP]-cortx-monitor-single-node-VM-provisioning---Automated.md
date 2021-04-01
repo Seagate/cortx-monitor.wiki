@@ -10,7 +10,7 @@ SSPL version: 2.0.0
 
 ## Steps to deploy SSPL on VM
 
-Prepare `constants.1-node.txt`
+Prepare `template_values.1-node.txt`
 
 Execute the following commands on your VM shell
 
@@ -26,7 +26,7 @@ chmod a+x sspl_dev_deploy
 
 ./sspl_dev_deploy --setup -L /root/MYRPMS
 
-./sspl_dev_deploy --deploy -L /root/MYRPMS --variable_file /root/constants.1-node.txt --storage_type 5u84 --server_type physical
+./sspl_dev_deploy --deploy -L /root/MYRPMS --variable_file /root/template_values.1-node.txt --storage_type 5u84 --server_type physical
 
 ```
 
