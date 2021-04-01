@@ -12,6 +12,8 @@ SSPL version: 2.0.0
 
 1. Prepare `template_values.3-node.txt`
 
+Look at below sample file with example values.
+
 ```
 [root@ssc-vm-2518 ~]# cat template_values.3-node.txt
 # 3-node config
