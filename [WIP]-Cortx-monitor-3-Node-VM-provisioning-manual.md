@@ -95,37 +95,34 @@ The template file is a key-value mapped yaml file, maintaining the config requir
 
 ## Provisioning
 
-Run below steps in all 3 nodes
-
 1. Post Install
 
-    1. Run utils post_install
+    1. Run utils post_install on all 3 nodes
 
         `/opt/seagate/cortx/utils/bin/utils_setup post_install --config /tmp/cortx-config-new`
 
-    2. Run SSPL post_install
+    2. Run SSPL post_install on all 3 nodes
 
         `/opt/seagate/cortx/sspl/bin/sspl_setup post_install --config /opt/seagate/sspl/conf/sspl.post-install.tmpl.3-node`
 
 2. Prepare
-    1. Run SSPL prepare
+    1. Run SSPL prepare on all 3 nodes
 
         `/opt/seagate/cortx/sspl/bin/sspl_setup prepare --config /opt/seagate/sspl/conf/sspl.prepare.tmpl.3-node`
 
 3. Config
-    1. Run utils config
+    1. Run utils config on all 3 nodes
 
         `/opt/seagate/cortx/utils/bin/utils_setup config --config /tmp/cortx-config-new`
 
-    2. Run SSPL config
+    2. Run SSPL config on all 3 nodes
 
         `/opt/seagate/cortx/sspl/bin/sspl_setup config --config /opt/seagate/sspl/conf/sspl.config.tmpl.3-node`
 
 4. Init
-    1. Run SSPL init
+    1. Run SSPL init on all 3 nodes
 
         `/opt/seagate/cortx/sspl/bin/sspl_setup init --config /opt/seagate/sspl/conf/sspl.init.tmpl.3-node`
-
 ## Start
 
 Run below stpes in all 3 nodes
