@@ -10,7 +10,7 @@ SSPL version: 2.0.0
 
 ## Steps to deploy SSPL on VM
 
-Prepare `template_values.3-node.txt`
+1. Prepare `template_values.3-node.txt`
 
 ```
 [root@ssc-vm-2518 ~]# cat template_values.3-node.txt
@@ -104,10 +104,12 @@ TMPL_ENCLOSURE_TYPE_3=virtual
 ```
 
 Note: 
-1. Use `localhost` in case management/data FQDN is not available and wish to skip nw validation on it.
-2. BMC information can be left blank for VM
+* Use `localhost` in case management/data FQDN is not available and wish to skip nw validation on it.
+* BMC information can be left blank for VM
 
-Execute the following commands on your VM shell
+2. Execute the following commands on each node
+
+-N takes comma separated node FQDN to form cluster. Ex.  `-N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn>`
 
 ```
 
@@ -119,9 +121,9 @@ chmod a+x sspl_dev_deploy
 
 ./sspl_dev_deploy --cleanup
 
-./sspl_dev_deploy --setup -L /root/MYRPMS -N ssc-vm-2769.colo.seagate.com,ssc-vm-2524.colo.seagate.com
+./sspl_dev_deploy --setup -L /root/MYRPMS -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn>
 
-./sspl_dev_deploy --deploy -L /root/MYRPMS -N ssc-vm-2769.colo.seagate.com,ssc-vm-2524.colo.seagate.com --variable_file /root/template_values.1-node.txt --storage_type 5u84 --server_type physical
+./sspl_dev_deploy --deploy -L /root/MYRPMS -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn> --variable_file /root/template_values.1-node.txt --storage_type 5u84 --server_type physical
 
 ```
 
