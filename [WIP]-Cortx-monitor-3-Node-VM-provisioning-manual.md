@@ -1,5 +1,5 @@
 ## Pre-Requisites:
-+ Run below stpes in all 3 nodes
++ Run below steps in all 3 nodes
 1. Install 3rd party packages
     1. RPMs
         | Package  | Version |
