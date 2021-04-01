@@ -128,6 +128,8 @@ chmod a+x sspl_dev_deploy
 
 ./sspl_dev_deploy --deploy -L /root/MYRPMS -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn> --variable_file /root/template_values.1-node.txt --storage_type 5u84 --server_type physical
 
+systemctl start sspl-ll
+
 ```
 
 ## Steps to run sanity test
