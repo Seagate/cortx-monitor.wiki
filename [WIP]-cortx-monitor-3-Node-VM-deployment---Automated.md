@@ -143,3 +143,13 @@ global_config_url=$(echo $global_config_url | tr -d "["\" | tr -d "\"]")
 /opt/seagate/cortx/sspl/bin/sspl_setup test --config $global_config_url --plan alerts
 
 ```
+
+## Steps to verify alert propagate through all servers in the cluster
+
+Execute below command from kafka installation bath. Ex. /opt/kafka/kafka_2.13-2.7.0/
+
+```
+
+./bin/kafka-console-consumer.sh --bootstrap-server <node-1_fqdn>:9092,<node-2_fqdn>:9092,<node-3_fqdn>:9092 --topic alerts 
+
+```
