@@ -59,7 +59,7 @@ The template file is a key-value mapped yaml type file. All the strings start wi
     |post_install|TMPL_HOSTNAME_{n}| ssc-vm-2217.colo.seagate.com	|Hostname of node|Yes|
     |post_install|TMPL_BMC_IP_{n}||BMC IP Address|No|
     |post_install|TMPL_BMC_SECRET_{n}||BMC encrypted password|No|
-    |post_install|TMPL_BMC_USER_{n}|BMC encrypted password|BMC username|No|
+    |post_install|TMPL_BMC_USER_{n}||BMC username|No|
     |post_install|TMPL_ENCLOSURE_ID_{n}|enc30512e5ae6df9f1ea02327bab45e499d|Strorage Enclosure logical name|Yes|
     |post_install|TMPL_ENCLOSURE_NAME_{n}|enclosure-1|Strorage Enclosure name|Yes|
     |post_install|TMPL_SERVER_NODE_TYPE_{n}|virtual||Yes|
