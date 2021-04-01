@@ -50,31 +50,36 @@ The template file is a key-value mapped yaml type file. All the strings start wi
 
     Template fields used accross mini provisioner interfaces
 
-    |Stage|Field|Example Value|Description
-    |------|----------|---------|--------|
-    |post_install|TMPL_NODE_NAME|srvnode-1|Server name of node|
-    |post_install|TMPL_MACHINE_ID| bdf68ed0efc148ce8d580aef3cc6420c |cat /etc/machine-id|
-    |post_install|TMPL_HOSTNAME| ssc-vm-2623.colo.seagate.com	|Hostname of node|
-    |post_install|TMPL_ENCLOSURE_ID||Strorage Enclosure logical name|
-    |post_install|TMPL_SERVER_NODE_TYPE|||
-    |post_install|TMPL_CONTROLLER_PASSWORD||Controller access - plaintext password|
-    |post_install|TMPL_PRIMARY_CONTROLLER_IP||Controller A IP Address|
-    |post_install|TMPL_PRIMARY_CONTROLLER_PORT||Controller A Port|
-    |post_install|TMPL_SECONDARY_CONTROLLER_IP||Controller B IP Address|
-    |post_install|TMPL_SECONDARY_CONTROLLER_PORT||Controller B Port|
-    |post_install|TMPL_CONTROLLER_TYPE||Type of controller|
-    |post_install|TMPL_CONTROLLER_USER||Controller access - username|
-    |post_install|TMPL_ENCLOSURE_TYPE||Type of enclosure|
-    |prepare|TMPL_DATA_PRIVATE_FQDN||FQDN of Private Data Network|
-    |prepare|TMPL_DATA_PRIVATE_INTERFACE||Data network private interfaces|
-    |prepare|TMPL_DATA_PUBLIC_FQDN||FQDN of Public Data Network|
-    |prepare|TMPL_DATA_PUBLIC_INTERFACE||Data network public interfaces|
-    |prepare|TMPL_MGMT_INTERFACE||Management network interfaces|
-    |prepare|TMPL_MGMT_PUBLIC_FQDN||FQDN of Management Network|
-    |prepare|TMPL_NODE_ID|1|Identifies the node in the cluster|
-    |prepare|TMPL_RACK_ID|1|Identifies the rack in the cluster|
-    |prepare|TMPL_SITE_ID|1|Identifies the site in the cluster|
-    |config|TMPL_CLUSTER_ID|bae4b468-565d-49df-9495-a43a5d89babc|UUID|
+    |Stage|Field|Example Value|Description|Required|
+    |------|----------|---------|--------|-----|
+    |post_install|TMPL_NODE_NAME|srvnode-1|Server name of node|Yes|
+    |post_install|TMPL_MACHINE_ID| 30512e5ae6df9f1ea02327bab45e499d |cat /etc/machine-id|Yes|
+    |post_install|TMPL_HOSTNAME| ssc-vm-2217.colo.seagate.com	|Hostname of node|Yes|
+    |post_install|TMPL_BMC_IP||BMC IP Address|No|
+    |post_install|TMPL_BMC_SECRET||BMC encrypted password|No|
+    |post_install|TMPL_BMC_USER|BMC encrypted password|BMC username|No|
+    |post_install|TMPL_ENCLOSURE_ID|enc30512e5ae6df9f1ea02327bab45e499d|Strorage Enclosure logical name|Yes|
+    |post_install|TMPL_ENCLOSURE_NAME|enclosure-1|Strorage Enclosure name|Yes|
+    |post_install|TMPL_SERVER_NODE_TYPE|virtual||Yes|
+    |post_install|TMPL_CONTROLLER_PASSWORD|'!manage'|Controller access - plaintext password|Yes|
+    |post_install|TMPL_PRIMARY_CONTROLLER_IP|10.0.0.2|Controller A IP Address|Yes|
+    |post_install|TMPL_PRIMARY_CONTROLLER_PORT|22|Controller A Port|Yes|
+    |post_install|TMPL_SECONDARY_CONTROLLER_IP|10.0.0.3|Controller B IP Address|Yes|
+    |post_install|TMPL_SECONDARY_CONTROLLER_PORT|22|Controller B Port|
+    |post_install|TMPL_CONTROLLER_TYPE|Gallium|Type of controller|Yes|
+    |post_install|TMPL_CONTROLLER_USER|manage|Controller access - username|Yes|
+    |post_install|TMPL_ENCLOSURE_TYPE|virtual|Type of enclosure|Yes|
+    |prepare|TMPL_DATA_PRIVATE_FQDN|srvnode-1.data.private.fqdn|FQDN of Private Data Network|Yes|
+    |prepare|TMPL_DATA_PRIVATE_INTERFACE||Data network private interfaces|No|
+    |prepare|TMPL_DATA_PUBLIC_FQDN|srvnode-1.data.public.fqdn|FQDN of Public Data Network|Yes|
+    |prepare|TMPL_DATA_PUBLIC_INTERFACE||Data network public interfaces|No|
+    |prepare|TMPL_MGMT_INTERFACE|eth0|Management network interfaces|Yes|
+    |prepare|TMPL_MGMT_PUBLIC_FQDN|srvnode-1.public.fqdn|FQDN of Management Network|Yes|
+    |prepare|TMPL_NODE_ID|SN01|Identifies the node in the cluster|Yes|
+    |prepare|TMPL_RACK_ID|RC01|Identifies the rack in the cluster|Yes|
+    |prepare|TMPL_SITE_ID|DC01|Identifies the site in the cluster|Yes|
+    |config|TMPL_CLUSTER_ID|CC01|UUID|Yes|
+
         
 2. Note
     1. Mini provisioner interfaces are supposed to be executed in following order 		
