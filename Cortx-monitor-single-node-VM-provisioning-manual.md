@@ -1,6 +1,18 @@
 ## Pre-Requisites:
 
-1. Install 3rd party packages
+1. Setup yum repo (Required only for installing build specific RPMS)
+
+```
+
+curl https://raw.githubusercontent.com/Seagate/cortx-monitor/main/low-level/files/opt/seagate/sspl/setup/sspl_dev_deploy -o sspl_dev_deploy
+
+chmod a+x sspl_dev_deploy
+
+./sspl_dev_deploy --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/<build_number>/prod/
+
+```
+
+2. Install 3rd party packages
     1. RPMs
         | Package  | Version |
         |----------|---------|
@@ -30,15 +42,15 @@
         | zope.event | 4.5.0 |
         | zope.interface | 5.2.0 |
 
-2. Run cortx-py-utils [pre-requisites](https://github.com/Seagate/cortx-utils/wiki/%22cortx-py-utils%22-single-node-manual-provisioning#pre-requisites)
+3. Run cortx-py-utils [pre-requisites](https://github.com/Seagate/cortx-utils/wiki/%22cortx-py-utils%22-single-node-manual-provisioning#pre-requisites)
 
-3. Config file for cortx-py-utils
+4. Config file for cortx-py-utils
     1. Create [config file](https://github.com/Seagate/cortx-utils/wiki/%22cortx-py-utils%22-single-node-manual-provisioning#sample-json-file-representing-confstore-keys) for cortx-py-utils at /tmp/cortx-config-new
     2. [Description of keys](https://github.com/Seagate/cortx-utils/wiki/%22cortx-py-utils%22-single-node-manual-provisioning#confstore-keys-accessed-by-cortx-py-utils-provisioning) used in config file
 
-4. Install [cortx-py-utils](http://cortx-storage.colo.seagate.com/releases/cortx/components/github/main/centos-7.8.2003/dev/cortx-utils/last_successful/)
+5. Install [cortx-py-utils](http://cortx-storage.colo.seagate.com/releases/cortx/components/github/main/centos-7.8.2003/dev/cortx-utils/last_successful/)
 
-5. Install [SSPL](http://cortx-storage.colo.seagate.com/releases/cortx/components/github/main/centos-7.8.2003/dev/sspl/last_successful/) RPMs
+6. Install [SSPL](http://cortx-storage.colo.seagate.com/releases/cortx/components/github/main/centos-7.8.2003/dev/sspl/last_successful/) RPMs
 
 ## SSPL mini-provisioner configs
         
