@@ -13,6 +13,7 @@ SSPL version: 2.0.0
 Prepare `template_values.1-node.txt`
 
 ```
+
 [root@ssc-vm-2518 ~]# cat template_values.1-node.txt
 # 1-node config
 TMPL_CLUSTER_ID=CC01
