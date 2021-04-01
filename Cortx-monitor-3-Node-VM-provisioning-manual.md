@@ -6,6 +6,11 @@ Run below steps in all 3 nodes
       `$yum-config-manager --add-repo http://cortx-storage.colo.seagate.com/releases/cortx/github/integration-custom-ci/centos-7.8.2003/custom-build-399/cortx_iso/`
 
 2. Install 3rd party packages
+
+     `curl -s http://cortx-storage.colo.seagate.com/releases/cortx/third-party-deps/rpm/install-cortx-prereq.sh | bash`
+
+    Ensure below 3rd party packages are installed.
+
     1. RPMs
         | Package  | Version |
         |----------|---------|
