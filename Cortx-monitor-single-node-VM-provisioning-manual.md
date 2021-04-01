@@ -55,6 +55,8 @@ The template file is a key-value mapped yaml file, maintaining the config requir
 
     Template fields used accross mini provisioner interfaces
 
+    BMC information such as IP, USER and SECRET can be blank for VM.
+
     |Stage|Field|Example Value|Description|Required|
     |------|----------|---------|--------|-----|
     |post_install|[TMPL_NODE_NAME](https://github.com/Seagate/cortx-monitor/blob/main/low-level/files/opt/seagate/sspl/conf/sspl.post-install.tmpl.1-node#L12)|srvnode-1|Server name of node|Yes|
