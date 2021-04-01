@@ -104,7 +104,7 @@ TMPL_CONTROLLER_USER_3=manage
 TMPL_ENCLOSURE_TYPE_3=virtual
 ```
 
-    Note: 
+  Note: 
     * Use `localhost` in case management/data FQDN is not available and wish to skip nw validation on it.
     * BMC information can be left blank for VM
 
