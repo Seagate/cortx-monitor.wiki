@@ -56,6 +56,8 @@ The template file is a key-value mapped yaml file, maintaining the config requir
 
     n will be 1,2 and 3 for first, second and 3rd node
 
+    BMC information such as IP, USER and SECRET can be blank for VM.
+
     |Stage|Field|Example Value|Description|Required|
     |------|----------|---------|--------|-----|
     |post_install|[TMPL_NODE_NAME_{n}](https://github.com/Seagate/cortx-monitor/blob/main/low-level/files/opt/seagate/sspl/conf/sspl.post-install.tmpl.3-node#L12)|srvnode-1|Server name of node|Yes|
