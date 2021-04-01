@@ -1,5 +1,5 @@
 ## Pre-Requisites:
-
++ Run below stpes in all 3 nodes
 1. Install 3rd party packages
     1. RPMs
         | Package  | Version |
@@ -50,36 +50,37 @@ The template file is a key-value mapped yaml type file. All the strings start wi
 
     Template fields used accross mini provisioner interfaces
 
+    n will be 1,2 and 3 for first, second and 3rd node
+
     |Stage|Field|Example Value|Description|Required|
     |------|----------|---------|--------|-----|
-    |post_install|TMPL_NODE_NAME|srvnode-1|Server name of node|Yes|
-    |post_install|TMPL_MACHINE_ID| 30512e5ae6df9f1ea02327bab45e499d |cat /etc/machine-id|Yes|
-    |post_install|TMPL_HOSTNAME| ssc-vm-2217.colo.seagate.com	|Hostname of node|Yes|
-    |post_install|TMPL_BMC_IP||BMC IP Address|No|
-    |post_install|TMPL_BMC_SECRET||BMC encrypted password|No|
-    |post_install|TMPL_BMC_USER|BMC encrypted password|BMC username|No|
-    |post_install|TMPL_ENCLOSURE_ID|enc30512e5ae6df9f1ea02327bab45e499d|Strorage Enclosure logical name|Yes|
-    |post_install|TMPL_ENCLOSURE_NAME|enclosure-1|Strorage Enclosure name|Yes|
-    |post_install|TMPL_SERVER_NODE_TYPE|virtual||Yes|
-    |post_install|TMPL_CONTROLLER_PASSWORD|'!manage'|Controller access - plaintext password|Yes|
-    |post_install|TMPL_PRIMARY_CONTROLLER_IP|10.0.0.2|Controller A IP Address|Yes|
-    |post_install|TMPL_PRIMARY_CONTROLLER_PORT|22|Controller A Port|Yes|
-    |post_install|TMPL_SECONDARY_CONTROLLER_IP|10.0.0.3|Controller B IP Address|Yes|
-    |post_install|TMPL_SECONDARY_CONTROLLER_PORT|22|Controller B Port|Yes|
-    |post_install|TMPL_CONTROLLER_TYPE|Gallium|Type of controller|Yes|
-    |post_install|TMPL_CONTROLLER_USER|manage|Controller access - username|Yes|
-    |post_install|TMPL_ENCLOSURE_TYPE|virtual|Type of enclosure|Yes|
-    |prepare|TMPL_DATA_PRIVATE_FQDN|srvnode-1.data.private.fqdn|FQDN of Private Data Network|Yes|
-    |prepare|TMPL_DATA_PRIVATE_INTERFACE||Data network private interfaces|No|
-    |prepare|TMPL_DATA_PUBLIC_FQDN|srvnode-1.data.public.fqdn|FQDN of Public Data Network|Yes|
-    |prepare|TMPL_DATA_PUBLIC_INTERFACE||Data network public interfaces|No|
-    |prepare|TMPL_MGMT_INTERFACE|eth0|Management network interfaces|Yes|
-    |prepare|TMPL_MGMT_PUBLIC_FQDN|srvnode-1.public.fqdn|FQDN of Management Network|Yes|
-    |prepare|TMPL_NODE_ID|SN01|Identifies the node in the cluster|Yes|
-    |prepare|TMPL_RACK_ID|RC01|Identifies the rack in the cluster|Yes|
-    |prepare|TMPL_SITE_ID|DC01|Identifies the site in the cluster|Yes|
+    |post_install|TMPL_NODE_NAME_{n}|srvnode-1|Server name of node|Yes|
+    |post_install|TMPL_MACHINE_ID_{n}| 30512e5ae6df9f1ea02327bab45e499d |cat /etc/machine-id|Yes|
+    |post_install|TMPL_HOSTNAME_{n}| ssc-vm-2217.colo.seagate.com	|Hostname of node|Yes|
+    |post_install|TMPL_BMC_IP_{n}||BMC IP Address|No|
+    |post_install|TMPL_BMC_SECRET_{n}||BMC encrypted password|No|
+    |post_install|TMPL_BMC_USER_{n}|BMC encrypted password|BMC username|No|
+    |post_install|TMPL_ENCLOSURE_ID_{n}|enc30512e5ae6df9f1ea02327bab45e499d|Strorage Enclosure logical name|Yes|
+    |post_install|TMPL_ENCLOSURE_NAME_{n}|enclosure-1|Strorage Enclosure name|Yes|
+    |post_install|TMPL_SERVER_NODE_TYPE_{n}|virtual||Yes|
+    |post_install|TMPL_CONTROLLER_PASSWORD_{n}|'!manage'|Controller access - plaintext password|Yes|
+    |post_install|TMPL_PRIMARY_CONTROLLER_IP_{n}|10.0.0.2|Controller A IP Address|Yes|
+    |post_install|TMPL_PRIMARY_CONTROLLER_PORT_{n}|22|Controller A Port|Yes|
+    |post_install|TMPL_SECONDARY_CONTROLLER_IP_{n}|10.0.0.3|Controller B IP Address|Yes|
+    |post_install|TMPL_SECONDARY_CONTROLLER_PORT_{n}|22|Controller B Port|Yes|
+    |post_install|TMPL_CONTROLLER_TYPE_{n}|Gallium|Type of controller|Yes|
+    |post_install|TMPL_CONTROLLER_USER_{n}|manage|Controller access - username|Yes|
+    |post_install|TMPL_ENCLOSURE_TYPE_{n}|virtual|Type of enclosure|Yes|
+    |prepare|TMPL_DATA_PRIVATE_FQDN_{n}|srvnode-1.data.private.fqdn|FQDN of Private Data Network|Yes|
+    |prepare|TMPL_DATA_PRIVATE_INTERFACE_{n}||Data network private interfaces|No|
+    |prepare|TMPL_DATA_PUBLIC_FQDN_{n}|srvnode-1.data.public.fqdn|FQDN of Public Data Network|Yes|
+    |prepare|TMPL_DATA_PUBLIC_INTERFACE_{n}||Data network public interfaces|No|
+    |prepare|TMPL_MGMT_INTERFACE_{n}|eth0|Management network interfaces|Yes|
+    |prepare|TMPL_MGMT_PUBLIC_FQDN_{n}|srvnode-1.public.fqdn|FQDN of Management Network|Yes|
+    |prepare|TMPL_NODE_ID_{n}|SN01|Identifies the node in the cluster|Yes|
+    |prepare|TMPL_RACK_ID_{n}|RC01|Identifies the rack in the cluster|Yes|
+    |prepare|TMPL_SITE_ID_{n}|DC01|Identifies the site in the cluster|Yes|
     |config|TMPL_CLUSTER_ID|CC01|UUID|Yes|
-
         
 2. Note
     1. Mini provisioner interfaces are supposed to be executed in following order 		
@@ -90,6 +91,8 @@ The template file is a key-value mapped yaml type file. All the strings start wi
 
 ## Provisioning
 
++ Run below steps in all 3 nodes
+
 1. Post Install
 
     1. Run utils post_install
@@ -98,12 +101,12 @@ The template file is a key-value mapped yaml type file. All the strings start wi
 
     2. Run SSPL post_install
 
-        `/opt/seagate/cortx/sspl/bin/sspl_setup post_install --config /opt/seagate/sspl/conf/sspl.post-install.tmpl.1-node`
+        `/opt/seagate/cortx/sspl/bin/sspl_setup post_install --config /opt/seagate/sspl/conf/sspl.post-install.tmpl.3-node`
 
 2. Prepare
     1. Run SSPL prepare
 
-        `/opt/seagate/cortx/sspl/bin/sspl_setup prepare --config /opt/seagate/sspl/conf/sspl.prepare.tmpl.1-node`
+        `/opt/seagate/cortx/sspl/bin/sspl_setup prepare --config /opt/seagate/sspl/conf/sspl.prepare.tmpl.3-node`
 
 3. Config
     1. Run utils config
@@ -112,14 +115,16 @@ The template file is a key-value mapped yaml type file. All the strings start wi
 
     2. Run SSPL config
 
-        `/opt/seagate/cortx/sspl/bin/sspl_setup config --config /opt/seagate/sspl/conf/sspl.config.tmpl.1-node`
+        `/opt/seagate/cortx/sspl/bin/sspl_setup config --config /opt/seagate/sspl/conf/sspl.config.tmpl.3-node`
 
 4. Init
     1. Run SSPL init
 
-        `/opt/seagate/cortx/sspl/bin/sspl_setup init --config /opt/seagate/sspl/conf/sspl.init.tmpl.1-node`
+        `/opt/seagate/cortx/sspl/bin/sspl_setup init --config /opt/seagate/sspl/conf/sspl.init.tmpl.3-node`
 
 ## Start
+
++ Run below stpes in all 3 nodes
 
 1. Start SSPL service
 
@@ -133,6 +138,12 @@ Note
 +   Starting service using systemctl is recommended only when HA framework is not in place, otherwise service is supposed to be started in Cortx cluster automatically by HA
 
 ## Test
+
++ Run below step in all 3 node to execute tests
+
++ Note:
+    - Test check  features on single node alone(on one which its executed)
+
 1. Start SSPL tests with plan
 
     `/opt/seagate/cortx/sspl/bin/sspl_setup test --config <config_url> --plan [sanity|alerts|self_primary|self_secondary]`
