@@ -124,13 +124,22 @@ chmod a+x sspl_dev_deploy
 
 ./sspl_dev_deploy --cleanup
 
-./sspl_dev_deploy --setup -L /root/MYRPMS -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn>
+./sspl_dev_deploy --setup  -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/<build_number>/prod/  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn>
 
-./sspl_dev_deploy --deploy -L /root/MYRPMS -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn> --variable_file /root/template_values.1-node.txt --storage_type 5u84 --server_type physical
+./sspl_dev_deploy --deploy  -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/<build_number>/prod/  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn> --variable_file /root/template_values.1-node.txt --storage_type 5u84 --server_type physical
 
 systemctl start sspl-ll
 
 ```
+
+If you are installing local RPMS instead of build specific RPMS, then use -L option instead of -T.
+
+Example:
+
+./sspl_dev_deploy --setup  -L /root/MYRPMS  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn>
+
+./sspl_dev_deploy --deploy -L /root/MYRPMS  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn> --variable_file /root/template_values.1-node.txt --storage_type 5u84 --server_type physical
+
 
 ## Steps to run sanity test
 
