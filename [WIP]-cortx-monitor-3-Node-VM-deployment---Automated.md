@@ -107,9 +107,11 @@ Note:
 * Use `localhost` in case management/data FQDN is not available and wish to skip nw validation on it.
 * BMC information can be left blank for VM
 
+<br>
+
 2. Execute the following commands on each node
 
--N takes comma separated node FQDN to form cluster. Ex.  `-N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn>`
+-N takes comma separated node FQDN to form a cluster. Ex.  `-N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn>`
 
 ```
 
