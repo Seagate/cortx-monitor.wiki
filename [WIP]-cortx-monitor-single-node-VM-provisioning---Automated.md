@@ -26,10 +26,9 @@ chmod a+x sspl_dev_deploy
 
 ./sspl_dev_deploy --setup -L /root/MYRPMS
 
-```
-
 ./sspl_dev_deploy --deploy -L /root/MYRPMS --variable_file /root/constants.1-node.txt --storage_type 5u84 --server_type physical
 
+```
 
 ## Steps to run sanity test
 
