@@ -2,19 +2,7 @@
 
 1. Setup yum repo (Required only for installing build specific RPMS)
 
-```
-curl https://raw.githubusercontent.com/Seagate/cortx-monitor/main/low-level/files/opt/seagate/sspl/setup/sspl_dev_deploy -o sspl_dev_deploy
-
-chmod a+x sspl_dev_deploy
-
-./sspl_dev_deploy --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/<build_number>/prod/
-```
-
-   Specify <build_number> in the build URL.
-
-   Example:
-
-   ./sspl_dev_deploy --setup_repo -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/830/prod/
+    `$yum-config-manager --add-repo http://cortx-storage.colo.seagate.com/releases/cortx/github/integration-custom-ci/centos-7.8.2003/custom-build-399/cortx_iso/`
 
 2. Install 3rd party packages
     1. RPMs
