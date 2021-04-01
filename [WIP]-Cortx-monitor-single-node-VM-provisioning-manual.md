@@ -129,8 +129,7 @@ The template file is a key-value mapped yaml type file. All the strings start wi
 
     `systemctl status sspl-ll`
 
-Note
-+   Starting service using systemctl is recommended only when HA framework is not in place, otherwise service is supposed to be started in Cortx cluster automatically by HA
+Note: Starting service using systemctl is recommended only when HA framework is not in place, otherwise service is supposed to be started in Cortx cluster automatically by HA
 
 ## Test
 1. Start SSPL tests with plan
