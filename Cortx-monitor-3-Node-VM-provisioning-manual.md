@@ -58,7 +58,7 @@ Run below steps in all 3 nodes
     
     3. Run SSPL post_install on all 3 nodes
 
-        `/opt/seagate/cortx/sspl/bin/sspl_setup post_install --config /tmp/sspl.post-install.tmpl.3-node`
+        `/opt/seagate/cortx/sspl/bin/sspl_setup post_install --config yaml:///tmp/sspl.post-install.tmpl.3-node`
 
 2. Prepare
 
@@ -66,7 +66,7 @@ Run below steps in all 3 nodes
     
     2. Run SSPL prepare on all 3 nodes
 
-        `/opt/seagate/cortx/sspl/bin/sspl_setup prepare --config /tmp/sspl.prepare.tmpl.3-node`
+        `/opt/seagate/cortx/sspl/bin/sspl_setup prepare --config yaml:///tmp/sspl.prepare.tmpl.3-node`
 
 3. Config
     1. [Run Utils config](https://github.com/Seagate/cortx-utils/wiki/cortx-py-utils-multi-node-manual-provisioning#config-on-all-nodes)
@@ -75,7 +75,7 @@ Run below steps in all 3 nodes
     
     3. Run SSPL config on all 3 nodes
 
-        `/opt/seagate/cortx/sspl/bin/sspl_setup config --config /tmp/sspl.config.tmpl.3-node`
+        `/opt/seagate/cortx/sspl/bin/sspl_setup config --config yaml:///tmp/sspl.config.tmpl.3-node`
 
 
 4. Init
@@ -83,7 +83,7 @@ Run below steps in all 3 nodes
     
     2. Run SSPL init on all 3 nodes
 
-        `/opt/seagate/cortx/sspl/bin/sspl_setup init --config /tmp/sspl.init.tmpl.3-node`
+        `/opt/seagate/cortx/sspl/bin/sspl_setup init --config yaml:///tmp/sspl.init.tmpl.3-node`
 
 # Validation and Test
 
