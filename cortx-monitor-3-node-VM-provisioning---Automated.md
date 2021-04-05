@@ -105,7 +105,7 @@ TMPL_ENCLOSURE_TYPE_3=virtual
 ```
 
 Note: 
-* Use `localhost` in case management/private/data FQDN is not available and wish to skip nw validation on it.
+* Use `localhost` in case management/data private & public FQDN are not available and wish to skip nw validation on it.
 * BMC information such as IP, USER and SECRET can be left blank for VM
 
 <br>
