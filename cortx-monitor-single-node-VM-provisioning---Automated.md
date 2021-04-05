@@ -43,7 +43,7 @@ TMPL_CONTROLLER_USER=manage
 TMPL_CONTROLLER_PASSWORD='!manage'
 TMPL_CONTROLLER_TYPE=Gallium
 ```
-Note: Use `localhost` in case management/data FQDN is not available and wish to skip nw validation on it.
+Note: Use `localhost` in case management/private/data FQDN is not available and wish to skip nw validation on it.
 
 Execute the following commands on your VM shell
 
