@@ -122,5 +122,6 @@ Note: Test check  features on single node alone(on one which its executed)
     `/opt/seagate/cortx/sspl/bin/sspl_setup test --config <config_url> --plan [sanity|alerts|self_primary|self_secondary]`
 
     Ex.
-'
+    To run tests on VM, plan should be `sanity`
+
     `/opt/seagate/cortx/sspl/bin/sspl_setup test --config <config_url> --plan sanity`
