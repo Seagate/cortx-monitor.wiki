@@ -13,7 +13,9 @@ The template file is a key-value mapped yaml file, maintaining the config requir
 
     Template fields used accross mini provisioner interfaces
 
-    n will be 1,2 and 3 for first, second and 3rd node
+    For 3 node setup, n will be 1,2 and 3 for first, second and 3rd node.
+
+    For single node setup, TMPL field will not have any postfix[_{node_number)], ex. it will be just TMPL_NODE_NAME
 
     BMC information such as IP, USER and SECRET can be blank for VM.
 
