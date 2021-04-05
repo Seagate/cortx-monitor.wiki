@@ -126,5 +126,6 @@ Note: Starting service using systemctl is recommended only when HA framework is 
     `/opt/seagate/cortx/sspl/bin/sspl_setup test --config <config_url> --plan [sanity|alerts|self_primary|self_secondary]`
 
     Ex.
+    To run tests on VM, plan should be `sanity`
 
     `/opt/seagate/cortx/sspl/bin/sspl_setup test --config <config_url> --plan sanity`
