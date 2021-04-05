@@ -48,6 +48,8 @@ Run below steps in all 3 nodes
 
 # Mini Provisioning Steps
 
+Find description, example and usage of config used across mini provisioner stages [here](https://github.com/Seagate/cortx-monitor/wiki/SSPL-mini-provisioner-configs)
+
 ## Provisioning
 
 1. Post Install
