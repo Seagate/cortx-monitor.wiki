@@ -46,9 +46,3 @@ The template file is a key-value mapped yaml file, maintaining the config requir
     |prepare|[TMPL_RACK_ID_{n}](https://github.com/Seagate/cortx-monitor/blob/main/low-level/files/opt/seagate/sspl/conf/sspl.prepare.tmpl.3-node#L27)|RC01|Identifies the rack in the cluster|Yes|
     |prepare|[TMPL_SITE_ID_{n}](https://github.com/Seagate/cortx-monitor/blob/main/low-level/files/opt/seagate/sspl/conf/sspl.prepare.tmpl.3-node#L28)|DC01|Identifies the site in the cluster|Yes|
     |prepare|[TMPL_CLUSTER_ID](https://github.com/Seagate/cortx-monitor/blob/main/low-level/files/opt/seagate/sspl/conf/sspl.prepare.tmpl.3-node#L11)|CC01|UUID|Yes|        
-2. Note
-    1. Mini provisioner interfaces are supposed to be executed in following order 		
-        1. post-install, prepare, config, init
-        2. And when needed, remaining stages has no order dependency to execute, i.e for test, reset, cleanup
-        
-    2. Config required at each mini provisioner stage is a super set of current plus previous stage config
