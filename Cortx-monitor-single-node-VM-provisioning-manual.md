@@ -48,13 +48,6 @@
 
 Find description, example and usage of config used across mini provisioner stages [here](https://github.com/Seagate/cortx-monitor/wiki/SSPL-mini-provisioner-configs)
 
-Note
-1. Mini provisioner interfaces are supposed to be executed in following order 		
-    1. post-install, prepare, config, init
-    2. And when needed, remaining stages has no order dependency to execute, i.e for test, reset, cleanup
-    
-2. Config required at each mini provisioner stage is a super set of current plus previous stage config
-
 ## Provisioning
 
 1. Post Install
