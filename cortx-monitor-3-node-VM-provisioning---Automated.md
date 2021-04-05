@@ -110,7 +110,7 @@ Note:
 
 <br>
 
-2. Execute the following commands on each node
+2. Execute the following commands on all the 3 nodes
 
     -N takes comma separated node FQDN to form a cluster. Ex.  `-N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn>`
 
