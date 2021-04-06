@@ -69,7 +69,7 @@ If you are installing local RPMS instead of build specific RPMS, then use -L opt
 
 Example:
 
- ./sspl_dev_deploy --setup -L /root/MYRPMS
+ ./sspl_dev_deploy --prereq -L /root/MYRPMS
 
 ./sspl_dev_deploy --deploy -L /root/MYRPMS --variable_file /root/template_values.1-node.txt --storage_type 5u84 --server_type physical
 
