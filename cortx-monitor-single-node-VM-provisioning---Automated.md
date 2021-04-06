@@ -57,7 +57,7 @@ chmod a+x sspl_dev_deploy
 
 ./sspl_dev_deploy --cleanup
 
-./sspl_dev_deploy --setup -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/<build_number>/prod/
+./sspl_dev_deploy --prereq -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/<build_number>/prod/
 
 ./sspl_dev_deploy --deploy -T http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/<build_number>/prod/ --variable_file /root/template_values.1-node.txt --storage_type 5u84 --server_type physical
 
