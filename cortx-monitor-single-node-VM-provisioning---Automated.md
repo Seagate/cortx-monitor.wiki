@@ -19,7 +19,7 @@ TMPL_CLUSTER_ID=CC01
 TMPL_NODE_ID=SN01
 TMPL_RACK_ID=RC01
 TMPL_SITE_ID=DC01
-**TMPL_MACHINE_ID=**30512e5ae6df9f1ea02327bab45e499d
+TMPL_MACHINE_ID=30512e5ae6df9f1ea02327bab45e499d
 TMPL_HOSTNAME=ssc-vm-2217.colo.seagate.com
 TMPL_NODE_NAME=srvnode-1
 TMPL_SERVER_NODE_TYPE=virtual
@@ -43,7 +43,10 @@ TMPL_CONTROLLER_USER=manage
 TMPL_CONTROLLER_SECRET="gAAAAABgbcFLyZlF2EkDTTgIqFwd-KNSX_MWOJSdPI4xTIDdUPu11PtMbJpfzYKunjMTHmEsmHGzTTIK5CXkiY1H5cJCZZTCLQ=="
 TMPL_CONTROLLER_TYPE=Gallium
 ```
-Note: Use `localhost` in case management/data private & public FQDN are not available and wish to skip nw validation on it.
+Note: 
+1. Use `localhost` in case management/data private & public FQDN are not available and wish to skip nw validation on it.
+1. TMPL_MACHINE_ID must be your machine-id
+
 
 Execute the following commands on your VM shell
 
