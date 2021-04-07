@@ -46,6 +46,7 @@ TMPL_CONTROLLER_TYPE=Gallium
 Note: 
 1. Use `localhost` in case management/data private & public FQDN are not available and wish to skip nw validation on it.
 1. TMPL_MACHINE_ID must be your machine-id
+1. TMPL_HOSTNAME must be your machine hostname
 
 
 Execute the following commands on your VM shell
