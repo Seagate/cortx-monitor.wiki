@@ -106,7 +106,9 @@ Run below step in all 3 node to execute tests
 
 Note: Test check  features on single node alone(on one which its executed)
 
-1. Start SSPL tests with plan
+1. Ensure cortx-sspl-test RPM is installed on all the 3 nodes.
+
+2. Start SSPL tests with plan
 
     `/opt/seagate/cortx/sspl/bin/sspl_setup test --config <config_url> --plan [sanity|alerts|self_primary|self_secondary]`
 
