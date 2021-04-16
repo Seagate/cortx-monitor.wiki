@@ -111,7 +111,9 @@ Find description, example and usage of config used across mini provisioner stage
 Note: Starting service using systemctl is recommended only when HA framework is not in place, otherwise service is supposed to be started in Cortx cluster automatically by HA
 
 ## Test
-1. Start SSPL tests with plan
+1. Ensure cortx-sspl-test RPM is installed.
+
+2. Start SSPL tests with plan
 
     `/opt/seagate/cortx/sspl/bin/sspl_setup test --config <config_url> --plan [sanity|alerts|self_primary|self_secondary]`
 
