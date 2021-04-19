@@ -1,3 +1,7 @@
+# [Deferred]
+Please refer -->   https://github.com/Seagate/cortx-monitor/wiki/Cortx-monitor-single-node-VM-provisioning-manual
+
+
 # ECS Setup Guide:<br>
 
 - Basically it forms one node connected to one enclosure type. So its supports only Single node setup. (Dual node deployment can not be possible)<br>
