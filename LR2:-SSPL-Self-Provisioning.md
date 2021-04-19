@@ -1,3 +1,5 @@
+# [Deferred]
+Please refer --> https://github.com/Seagate/cortx-monitor/wiki/Cortx-monitor-single-node-VM-provisioning-manual
 
 ## Self Provisioning:
 
