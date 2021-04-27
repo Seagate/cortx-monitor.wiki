@@ -56,7 +56,7 @@ Find description, example and usage of config used across mini provisioner stage
     
     2. Run Utils post_install 
 
-        `opt/seagate/cortx/utils/bin/utils_setup post_install --config yaml:///tmp/utils.post_install.tmpl.1-node`
+        `/opt/seagate/cortx/utils/bin/utils_setup post_install --config yaml:///tmp/utils.post_install.tmpl.1-node`
 
     3. Edit [this template](https://github.com/Seagate/cortx-monitor/blob/main/low-level/files/opt/seagate/sspl/conf/sspl.post-install.tmpl.1-node) and store the file with filled in value at /tmp/sspl.post-install.tmpl.1-node 
     
