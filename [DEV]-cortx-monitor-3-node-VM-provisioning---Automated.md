@@ -126,7 +126,7 @@ chmod a+x sspl_dev_deploy
 
 BUILD_URL="http://cortx-storage.colo.seagate.com/releases/cortx/github/main/centos-7.8.2003/<build_number>/prod/"
 
-./sspl_dev_deploy --setup  -T $BUILD_URL  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn>
+./sspl_dev_deploy --prereq  -T $BUILD_URL  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn>
 
 ./sspl_dev_deploy --deploy  -T $BUILD_URL  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn> --variable_file /root/template_values.1-node.txt --storage_type 5u84 --server_type physical
 
