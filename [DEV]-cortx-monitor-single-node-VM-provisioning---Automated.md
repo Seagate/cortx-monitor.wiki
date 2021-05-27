@@ -103,3 +103,12 @@ On each node, execute below command from kafka installation path. Ex. /opt/kafka
 ./bin/kafka-console-consumer.sh --bootstrap-server <node-1_fqdn>:9092 --topic alerts 
 
 ```
+
+## Steps to generate Code Coverage Report
+Add `--coverage` as an argument to test command with any test plan.
+
+Example:
+```
+/opt/seagate/cortx/sspl/bin/sspl_setup test --config $global_config_url --plan alerts --coverage
+```
+Set `$global_config_url` as shown in [Sanity Test](https://github.com/Seagate/cortx-monitor/wiki/%5BDEV%5D-cortx-monitor-single-node-VM-provisioning---Automated/_edit#steps-to-run-sanity-test) Section.
