@@ -128,7 +128,7 @@ BUILD_URL="http://cortx-storage.colo.seagate.com/releases/cortx/github/main/cent
 
 ./sspl_dev_deploy --prereq  -T $BUILD_URL  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn>
 
-./sspl_dev_deploy --deploy  -T $BUILD_URL  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn> --variable_file /root/template_values.1-node.txt --storage_type 5u84 --server_type physical
+./sspl_dev_deploy --deploy  -T $BUILD_URL  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn> --variable_file /root/template_values.1-node.txt --storage_type RBOD--server_type HW
 
 systemctl start sspl-ll
 
