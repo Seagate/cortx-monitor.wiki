@@ -77,7 +77,7 @@ Example:
 
  ./sspl_dev_deploy --prereq -L /root/MYRPMS
 
-./sspl_dev_deploy --deploy -L /root/MYRPMS --variable_file /root/template_values.1-node.txt --storage_type 5u84 --server_type physical
+./sspl_dev_deploy --deploy -L /root/MYRPMS --variable_file /root/template_values.1-node.txt --storage_type RBOD --server_type HW
 
 
 ## Steps to run sanity test
