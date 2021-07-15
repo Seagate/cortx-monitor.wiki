@@ -110,9 +110,12 @@ Note: Test check  features on single node alone(on one which its executed)
 
 2. Start SSPL tests with plan
 
-    `/opt/seagate/cortx/sspl/bin/sspl_setup test --config <config_url> --plan [sanity|alerts|self_primary|self_secondary]`
+    `/opt/seagate/cortx/sspl/bin/sspl_setup test --config <config_url> --plan [dev_sanity|alerts|sanity]`
 
     Ex.
-    To run tests on VM, plan should be `sanity`
+    To run tests on VM, plan should be `dev_sanity OR alerts`
 
-    `/opt/seagate/cortx/sspl/bin/sspl_setup test --config <config_url> --plan sanity`
+    `/opt/seagate/cortx/sspl/bin/sspl_setup test --config <config_url> --plan dev_sanity`
+
+    `/opt/seagate/cortx/sspl/bin/sspl_setup test --config <config_url> --plan alerts`
+
