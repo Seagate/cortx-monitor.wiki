@@ -90,13 +90,10 @@ global_config_url=$(conf $url get "SYSTEM_INFORMATION>global_config_copy_url")
 
 global_config_url=$(echo $global_config_url | tr -d "["\" | tr -d "\"]")
 
-**FOR VM:**
 /opt/seagate/cortx/sspl/bin/sspl_setup test --config $global_config_url --plan alerts
 
 /opt/seagate/cortx/sspl/bin/sspl_setup test --config $global_config_url --plan dev_sanity
 
-**FOR HW:**
-/opt/seagate/cortx/sspl/bin/sspl_setup test --config $global_config_url --plan sanity
 ```
 
 ## Steps to verify alert propagate through all servers in the cluster
