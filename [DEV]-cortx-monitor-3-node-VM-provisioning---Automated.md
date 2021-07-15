@@ -128,7 +128,7 @@ BUILD_URL="http://cortx-storage.colo.seagate.com/releases/cortx/github/main/cent
 
 ./sspl_dev_deploy --prereq  -T $BUILD_URL  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn>
 
-./sspl_dev_deploy --deploy  -T $BUILD_URL  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn> --variable_file /root/template_values.1-node.txt --storage_type RBOD--server_type HW
+./sspl_dev_deploy --deploy  -T $BUILD_URL  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn> --variable_file /root/template_values.3-node.txt --storage_type RBOD--server_type HW
 
 systemctl start sspl-ll
 
@@ -138,9 +138,9 @@ If you are installing local RPMS instead of build specific RPMS, then use -L opt
 
 Example:
 
-./sspl_dev_deploy --setup  -L /root/MYRPMS  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn>
+./sspl_dev_deploy --prereq  -L /root/MYRPMS  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn>
 
-./sspl_dev_deploy --deploy -L /root/MYRPMS  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn> --variable_file /root/template_values.1-node.txt --storage_type RBOD --server_type HW
+./sspl_dev_deploy --deploy -L /root/MYRPMS  -N <node-1_fqdn>,<node-2_fqdn>,<node-3_fqdn> --variable_file /root/template_values.3-node.txt --storage_type RBOD --server_type HW
 
 
 ## Steps to run sanity test
@@ -154,6 +154,8 @@ global_config_url=$(conf $url get "SYSTEM_INFORMATION>global_config_copy_url")
 global_config_url=$(echo $global_config_url | tr -d "["\" | tr -d "\"]")
 
 /opt/seagate/cortx/sspl/bin/sspl_setup test --config $global_config_url --plan alerts
+
+/opt/seagate/cortx/sspl/bin/sspl_setup test --config $global_config_url --plan dev_sanity
 
 ```
 
