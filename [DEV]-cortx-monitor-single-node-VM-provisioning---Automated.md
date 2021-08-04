@@ -113,4 +113,4 @@ Example:
 ```
 /opt/seagate/cortx/sspl/bin/sspl_setup test --config $global_config_url --plan alerts --coverage
 ```
-Set `$global_config_url` as shown in [Sanity Test](https://github.com/Seagate/cortx-monitor/wiki/%5BDEV%5D-cortx-monitor-single-node-VM-provisioning---Automated/_edit#steps-to-run-sanity-test) Section.
+Set `$global_config_url` as shown in [Sanity Test](https://github.com/Seagate/cortx-monitor/wiki/%5BDEV%5D-cortx-monitor-single-node-VM-provisioning---Automated#steps-to-run-sanity-test) Section.
